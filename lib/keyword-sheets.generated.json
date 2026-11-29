@@ -1623,66 +1623,82 @@
   "slug": "fourteenth-century",
   "title": "The Fourteenth Century",
   "intro": {
-   "directive": "Open by framing the fourteenth century as a period of structural rupture beneath surface stability — inherited conflicts between Sultan and nobility, Sultan and ulema, and within the nobility — then ask how far a single ruler like Firuz Shah can be held responsible.",
+   "directive": "Open by framing the fourteenth century as a period of dynastic rupture and structural reconfiguration, not merely a change of ruling houses.",
    "mustInclude": [
-    "Firuz Shah Tughlaq's reign 1351–1388",
-    "structural tensions predating Firuz",
-    "Barni's Fatwa-i Jahandari ideal-king portrayal"
+    "Khilji replacement of the Ilbari dynasty",
+    "Alauddin's standing army of 3,50,000",
+    "Muhammad bin Tughlaq's experiments and famine"
    ]
   },
   "points": [
    {
-    "term": "Sultan–nobility conflict",
-    "gist": "From Iltutmish to Muhammad bin Tughlaq, the ruler–noble relationship remained fraught, each managing it with varying success"
+    "term": "Khilji revolution",
+    "gist": "Replacement of the Ilbari dynasty by the Khiljis; more than a change of government, with far-reaching institutional consequences."
    },
    {
-    "term": "Sultan–ulema conflict",
-    "gist": "Religious scholars and jurists held significant influence, and relations with the Sultan were often strained by differing priorities"
+    "term": "Alauddin's army",
+    "gist": "Maintained a huge standing army of 3,50,000 soldiers to fulfil his imperialistic ambitions."
    },
    {
-    "term": "Noble factionalism",
-    "gist": "A heterogeneous nobility with internal rivalries and lack of unity weakened the state's cohesion"
+    "term": "Muhammad bin Tughlaq",
+    "gist": "Originally Jauna Khan; assassinated his father and ascended the throne as Muhammad bin Tughlaq."
    },
    {
-    "term": "Firuz's accession context",
-    "gist": "Firuz inherited a realm rife with conflicts simmering for decades, many preceding his rule"
+    "term": "Agrarian crisis",
+    "gist": "Peasants abandoned fields, let cattle loose and fled to forests; agriculture collapsed and famine affected north India for eight years."
    },
    {
-    "term": "Ideal Muslim king",
-    "gist": "Barni in Fatwa-i Jahandari portrays Firuz as embodying the qualities of an exemplary Muslim ruler"
+    "term": "Diwan-i-Ishtiaq",
+    "gist": "Created to help those who had suffered under Muhammad bin Tughluq by giving them state pensions."
    },
    {
-    "term": "State–religion integration",
-    "gist": "Firuz tied his rule closely to Islam, seeking to eliminate practices conflicting with shariat"
+    "term": "Diwan-i-Khairat",
+    "gist": "Established to help poor parents marry their daughters."
    },
    {
-    "term": "Taxation reform",
-    "gist": "Abolished twenty-one taxes unauthorised by shariat, including ghari, charai and market levies; prohibited their collection"
+    "term": "Diwan-i-Bandagan",
+    "gist": "Looked after the welfare of slaves; the Sultan himself maintained more than 1.8 lakh slaves."
    },
    {
-    "term": "Jizya expansion",
-    "gist": "Introduced jizya as a separate tax on non-Muslims apart from land revenue, extending it to Brahmins previously exempt"
+    "term": "Dar-ul Shifa",
+    "gist": "Hospitals and infirmaries overseen by competent state-employed physicians; treatment provided free of cost."
    },
    {
-    "term": "Cultural regulations",
-    "gist": "Erased human-figure paintings, discouraged gold and silver vessels and silk and brocade clothing to uphold Islamic values"
+    "term": "Free kitchens",
+    "gist": "State-organised langars to provide free meals to the poor."
    },
    {
-    "term": "Appeasement thesis",
-    "gist": "Traditional historiography blames Firuz's policy of appeasement for weakening central authority, though it temporarily stabilised his reign"
+    "term": "Travellers' welfare",
+    "gist": "State-owned rest houses and inns, shady trees along roads, and wells dug along state highways at state expense."
    },
    {
-    "term": "Structural decline",
-    "gist": "The rupture lay in the basic structure of the state, so responsibility extends beyond any single ruler's policy"
+    "term": "Policy of appeasement",
+    "gist": "Muhammad bin Tughlaq followed a policy of appeasement toward nobles and Ulemas to solve his problems."
+   },
+   {
+    "term": "Rise of Sultan",
+    "gist": "Tenth-century decline of the Abbasid Caliphate and rise of the institution of Sultan transformed the Islamic world."
+   },
+   {
+    "term": "Eighteen towns",
+    "gist": "Listed towns including Delhi, Gwalior, Multan, Uchh, Lahore, Kara, Manikpur and Lakhnauti."
+   },
+   {
+    "term": "Kalan Masjid",
+    "gist": "Contours remain hard compared to ornamental later mosques; Turko-Afghan buildings index a rough and ready culture."
    }
   ],
-  "conclusion": "Firuz's appeasement stabilised his reign but only masked a structural rupture inherited from earlier Sultans, so decline was systemic rather than the work of one ruler.",
+  "conclusion": "The fourteenth century was less a dynastic interlude than a crucible of military, agrarian and welfare experiments that reshaped the Sultanate.",
   "sketch": {
    "kind": "mindmap",
-   "root": "The Fourteenth Century",
+   "root": "Fourteenth century",
    "branches": [
-    "inherited structural conflicts",
-    "Firuz's stabilising policies"
+    "Khilji revolution",
+    "Alauddin's army",
+    "Tughlaq experiments",
+    "Agrarian crisis",
+    "Welfare institutions",
+    "Indo-Islamic culture"
    ]
   }
  },

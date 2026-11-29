@@ -318,8 +318,7 @@ ${STYLE_RULE}${pdf_base64 ? "\n\nThe user has uploaded a PDF. Analyze it careful
 
             const result = await generateInBand(callModel, marksIn);
             const { surplus } = splitPoints(sheet, marksIn);
-            send(result.text);
-            send('\n__KEYWORDS__' + JSON.stringify({
+            const keywordMeta = {
               marks: marksIn,
               words: result.words,
               band: result.band,
@@ -327,8 +326,13 @@ ${STYLE_RULE}${pdf_base64 ? "\n\nThe user has uploaded a PDF. Analyze it careful
               attempts: result.attempts,
               surplus,
               sketch: sheet.sketch,
-            }));
-            send('\n__SOURCES__' + JSON.stringify(ragSources));
+            };
+            send(result.text);
+            // Carried inside the sources payload: that channel is parsed by every
+            // client already, and a second marker after the answer was not
+            // reaching the page. The object shape is backwards compatible.
+            send('\n__KEYWORDS__' + JSON.stringify(keywordMeta));
+            send('\n__SOURCES__' + JSON.stringify({ sources: ragSources, keywords: keywordMeta }));
             return;
           }
 

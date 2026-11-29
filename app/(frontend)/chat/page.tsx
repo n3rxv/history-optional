@@ -843,7 +843,15 @@ function ChatContent() {
         if (idx !== -1) {
           // The list arrives last and may be split across reads; keep the
           // answer text clean and take the list once it parses.
-          try { sources = JSON.parse(full.slice(idx + SOURCES_MARKER.length)); } catch { /* not all here yet */ }
+          try {
+            const parsed = JSON.parse(full.slice(idx + SOURCES_MARKER.length));
+            if (Array.isArray(parsed)) {
+              sources = parsed;
+            } else {
+              sources = parsed.sources ?? [];
+              if (parsed.keywords) keywords = parsed.keywords;
+            }
+          } catch { /* not all here yet */ }
           const cut = display.indexOf(SOURCES_MARKER);
           display = cut !== -1 ? display.slice(0, cut) : display;
         }
