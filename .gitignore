@@ -84,3 +84,4 @@ design/
 # Derived: parsed HOT 500 question/answer pairs
 scripts/keyword-sheets/work/
 scripts/keyword-sheets/sheets/
+/rag-embed-rerank/
