@@ -832,9 +832,12 @@ function ChatContent() {
         // Keyword-answer metadata sits between the answer and the sources.
         const kwIdx = display.indexOf(KEYWORDS_MARKER);
         if (kwIdx !== -1) {
-          try { keywords = JSON.parse(display.slice(kwIdx + KEYWORDS_MARKER.length)); } catch { /* not all here yet */ }
-          const end = display.indexOf(SOURCES_MARKER);
-          display = display.slice(0, kwIdx) + (end !== -1 ? display.slice(end) : '');
+          // The JSON runs to the sources marker, not to the end of the stream:
+          // parsing past it fails and silently drops the sketch and the surplus.
+          const rest = display.slice(kwIdx + KEYWORDS_MARKER.length);
+          const stop = rest.indexOf(SOURCES_MARKER);
+          try { keywords = JSON.parse(stop === -1 ? rest : rest.slice(0, stop)); } catch { /* not all here yet */ }
+          display = display.slice(0, kwIdx) + (stop !== -1 ? rest.slice(stop) : '');
         }
         const idx = full.indexOf(SOURCES_MARKER);
         if (idx !== -1) {
