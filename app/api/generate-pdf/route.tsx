@@ -39,7 +39,10 @@ function SketchPDF({ sketch }: { sketch: Sketch }) {
   const rootW = 132, rootH = 34;
   const junctionX = rootW + 18;
   const branchX = junctionX + 16;
-  const branchW = 515 - branchX;
+  // Inner width of the block: A4 minus the page padding, the block's own
+  // padding and its hairline border. Using the page width let the branches
+  // paint over the container's right edge.
+  const branchW = 498 - branchX;
   const mid = H / 2;
   const ys = sketch.branches.map((_, i) => 8 + i * rowH + 11);
 
