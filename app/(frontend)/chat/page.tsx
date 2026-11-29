@@ -1409,6 +1409,10 @@ const CHAT_CSS = `
   --ch-ground: var(--bg);
   --ch-card: var(--bg-raised);
   --ch-soft: color-mix(in srgb, var(--text) 3%, var(--bg-raised));
+  /* Used by the keyword-answer diagram and its controls. */
+  --ch-line: var(--border);
+  --ch-muted: var(--text3);
+  --ch-text: var(--text);
   display: flex;
   /* The layout pads <main> by the navbar's 60px; the chat fills the rest,
      edge to edge: a full-height sidebar, then the conversation. */
@@ -1815,7 +1819,7 @@ const CHAT_CSS = `
 .ch-sketch svg { width: 100%; max-width: 460px; height: auto; display: block; }
 .ch-sk-box { fill: var(--ch-card); stroke: var(--ch-line); stroke-width: 1; }
 .ch-sk-root { fill: var(--ch-soft); stroke: var(--accent); stroke-width: 1; }
-.ch-sk-line { fill: none; stroke: var(--ch-line); stroke-width: 1.2; }
+.ch-sk-line { fill: none; stroke: var(--ch-line); stroke-width: 1.4; }
 .ch-sk-text { font-size: 11px; fill: var(--ch-text); font-family: var(--font-ui); }
 .ch-sk-text-root { font-weight: 600; }
 
