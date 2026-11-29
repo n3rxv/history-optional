@@ -1787,19 +1787,19 @@ const CHAT_CSS = `
 .ch-menu-item.on .ch-menu-check { background: var(--accent); border-color: var(--accent); box-shadow: inset 0 0 0 3px var(--ch-card); }
 .ch-menu-item.on .ch-menu-text strong { color: var(--accent-text); }
 
-.ch-marks { display: flex; gap: 6px; padding: 2px 12px 10px 38px; }
-.ch-mark { font-size: 0.74rem; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--ch-line);
-  background: var(--ch-card); color: var(--ch-muted); cursor: pointer; }
+.ch-marks { display: flex; gap: var(--space-1-5); padding: var(--space-0-5) var(--space-3) var(--space-2-5) var(--space-10); }
+.ch-mark { font-size: 0.74rem; padding: var(--space-1) var(--space-2); border-radius: var(--radius-circle);
+  border: 1px solid var(--ch-line); background: var(--ch-card); color: var(--ch-muted); cursor: pointer; }
 .ch-mark.on { border-color: var(--accent); color: var(--accent-text); background: var(--ch-soft); }
 
-.ch-kw { margin-top: 10px; }
-.ch-kw-meta { font-size: 0.72rem; color: var(--ch-muted); margin-bottom: 2px; }
-.ch-kw-toggle { display: flex; align-items: center; gap: 6px; font-size: 0.8rem; color: var(--accent-text);
-  background: none; border: none; padding: 2px 0; cursor: pointer; }
+.ch-kw { margin-top: var(--space-2-5); }
+.ch-kw-meta { font-size: 0.72rem; color: var(--ch-muted); margin-bottom: var(--space-0-5); }
+.ch-kw-toggle { display: flex; align-items: center; gap: var(--space-1-5); font-size: 0.8rem; color: var(--accent-text);
+  background: none; border: none; padding: var(--space-0-5) 0; cursor: pointer; }
 .ch-kw-chev { display: inline-block; transition: transform 0.15s ease; }
 .ch-kw-chev.open { transform: rotate(90deg); }
-.ch-kw-list { margin: 6px 0 0; padding-left: 18px; font-size: 0.84rem; color: var(--ch-muted); }
-.ch-kw-list li { margin-bottom: 3px; }
+.ch-kw-list { margin: var(--space-1-5) 0 0; padding-left: var(--space-5); font-size: 0.84rem; color: var(--ch-muted); }
+.ch-kw-list li { margin-bottom: var(--space-1); }
 .ch-kw-list strong { color: var(--ch-text); }
 .ch-menu-icon { display: inline-flex; color: var(--text2); margin-top: 1px; }
 
