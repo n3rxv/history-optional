@@ -326,6 +326,7 @@ ${STYLE_RULE}${pdf_base64 ? "\n\nThe user has uploaded a PDF. Analyze it careful
               inBand: result.inBand,
               attempts: result.attempts,
               surplus,
+              sketch: sheet.sketch,
             }));
             send('\n__SOURCES__' + JSON.stringify(ragSources));
             return;

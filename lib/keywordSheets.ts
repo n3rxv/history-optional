@@ -25,8 +25,8 @@ export type KeywordSheet = {
   points: KeywordPoint[];
   /** The judgement to land; never shown verbatim. */
   conclusion: string;
-  /** One line the answer can offer as a hand-drawn sketch. */
-  sketch: string;
+  /** Drawable structure for the answer's diagram. */
+  sketch: { kind: 'mindmap' | 'flow'; root: string; branches: string[] };
 };
 
 import generated from './keyword-sheets.generated.json';
@@ -54,7 +54,7 @@ export const KEYWORD_SHEETS: Record<string, KeywordSheet> = {
       { term: 'Schools', gist: 'Imperialist, Nationalist (Majumdar), Marxist (Kosambi, RS Sharma), Revisionist' },
     ],
     conclusion: 'A source is not evidence until corroborated; the debate has moved from whether Indians wrote history to what they counted as history.',
-    sketch: 'tree — Sources → Literary (religious / secular / foreign) | Archaeological (inscriptions / coins / monuments)',
+    sketch: { kind: 'mindmap', root: 'Sources of Ancient Indian History', branches: ['Literary — religious', 'Literary — secular', 'Foreign accounts', 'Archaeological — inscriptions', 'Archaeological — coins'] },
   },
 
   'indus-valley-civilization': {
@@ -80,7 +80,7 @@ export const KEYWORD_SHEETS: Record<string, KeywordSheet> = {
       { term: 'Decline, reinterpreted', gist: "D.K. Chakravarty's change of character; no single cause; decline means the urban phase, not the civilisation" },
     ],
     conclusion: 'Known by its drains rather than its kings, which is why every claim about its politics and religion remains an inference.',
-    sketch: 'mind-map — factors of urbanisation → trade, surplus, craft specialisation, standardisation, script',
+    sketch: { kind: 'mindmap', root: 'Factors of urbanisation', branches: ['Trade', 'Rural surplus', 'Craft specialisation', 'Standardisation', 'Script'] },
   },
 
   'thirteenth-century': {
@@ -106,7 +106,7 @@ export const KEYWORD_SHEETS: Record<string, KeywordSheet> = {
       { term: 'Tarikh tradition', gist: 'Juzjani and Barani wrote didactic court history; read their verdicts as advocacy, not record' },
     ],
     conclusion: 'Each experiment in authority overreached and was corrected by the next; the real struggle was between the crown and the Turkish nobility.',
-    sketch: 'flow — Ghurid legacy → Iltutmish (Mongols, Razia) → Balban (kingship, frontier) → Khalji correction',
+    sketch: { kind: 'flow', root: 'Delhi Sultanate', branches: ['Ghurid legacy', 'Iltutmish', 'Balban', 'Khalji correction'] },
   },
   'mauryan-empire': {
     slug: 'mauryan-empire',
@@ -128,7 +128,7 @@ export const KEYWORD_SHEETS: Record<string, KeywordSheet> = {
       { term: 'Decline, structural', gist: 'military spending against stagnant resources, weak successors, administrative overreach' },
     ],
     conclusion: 'Centralised in claim, differentiated in practice; the decline was structural, not moral.',
-    sketch: 'two-column chart — evidence for central control versus evidence of regional autonomy',
+    sketch: { kind: 'mindmap', root: 'Mauryan state', branches: ['Central control', 'Regional autonomy', "Thapar's zones", 'Dhamma', 'Decline'] },
   },
 };
 
@@ -177,7 +177,6 @@ STRUCTURE
 - It must establish: ${sheet.intro.mustInclude.join('; ')}.
 - Then the numbered points, chosen from the list below to answer the question asked: keep their order, drop those that do not bear on it. Each point opens with its term in bold, followed by an em dash or arrow, then at most 15 words.
 - Close in 2–3 lines landing this judgement: ${sheet.conclusion}
-- If a sketch helps, end with one line beginning "Sketch:" and this cue: ${sheet.sketch}
 
 POINTS
 ${points}

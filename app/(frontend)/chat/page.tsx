@@ -23,6 +23,7 @@ import ThinkingSteps, { ResearchTrace, NO_PROGRESS, type Progress, type Trace } 
 import SidePanel, { type PanelContent, type Source } from '@/components/chat/SidePanel';
 import WorthKnowing from '@/components/chat/WorthKnowing';
 import Mascot from '@/components/Mascot';
+import SketchDiagram from '@/components/chat/SketchDiagram';
 import OwlLoader from '@/components/OwlLoader';
 import { parseMentorSections } from '@/lib/chatMentor';
 import { linkifyCitations } from '@/lib/chatCitations';
@@ -40,6 +41,7 @@ type Message = {
   keywords?: {
     marks: number; words: number; band: { min: number; max: number }; inBand: boolean;
     surplus: { term: string; gist: string }[];
+    sketch?: { kind: 'mindmap' | 'flow'; root: string; branches: string[] };
   };
   /** The follow-up the server suggested after this answer. */
   next?: string;
@@ -1255,6 +1257,9 @@ function ChatContent() {
                           dangerouslySetInnerHTML={{ __html: sanitize(formatMessage(msg.content, sources)) }}
                         />
                       )}
+                      {!streaming && msg.keywords?.sketch && (
+                        <SketchDiagram sketch={msg.keywords.sketch} langHi={langHi} />
+                      )}
                       {!streaming && msg.keywords && msg.keywords.surplus.length > 0 && (
                         <KeywordSurplus data={msg.keywords} langHi={langHi} />
                       )}
@@ -1791,6 +1796,15 @@ const CHAT_CSS = `
 .ch-mark { font-size: 0.74rem; padding: var(--space-1) var(--space-2); border-radius: var(--radius-circle);
   border: 1px solid var(--ch-line); background: var(--ch-card); color: var(--ch-muted); cursor: pointer; }
 .ch-mark.on { border-color: var(--accent); color: var(--accent-text); background: var(--ch-soft); }
+
+.ch-sketch { margin: var(--space-2-5) 0 var(--space-2); }
+.ch-sketch figcaption { font-size: 0.72rem; color: var(--ch-muted); margin-bottom: var(--space-0-5); }
+.ch-sketch svg { width: 100%; max-width: 460px; height: auto; display: block; }
+.ch-sk-box { fill: var(--ch-card); stroke: var(--ch-line); stroke-width: 1; }
+.ch-sk-root { fill: var(--ch-soft); stroke: var(--accent); stroke-width: 1; }
+.ch-sk-line { fill: none; stroke: var(--ch-line); stroke-width: 1.2; }
+.ch-sk-text { font-size: 11px; fill: var(--ch-text); font-family: var(--font-ui); }
+.ch-sk-text-root { font-weight: 600; }
 
 .ch-kw { margin-top: var(--space-2-5); }
 .ch-kw-meta { font-size: 0.72rem; color: var(--ch-muted); margin-bottom: var(--space-0-5); }

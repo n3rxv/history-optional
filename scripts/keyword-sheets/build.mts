@@ -32,7 +32,7 @@ type Sheet = {
   intro: { directive: string; mustInclude: string[] };
   points: { term: string; gist: string }[];
   conclusion: string;
-  sketch: string;
+  sketch: { kind: 'mindmap' | 'flow'; root: string; branches: string[] };
 };
 
 const HAND_WRITTEN = ['sources-ancient-india', 'indus-valley-civilization', 'mauryan-empire'];
@@ -50,7 +50,8 @@ Given the source answers below, return ONE JSON object, nothing else, with these
 - intro: { directive: one sentence on how to open, mustInclude: 2-3 short factual anchors }
 - points: 8 to 14 objects { term, gist }. term is 1-6 words, the phrase an examiner looks for. gist is 8-22 words of substance, with dates, names or historians where the sources give them.
 - conclusion: one sentence landing a judgement, not a summary
-- sketch: one line naming a diagram the answer could draw, e.g. "mind-map — causes → a, b, c"
+- sketch: { kind: "mindmap" or "flow", root: shorter than 6 words, branches: 3-6 items of 1-4 words }
+  Use "flow" only when the topic is a sequence; otherwise a mind-map.
 
 Rules:
 - Use only what the source answers support. Do not invent dates, names or schools.
@@ -111,7 +112,15 @@ function validate(slug: string, raw: any): Sheet {
     },
     points: points.map((p: any) => ({ term: String(p.term).trim(), gist: String(p.gist).trim() })),
     conclusion: String(raw.conclusion ?? '').trim(),
-    sketch: String(raw.sketch ?? '').trim(),
+    sketch: typeof raw.sketch === 'object' && raw.sketch
+      ? {
+          kind: raw.sketch.kind === 'flow' ? 'flow' : 'mindmap',
+          root: String(raw.sketch.root ?? title).slice(0, 60),
+          branches: Array.isArray(raw.sketch.branches)
+            ? raw.sketch.branches.slice(0, 6).map((b: any) => String(b).slice(0, 40))
+            : [],
+        }
+      : { kind: 'mindmap', root: title.slice(0, 60), branches: [] },
   };
 }
 

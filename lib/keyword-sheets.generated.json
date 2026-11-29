@@ -69,7 +69,17 @@
    }
   ],
   "conclusion": "Akbar's measures worked where they tied elite interest to the imperial system — mansabs, jagirs and matrimony — while the religious experiments remained an elite project whose reach fell short of its ambition.",
-  "sketch": "mind-map — Rajput policy branches: matrimonial, mansab, military, administrative, each with outcome"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Rajput policy",
+   "branches": [
+    "matrimonial",
+    "mansab",
+    "military",
+    "administrative",
+    "outcomes"
+   ]
+  }
  },
  "aryans-vedic-period": {
   "slug": "aryans-vedic-period",
@@ -137,7 +147,18 @@
    }
   ],
   "conclusion": "The period is best read as a transition — tribal assemblies and flexible varna giving way to Brahmanical hierarchy, ritual exclusion and urban society.",
-  "sketch": "flow chart — Kula → Grama → Vish → Jana, with assemblies and later varna rigidity marked alongside"
+  "sketch": {
+   "kind": "flow",
+   "root": "Vedic social units",
+   "branches": [
+    "Kula",
+    "Grama",
+    "Vish",
+    "Jana",
+    "Assemblies",
+    "Varna rigidity"
+   ]
+  }
  },
  "birth-indian-nationalism": {
   "slug": "birth-indian-nationalism",
@@ -209,7 +230,17 @@
    }
   ],
   "conclusion": "Indian nationalism was neither a British gift nor a mere copy of Europe — it was forged in reaction to colonial humiliation and drew on indigenous cultural memory.",
-  "sketch": "flow chart — industrial phase reform → 1857 revolt → conservative racial phase → divide and rule → Indian nationalism"
+  "sketch": {
+   "kind": "flow",
+   "root": "Birth of Indian nationalism",
+   "branches": [
+    "Industrial phase reform",
+    "1857 revolt",
+    "Conservative racial phase",
+    "Divide and rule",
+    "Indian nationalism"
+   ]
+  }
  },
  "british-expansion-india": {
   "slug": "british-expansion-india",
@@ -281,7 +312,17 @@
    }
   ],
   "conclusion": "Expansion was neither accident nor pure aggression but a mercantile logic that, once it held Bengal's revenues, made further conquest self-financing and ideologically justified.",
-  "sketch": "timeline — Plassey 1757 → Buxar 1764 → Allahabad 1765 → Hastings 1772 → subsidiary alliances"
+  "sketch": {
+   "kind": "flow",
+   "root": "British expansion in India",
+   "branches": [
+    "Plassey 1757",
+    "Buxar 1764",
+    "Allahabad 1765",
+    "Hastings 1772",
+    "Subsidiary alliances"
+   ]
+  }
  },
  "caste-ethnicity-post-1947": {
   "slug": "caste-ethnicity-post-1947",
@@ -349,7 +390,18 @@
    }
   ],
   "conclusion": "Law abolished untouchability and reserved seats, but caste survived as the organizing grammar of democratic politics, remade rather than erased.",
-  "sketch": "flow chart — constitutional provisions → Poona Pact trap → Kalelkar → Mandal → OBC parties, with Dalit assertion as a parallel branch"
+  "sketch": {
+   "kind": "flow",
+   "root": "Caste and ethnicity after 1947",
+   "branches": [
+    "Constitutional provisions",
+    "Poona Pact trap",
+    "Kalelkar",
+    "Mandal",
+    "OBC parties",
+    "Dalit assertion"
+   ]
+  }
  },
  "constitutional-developments": {
   "slug": "constitutional-developments",
@@ -421,7 +473,15 @@
    }
   ],
   "conclusion": "A reform that conceded discussion without responsibility and constitutionalised communalism, proving British liberalism a device of control rather than a transfer of power.",
-  "sketch": "two-column chart — provisions granted versus powers withheld, with separate electorates as the pivotal row"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Constitutional developments 1858–1935",
+   "branches": [
+    "Provisions granted",
+    "Powers withheld",
+    "Separate electorates"
+   ]
+  }
  },
  "cultural-traditions-750-1200": {
   "slug": "cultural-traditions-750-1200",
@@ -489,7 +549,17 @@
    }
   ],
   "conclusion": "These traditions are evidence less of doctrine than of a shared cultural idiom — Persian courtly forms, Sufi vernacular devotion and Vedic learning each carrying social and political history.",
-  "sketch": "mind-map — genre (Shruti, Persian, Sufi) → representative texts → what each reveals"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Cultural traditions 750–1200",
+   "branches": [
+    "Shruti genre",
+    "Persian genre",
+    "Sufi genre",
+    "Representative texts",
+    "What each reveals"
+   ]
+  }
  },
  "decolonization-underdevelopment": {
   "slug": "decolonization-underdevelopment",
@@ -557,7 +627,16 @@
    }
   ],
   "conclusion": "Decolonization was neither smooth nor voluntary; it was the product of imperial bankruptcy meeting organised anti-colonial nationalism, and it left underdevelopment as the colonial powers' lasting legacy.",
-  "sketch": "mind-map — factors at international, colonial-power and colony levels → decolonization outcomes"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Decolonization and underdevelopment",
+   "branches": [
+    "International factors",
+    "Colonial-power factors",
+    "Colony-level factors",
+    "Decolonization outcomes"
+   ]
+  }
  },
  "disintegration-soviet-union": {
   "slug": "disintegration-soviet-union",
@@ -633,7 +712,16 @@
    }
   ],
   "conclusion": "The collapse was structural in origin and accelerated by reform: a rigid command economy and unaccountable party could not survive glasnost and nationalism once the centre lost the will to coerce.",
-  "sketch": "flow chart — structural causes (economy, polity, ethnicity) → Gorbachev's reforms → republic declarations → dissolution, 1991"
+  "sketch": {
+   "kind": "flow",
+   "root": "Soviet disintegration",
+   "branches": [
+    "structural causes",
+    "Gorbachev's reforms",
+    "republic declarations",
+    "dissolution 1991"
+   ]
+  }
  },
  "early-british-raj": {
   "slug": "early-british-raj",
@@ -705,7 +793,17 @@
    }
   ],
   "conclusion": "The early Raj was power seized before the capacity to govern, so experimentation served extraction first and administration later.",
-  "sketch": "flow chart — 1765 Diwani → Dual Government → breakdown → famine of 1770 → centralising reforms"
+  "sketch": {
+   "kind": "flow",
+   "root": "Early British Raj",
+   "branches": [
+    "1765 Diwani",
+    "Dual Government",
+    "breakdown",
+    "famine of 1770",
+    "centralising reforms"
+   ]
+  }
  },
  "early-indian-cultural-history": {
   "slug": "early-indian-cultural-history",
@@ -773,7 +871,17 @@
    }
   ],
   "conclusion": "Early Indian culture worked by rehousing the sacred — relic, then stupa, then matha, then temple — so that change came through institutional absorption rather than rupture.",
-  "sketch": "timeline — funerary mound → relic stupa → monastery stupa → matha → regional temple"
+  "sketch": {
+   "kind": "flow",
+   "root": "Early Indian cultural history",
+   "branches": [
+    "funerary mound",
+    "relic stupa",
+    "monastery stupa",
+    "matha",
+    "regional temple"
+   ]
+  }
  },
  "early-medieval-india": {
   "slug": "early-medieval-india",
@@ -841,7 +949,17 @@
    }
   ],
   "conclusion": "Early medieval India was a period of regional empires, expanding land grants, vibrant devotional religion and cross-cultural encounter, not simply a dark age between Guptas and Delhi Sultanate.",
-  "sketch": "mind-map — four branches: Chola polity, land grants, bhakti and architecture, with Alberuni and travellers as a fifth"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Early Medieval India",
+   "branches": [
+    "Chola polity",
+    "land grants",
+    "bhakti and architecture",
+    "Alberuni",
+    "travellers"
+   ]
+  }
  },
  "eastern-india-deccan-south": {
   "slug": "eastern-india-deccan-south",
@@ -921,7 +1039,17 @@
    }
   ],
   "conclusion": "The trajectory from gana-sanghas to centralised monarchies was driven by agrarian surplus and trade, while later Deccan and southern polities reveal the persistence of segmentary and ritual authority alongside state power.",
-  "sketch": "flowchart — surplus and iron → state formation → Magadha centralisation → regional kingdoms → segmentary model"
+  "sketch": {
+   "kind": "flow",
+   "root": "Early state and society",
+   "branches": [
+    "surplus and iron",
+    "state formation",
+    "Magadha centralisation",
+    "regional kingdoms",
+    "segmentary model"
+   ]
+  }
  },
  "economic-development-political-change": {
   "slug": "economic-development-political-change",
@@ -969,7 +1097,18 @@
    }
   ],
   "conclusion": "Economic surplus in the Sangam age bought legitimacy and patronage rather than administrative penetration; prosperity and chiefly politics grew together.",
-  "sketch": "two-column chart — economic base (agriculture, irrigation, crafts) versus political response (revenue, cattle protection, patronage)"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Economic development and political change",
+   "branches": [
+    "agriculture",
+    "irrigation",
+    "crafts",
+    "revenue",
+    "cattle protection",
+    "patronage"
+   ]
+  }
  },
  "economic-impact-british-rule": {
   "slug": "economic-impact-british-rule",
@@ -1041,7 +1180,16 @@
    }
   ],
   "conclusion": "The revenue systems served fiscal certainty and loyalty, not agrarian improvement; the resulting inequality and drain shaped colonial poverty and forced post-independence land reform.",
-  "sketch": "flow chart — settlement type → intermediary → incentive → peasant outcome"
+  "sketch": {
+   "kind": "flow",
+   "root": "Economic impact of British rule",
+   "branches": [
+    "settlement type",
+    "intermediary",
+    "incentive",
+    "peasant outcome"
+   ]
+  }
  },
  "economy-society-16-17c": {
   "slug": "economy-society-16-17c",
@@ -1109,7 +1257,18 @@
    }
   ],
   "conclusion": "A rural order rigid in structure yet mobile in personnel, commercially expanding but technologically conservative, so that dynamism and retardation belong to the same economy.",
-  "sketch": "tiered pyramid — riyayati, paltis, pahis and kamin, with revenue rates and rights against each tier"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Economy and society",
+   "branches": [
+    "riyayati",
+    "paltis",
+    "pahis",
+    "kamin",
+    "revenue rates",
+    "rights"
+   ]
+  }
  },
  "eighteenth-century": {
   "slug": "eighteenth-century",
@@ -1181,7 +1340,15 @@
    }
   ],
   "conclusion": "The century is better read as a redistribution of power than as a dark age, since strong provincial and rebel states rose even as the imperial centre hollowed out.",
-  "sketch": "mind-map — Mughal decline → successor states, rebel states, independent states"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Mughal decline",
+   "branches": [
+    "successor states",
+    "rebel states",
+    "independent states"
+   ]
+  }
  },
  "enlightenment-modern-ideas": {
   "slug": "enlightenment-modern-ideas",
@@ -1253,7 +1420,17 @@
    }
   ],
   "conclusion": "The Enlightenment was more than applied science — a humanist project of reason and progress whose ideas remade Europe and travelled the colonial world in differing forms.",
-  "sketch": "mind-map — core tenets branching into political, social, economic, religious applications, then outward to global receptions"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Enlightenment core tenets",
+   "branches": [
+    "political applications",
+    "social applications",
+    "economic applications",
+    "religious applications",
+    "global receptions"
+   ]
+  }
  },
  "european-penetration-india": {
   "slug": "european-penetration-india",
@@ -1305,7 +1482,16 @@
    }
   ],
   "conclusion": "Plassey was less a military victory than a political coup engineered through Bengal's own elites.",
-  "sketch": "mind-map — Clive at centre, radiating to Mir Jafar, Jagat Seths, Rai Durlabh, Omichand"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Clive",
+   "branches": [
+    "Mir Jafar",
+    "Jagat Seths",
+    "Rai Durlabh",
+    "Omichand"
+   ]
+  }
  },
  "fifteenth-sixteenth-century-political": {
   "slug": "fifteenth-sixteenth-century-political",
@@ -1357,7 +1543,18 @@
    }
   ],
   "conclusion": "Sind was annexed not as an isolated act of expansion but as the logical sequel of a failed Afghan war that had already made the Indus route a corridor of British control.",
-  "sketch": "flow chart — Afghan War, 1839–1842 → passage through Sind and occupation of Karachi → defeat in Afghanistan → frontier defence → conquest of Sind, 1843 → wider northwest"
+  "sketch": {
+   "kind": "flow",
+   "root": "Anglo-Afghan conquest",
+   "branches": [
+    "Afghan War 1839-1842",
+    "Occupation of Karachi",
+    "Defeat in Afghanistan",
+    "Frontier defence",
+    "Conquest of Sind 1843",
+    "Wider northwest"
+   ]
+  }
  },
  "fifteenth-sixteenth-century-society": {
   "slug": "fifteenth-sixteenth-century-society",
@@ -1429,7 +1626,18 @@
    }
   ],
   "conclusion": "Vijayanagara fused a temple-centred agrarian economy with remarkable cultural openness, making it the great regional synthesis of early modern south India.",
-  "sketch": "mind-map — economy, society and culture branching into temples, guilds, caste groups and the Dravida school"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Vijayanagara",
+   "branches": [
+    "economy",
+    "society",
+    "culture",
+    "temples",
+    "guilds",
+    "caste groups"
+   ]
+  }
  },
  "fourteenth-century": {
   "slug": "fourteenth-century",
@@ -1489,7 +1697,14 @@
    }
   ],
   "conclusion": "Firuz's appeasement stabilised his reign but only masked a structural rupture inherited from earlier Sultans, so decline was systemic rather than the work of one ruler.",
-  "sketch": "two-column chart — inherited structural conflicts versus Firuz's stabilising policies"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Fourteenth century",
+   "branches": [
+    "inherited structural conflicts",
+    "Firuz stabilising policies"
+   ]
+  }
  },
  "gandhian-nationalism": {
   "slug": "gandhian-nationalism",
@@ -1561,7 +1776,17 @@
    }
   ],
   "conclusion": "Gandhi's rise was less an accident of circumstances than a new method — satyagraha yoked to the constructive programme — that converted a divided elite struggle into a mass national movement.",
-  "sketch": "flow chart — Champaran/Kheda (method tested) → Rowlatt/Jallianwala (grievance) → Khilafat (alliance) → Non-Cooperation (mass movement) → Chauri Chaura (withdrawal)"
+  "sketch": {
+   "kind": "flow",
+   "root": "Gandhian nationalism",
+   "branches": [
+    "Champaran and Kheda",
+    "Rowlatt and Jallianwala",
+    "Khilafat alliance",
+    "Non-Cooperation movement",
+    "Chauri Chaura withdrawal"
+   ]
+  }
  },
  "guptas-vakatakas-vardhanas": {
   "slug": "guptas-vakatakas-vardhanas",
@@ -1633,7 +1858,15 @@
    }
   ],
   "conclusion": "A classical age in culture and a decentralising one in polity; the Golden Age label holds for art and science but not for administration or gender.",
-  "sketch": "two-column chart — cultural achievement versus decentralisation and social restriction"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Guptas Vakatakas Vardhanas",
+   "branches": [
+    "cultural achievement",
+    "decentralisation",
+    "social restriction"
+   ]
+  }
  },
  "imperialism-colonialism": {
   "slug": "imperialism-colonialism",
@@ -1705,7 +1938,16 @@
    }
   ],
   "conclusion": "Colonial commercialisation was coercive in design and uneven in effect, and neither the free-market nor the wholly forced reading survives the regional evidence.",
-  "sketch": "two-column chart — apologist evidence (Punjab canal colonies, UP sugar) versus nationalist evidence (indigo lathiyals, Vidarbha cotton)"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Imperialism and colonialism",
+   "branches": [
+    "Punjab canal colonies",
+    "UP sugar",
+    "Indigo lathiyals",
+    "Vidarbha cotton"
+   ]
+  }
  },
  "indian-response-british-rule": {
   "slug": "indian-response-british-rule",
@@ -1777,7 +2019,18 @@
    }
   ],
   "conclusion": "Colonial reforms were instruments of efficient exploitation, and Indian response—from tribal revolts to the 1857 watershed to the native press—was a continuous negotiation between resistance and adaptation.",
-  "sketch": "flowchart — colonial reforms → exclusion and exploitation → peasant and tribal revolts → 1857 → post-1857 paternalism and racial antagonism"
+  "sketch": {
+   "kind": "flow",
+   "root": "Indian response to British rule",
+   "branches": [
+    "Colonial reforms",
+    "Exclusion and exploitation",
+    "Peasant and tribal revolts",
+    "1857",
+    "Post-1857 paternalism",
+    "Racial antagonism"
+   ]
+  }
  },
  "industrialization": {
   "slug": "industrialization",
@@ -1849,7 +2102,18 @@
    }
   ],
   "conclusion": "Britain first not by one cause but by coalescence — economy, geography, law and culture combined; the revolution then put mobility in the place of stability.",
-  "sketch": "mind-map — causes → agrarian, transport, geographic, commercial, technological, political, socio-cultural, religious"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Industrial Revolution",
+   "branches": [
+    "Agrarian causes",
+    "Transport causes",
+    "Geographic causes",
+    "Commercial causes",
+    "Technological causes",
+    "Political causes"
+   ]
+  }
  },
  "liberation-colonial-rule": {
   "slug": "liberation-colonial-rule",
@@ -1921,7 +2185,18 @@
    }
   ],
   "conclusion": "Apartheid was dismantled by the combined weight of internal mass resistance and international sanctions, ending in a negotiated democratic transition rather than revolution.",
-  "sketch": "timeline — 1948 laws → 1952–60 resistance → 1960 Sharpeville → 1970s–80s reforms and sanctions → 1990–94 negotiations → 1994 elections"
+  "sketch": {
+   "kind": "flow",
+   "root": "Apartheid in South Africa",
+   "branches": [
+    "1948 laws",
+    "1952-60 resistance",
+    "1960 Sharpeville",
+    "1970s-80s reforms",
+    "1990-94 negotiations",
+    "1994 elections"
+   ]
+  }
  },
  "mahajanapadas": {
   "slug": "mahajanapadas",
@@ -1977,7 +2252,18 @@
    }
   ],
   "conclusion": "Buddhism succeeded not as a doctrinal novelty alone but as an answer to the material and moral strains of the Mahajanapada age.",
-  "sketch": "mind-map — post-Vedic crisis → materialism, ritualism, cattle sacrifice, war, urbanisation → heterodox sects → Buddhism's appeal"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Period of Mahajanapadas",
+   "branches": [
+    "Post-Vedic crisis",
+    "Materialism",
+    "Ritualism",
+    "Cattle sacrifice",
+    "Urbanisation",
+    "Heterodox sects"
+   ]
+  }
  },
  "megalithic-cultures": {
   "slug": "megalithic-cultures",
@@ -2045,7 +2331,17 @@
    }
   ],
   "conclusion": "The megalithic cultures mark a proto-historic threshold — settled, craft-producing, ritually elaborate communities on the eve of urbanism.",
-  "sketch": "mind-map — megalithic cultures → burials, pottery, economy, belief, regional variation"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Megalithic cultures",
+   "branches": [
+    "Burials",
+    "Pottery",
+    "Economy",
+    "Belief",
+    "Regional variation"
+   ]
+  }
  },
  "mughal-culture": {
   "slug": "mughal-culture",
@@ -2117,7 +2413,16 @@
    }
   ],
   "conclusion": "A court culture in Persian and a vernacular culture in the regions grew together and cross-fertilised; the Mughal achievement lay less in imposing a style than in absorbing the country's own traditions.",
-  "sketch": "two-column chart — Persian and court literature versus regional and devotional literature, with the Urdu column bridging them"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Culture during Mughal Empire",
+   "branches": [
+    "Persian court literature",
+    "Regional literature",
+    "Devotional literature",
+    "Urdu bridging"
+   ]
+  }
  },
  "mughal-empire-17th-century": {
   "slug": "mughal-empire-17th-century",
@@ -2189,7 +2494,15 @@
    }
   ],
   "conclusion": "The 17th-century empire rested on mansabdari and jagirdari and an inclusive nobility; its fiscal and military limits, not any single emperor's character, set up the decline.",
-  "sketch": "two-column chart — strengths of the mansabdari-jagirdari order versus its fiscal and military strains"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Mughal Empire in the 17th century",
+   "branches": [
+    "Mansabdari-jagirdari strengths",
+    "Fiscal strains",
+    "Military strains"
+   ]
+  }
  },
  "nation-state-system": {
   "slug": "nation-state-system",
@@ -2253,7 +2566,16 @@
    }
   ],
   "conclusion": "The nation-state remains the dominant political form, though its sovereignty is increasingly shared and contested.",
-  "sketch": "timeline — 1648 Westphalia → 1919 Versailles → 1945 decolonization → present globalization"
+  "sketch": {
+   "kind": "flow",
+   "root": "Nation-State System",
+   "branches": [
+    "1648 Westphalia",
+    "1919 Versailles",
+    "1945 decolonization",
+    "present globalization"
+   ]
+  }
  },
  "origins-modern-politics": {
   "slug": "origins-modern-politics",
@@ -2325,7 +2647,16 @@
    }
   ],
   "conclusion": "The American Revolution was made possible by a colony already matured politically, socially and economically, and was triggered when British mercantilism collided with American capitalism and Enlightenment ideals.",
-  "sketch": "flow chart — colonial maturation → mercantilist regulations → Enlightenment ideology → revolution, 1776"
+  "sketch": {
+   "kind": "flow",
+   "root": "Origins of Modern Politics",
+   "branches": [
+    "colonial maturation",
+    "mercantilist regulations",
+    "Enlightenment ideology",
+    "revolution 1776"
+   ]
+  }
  },
  "other-strands-national-movement": {
   "slug": "other-strands-national-movement",
@@ -2365,7 +2696,17 @@
    }
   ],
   "conclusion": "The other strands — missionary schooling, women's health, and reformist initiatives — supplied personnel, models and social depth that the Congress-led movement later drew on, even where their aims were not political.",
-  "sketch": "flow chart — missionaries → girls' schools and zenana medicine → Indian reformist bodies → women advocates and the national movement"
+  "sketch": {
+   "kind": "flow",
+   "root": "Other Strands in National Movement",
+   "branches": [
+    "missionaries",
+    "girls' schools and zenana medicine",
+    "Indian reformist bodies",
+    "women advocates",
+    "national movement"
+   ]
+  }
  },
  "politics-separatism-partition": {
   "slug": "politics-separatism-partition",
@@ -2441,7 +2782,18 @@
    }
   ],
   "conclusion": "Partition was neither primordial nor inevitable: a colonial institutionalisation of religious identity met an elite bid for representation, and the 1937-46 collapse of Congress-League trust made division the path of least resistance.",
-  "sketch": "flowchart — colonial construction → separate electorates 1909 → weak League 1937 → Lahore 1940 → League sweep 1946 → Partition"
+  "sketch": {
+   "kind": "flow",
+   "root": "Politics of Separatism and Partition",
+   "branches": [
+    "colonial construction",
+    "separate electorates 1909",
+    "weak League 1937",
+    "Lahore 1940",
+    "League sweep 1946",
+    "Partition"
+   ]
+  }
  },
  "post-independence-consolidation": {
   "slug": "post-independence-consolidation",
@@ -2525,7 +2877,14 @@
    }
   ],
   "conclusion": "Integration succeeded because political, economic and geographic realities left the princes no third option — the confederation was a mirage, not a missed alternative.",
-  "sketch": "two-column chart — factors favouring integration versus factors ruling out a princely confederation"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Post-Independence Consolidation",
+   "branches": [
+    "factors favouring integration",
+    "factors ruling out confederation"
+   ]
+  }
  },
  "post-mauryan-period": {
   "slug": "post-mauryan-period",
@@ -2589,7 +2948,18 @@
    }
   ],
   "conclusion": "The post-Mauryan period was less an interlude than the commercial and cultural seedbed on which Gupta prosperity grew.",
-  "sketch": "mind-map — Kushana cosmopolitanism branching into art, coinage, religion and trade, feeding into Gupta economy"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Post-Mauryan Period",
+   "branches": [
+    "Kushana cosmopolitanism",
+    "art",
+    "coinage",
+    "religion",
+    "trade",
+    "Gupta economy"
+   ]
+  }
  },
  "prehistory-protohistory": {
   "slug": "prehistory-protohistory",
@@ -2661,7 +3031,17 @@
    }
   ],
   "conclusion": "The Stone Age sequence shows technology and subsistence, not settlement, as the true marker of India's earliest human past.",
-  "sketch": "timeline — Pleistocene to Holocene with Palaeolithic, Mesolithic and Neolithic phases and their tool types"
+  "sketch": {
+   "kind": "flow",
+   "root": "Pre-history and Proto-history",
+   "branches": [
+    "Pleistocene to Holocene",
+    "Palaeolithic phase",
+    "Mesolithic phase",
+    "Neolithic phase",
+    "tool types"
+   ]
+  }
  },
  "regional-states-gupta-era": {
   "slug": "regional-states-gupta-era",
@@ -2729,7 +3109,18 @@
    }
   ],
   "conclusion": "Regional states were not a lapse from empire but the working form of early medieval polity, with legitimate power dispersed across courts, temples and agrarian magnates.",
-  "sketch": "map — Pallava, Chalukya, Rashtrakuta, Pratihara and Pala territories with Kanauj and the Deccan marked"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Regional States During Gupta Era",
+   "branches": [
+    "Pallava",
+    "Chalukya",
+    "Rashtrakuta",
+    "Pratihara",
+    "Pala",
+    "Kanauj and Deccan"
+   ]
+  }
  },
  "revolution-counter-revolution": {
   "slug": "revolution-counter-revolution",
@@ -2801,7 +3192,17 @@
    }
   ],
   "conclusion": "Counter-revolution held the centre but nationalism, once conceded in Greece and Latin America, proved the durable force that ultimately shattered the conservative order.",
-  "sketch": "timeline — 1815 Vienna → 1820s periphery → 1830 France/Belgium → 1848 centre, with a counter-revolution arrow running through"
+  "sketch": {
+   "kind": "flow",
+   "root": "European revolutions",
+   "branches": [
+    "1815 Vienna",
+    "1820s periphery",
+    "1830 France Belgium",
+    "1848 centre",
+    "counter-revolution arrow"
+   ]
+  }
  },
  "social-cultural-developments": {
   "slug": "social-cultural-developments",
@@ -2877,7 +3278,18 @@
    }
   ],
   "conclusion": "The reformist turn was less a moral awakening than the ideological expression of a confident industrial imperialism remaking India in its own image.",
-  "sketch": "flow chart — Orientalist Indomania (before 1813) → material, political, social and ideological factors → Anglicism and the civilising mission (after 1813)"
+  "sketch": {
+   "kind": "flow",
+   "root": "Industrial era education",
+   "branches": [
+    "Orientalist Indomania",
+    "Material factors",
+    "Political factors",
+    "Social factors",
+    "Ideological factors",
+    "Anglicism civilising mission"
+   ]
+  }
  },
  "social-religious-reform": {
   "slug": "social-religious-reform",
@@ -2925,7 +3337,18 @@
    }
   ],
   "conclusion": "The Virashaivas were a genuine attempt at social reform, mounting a devotional challenge to caste and ritual from within Shaivism.",
-  "sketch": "mind-map — Basava at centre → caste critique, gender, work is worship, Vachanas, Ishtalinga"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Virashaiva Lingayat movement",
+   "branches": [
+    "Basava",
+    "Caste critique",
+    "Gender",
+    "Work is worship",
+    "Vachanas",
+    "Ishtalinga"
+   ]
+  }
  },
  "society-culture-economy-13-14c": {
   "slug": "society-culture-economy-13-14c",
@@ -2981,7 +3404,17 @@
    }
   ],
   "conclusion": "The 13th and 14th centuries laid a Persianate, agrarian and courtly foundation on which the cultural efflorescence of the Baburnama later stood.",
-  "sketch": "mind-map — political, agrarian, urban and cultural spheres with Baburnama as the illustrative node"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "13th-14th century society",
+   "branches": [
+    "Political sphere",
+    "Agrarian sphere",
+    "Urban sphere",
+    "Cultural sphere",
+    "Baburnama"
+   ]
+  }
  },
  "thirteenth-century": {
   "slug": "thirteenth-century",
@@ -3049,7 +3482,16 @@
    }
   ],
   "conclusion": "The Sultanate was a laboratory of kingship and cultural synthesis, its Persian chronicles and regional manuals together revealing a state and society in continuous negotiation.",
-  "sketch": "timeline — Balban to Muhammad bin Tughlaq, annotating shifts in kingship and nobility"
+  "sketch": {
+   "kind": "flow",
+   "root": "Delhi Sultanate political thought",
+   "branches": [
+    "Balban",
+    "Kingship shifts",
+    "Nobility shifts",
+    "Muhammad bin Tughlaq"
+   ]
+  }
  },
  "unification-europe": {
   "slug": "unification-europe",
@@ -3121,7 +3563,18 @@
    }
   ],
   "conclusion": "Europe integrated not from idealism alone but from fear of war, fear of the superpowers and the hard logic of economic recovery; Maastricht was the political settlement of that long bargain.",
-  "sketch": "timeline — 1947 Benelux → 1948 Brussels → 1949 NATO → 1951 ECSC → 1958 EEC → 1967 EC → 1991 Maastricht"
+  "sketch": {
+   "kind": "flow",
+   "root": "Unification of Europe",
+   "branches": [
+    "1947 Benelux",
+    "1948 Brussels",
+    "1949 NATO",
+    "1951 ECSC",
+    "1958 EEC",
+    "1967 EC"
+   ]
+  }
  },
  "world-after-wwii": {
   "slug": "world-after-wwii",
@@ -3193,7 +3646,18 @@
    }
   ],
   "conclusion": "The Cold War grew less from any single act than from accumulated mutual suspicion — ideological, historical and compounded by the conduct of the war itself.",
-  "sketch": "timeline — 1917, 1939, 1943, 1944, 1945 (Yalta, Potsdam, Hiroshima) along one axis with the rising distrust marked above"
+  "sketch": {
+   "kind": "flow",
+   "root": "Cold War origins",
+   "branches": [
+    "1917",
+    "1939",
+    "1943",
+    "1944",
+    "1945 Yalta Potsdam Hiroshima",
+    "Rising distrust"
+   ]
+  }
  },
  "world-wars": {
   "slug": "world-wars",
@@ -3261,6 +3725,15 @@
    }
   ],
   "conclusion": "The Eastern Question was less a problem of the Ottoman Empire than a problem of European rivalry, and its unresolved tensions fed directly into the First World War.",
-  "sketch": "mind-map — Eastern Question at centre → Russian, British, Austrian, French interests branching out"
+  "sketch": {
+   "kind": "mindmap",
+   "root": "Eastern Question",
+   "branches": [
+    "Russian interests",
+    "British interests",
+    "Austrian interests",
+    "French interests"
+   ]
+  }
  }
 }
