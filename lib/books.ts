@@ -24,6 +24,9 @@ export type Book = {
 };
 
 export const BOOKS: Book[] = [
+  // One title in four sections: the question bank spans the whole syllabus, so
+  // it is offered wherever a reader might look for it.
+  { category: 'Ancient', value: 'Varied sources', label: 'Varied sources — question bank' },
   { category: 'Ancient', value: 'Ajeet Jha — A History of Ancient India', label: 'Ajeet Jha — A History of Ancient India' },
   { category: 'Ancient', value: 'Upinder Singh - Ancient & Early Medieval India', label: 'Upinder Singh - Ancient & Early Medieval India' },
   { category: 'Ancient', value: 'RS Sharma — Ancient India (Old NCERT)', label: 'RS Sharma — Ancient India (Old NCERT)' },
@@ -56,7 +59,11 @@ export const BOOKS: Book[] = [
   { category: 'World', value: 'Eric Hobsbawm - Age of Empire', label: 'Eric Hobsbawm - Age of Empire (1875-1914)' },
   { category: 'World', value: 'Eric Hobsbawm - Age of Extremes', label: 'Eric Hobsbawm - Age of Extremes (1914-1991)' },
   { category: 'World', value: 'David Thomson — Europe Since Napoleon', label: 'David Thomson — Europe Since Napoleon' },
+  { category: 'Medieval', value: 'Varied sources', label: 'Varied sources — question bank' },
+  { category: 'Modern', value: 'Varied sources', label: 'Varied sources — question bank' },
+  { category: 'World', value: 'Varied sources', label: 'Varied sources — question bank' },
 ];
+
 
 export const BOOK_CATEGORIES: BookCategory[] = ['Ancient', 'Medieval', 'Modern', 'World'];
 
