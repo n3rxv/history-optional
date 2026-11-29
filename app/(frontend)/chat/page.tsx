@@ -1819,7 +1819,7 @@ const CHAT_CSS = `
 .ch-sketch svg { width: 100%; max-width: 460px; height: auto; display: block; }
 .ch-sk-box { fill: var(--ch-card); stroke: var(--ch-line); stroke-width: 1; }
 .ch-sk-root { fill: var(--ch-soft); stroke: var(--accent); stroke-width: 1; }
-.ch-sk-line { fill: none; stroke: var(--ch-line); stroke-width: 1.4; }
+.ch-sk-line { fill: none; stroke: var(--text3); stroke-width: 1.5; opacity: 0.85; }
 .ch-sk-text { font-size: 11px; fill: var(--ch-text); font-family: var(--font-ui); }
 .ch-sk-text-root { font-weight: 600; }
 
