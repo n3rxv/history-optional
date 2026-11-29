@@ -1517,7 +1517,7 @@ const CHAT_CSS = `
 .ch-side-nav a:hover { background: var(--ch-soft); }
 .ch-side-nav a svg { color: var(--text2); }
 .ch-side-badge {
-  margin-left: auto; min-width: 22px; height: 22px; padding: 0 var(--space-1);
+  margin-left: auto; min-width: 30px; height: 30px; padding: 0 var(--space-1);
   display: inline-flex; align-items: center; justify-content: center;
   border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent); border-radius: var(--radius-sm); background: var(--accent-dim);
   font-size: 0.74rem; color: var(--accent-text);
@@ -1813,6 +1813,29 @@ const CHAT_CSS = `
 .ch-mark { font-size: 0.74rem; padding: var(--space-1) var(--space-2); border-radius: var(--radius-circle);
   border: 1px solid var(--ch-line); background: var(--ch-card); color: var(--ch-muted); cursor: pointer; }
 .ch-mark.on { border-color: var(--accent); color: var(--accent-text); background: var(--ch-soft); }
+
+.ch-sketch figcaption { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); }
+.ch-sk-expand { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px;
+  border: 1px solid var(--ch-line); border-radius: var(--radius-sm); background: var(--ch-card);
+  color: var(--ch-muted); cursor: pointer; }
+.ch-sk-expand:hover { color: var(--accent-text); border-color: var(--accent); }
+
+.ch-sk-modal { position: fixed; inset: 0; z-index: 80; display: flex; align-items: center; justify-content: center;
+  padding: var(--space-4); background: color-mix(in srgb, var(--text) 45%, transparent); }
+.ch-sk-card { display: flex; flex-direction: column; width: min(920px, 100%); height: min(78vh, 720px);
+  background: var(--ch-card); border: 1px solid var(--ch-line); border-radius: var(--radius-2xl);
+  box-shadow: var(--elev-3); overflow: hidden; }
+.ch-sk-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3);
+  padding: var(--space-3) var(--space-4); border-bottom: 1px solid var(--ch-line); }
+.ch-sk-title { font-weight: 600; font-size: 0.95rem; color: var(--ch-text); }
+.ch-sk-tools { display: flex; align-items: center; gap: var(--space-1); }
+.ch-sk-tools button { width: 30px; height: 30px; display: inline-flex; align-items: center; justify-content: center;
+  border: 1px solid var(--ch-line); border-radius: var(--radius-sm); background: var(--ch-card);
+  color: var(--ch-text); font-size: 1rem; line-height: 1; cursor: pointer; }
+.ch-sk-tools button:hover { border-color: var(--accent); color: var(--accent-text); }
+.ch-sk-pct { min-width: 44px; text-align: center; font-size: 0.78rem; color: var(--ch-muted); }
+.ch-sk-body { flex: 1; overflow: auto; padding: var(--space-4); background: var(--ch-ground); }
+.ch-sk-body svg { display: block; height: auto; }
 
 .ch-sketch { margin: var(--space-2-5) 0 var(--space-2); }
 .ch-sketch figcaption { font-size: 0.72rem; color: var(--ch-muted); margin-bottom: var(--space-0-5); }
