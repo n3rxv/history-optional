@@ -29,7 +29,12 @@ export type KeywordSheet = {
   sketch: string;
 };
 
+import generated from './keyword-sheets.generated.json';
+
 export const KEYWORD_SHEETS: Record<string, KeywordSheet> = {
+  // Built from the parsed HOT 500 answers; the three below are hand-written and
+  // win over a generated sheet of the same slug.
+  ...(generated as Record<string, KeywordSheet>),
   'sources-ancient-india': {
     slug: 'sources-ancient-india',
     title: 'Sources of Ancient Indian History',
@@ -78,6 +83,31 @@ export const KEYWORD_SHEETS: Record<string, KeywordSheet> = {
     sketch: 'mind-map — factors of urbanisation → trade, surplus, craft specialisation, standardisation, script',
   },
 
+  'thirteenth-century': {
+    slug: 'thirteenth-century',
+    title: 'The Thirteenth Century',
+    intro: {
+      directive: 'Open with the problem of kingship after the Ghurids: a new ruling class with no settled model, so each reign is an experiment in authority.',
+      mustInclude: ['Turkish nobility as the real constraint', 'Mongol pressure on the north-west'],
+    },
+    points: [
+      { term: 'Mongol expansion', gist: 'Central Asian conquests pushed refugees and armies towards the Indus after 1221' },
+      { term: 'Diplomatic dilemma', gist: 'sheltering the Khwarizmi prince risked Chinggis Khan; refusing him risked the Sultanate prestige' },
+      { term: 'Strategic neutrality', gist: 'Iltutmish refused refuge, avoided confrontation and secured the frontier without a battle' },
+      { term: 'Diplomatic pragmatism', gist: 'contained rivals, bought time and preserved the army for internal consolidation' },
+      { term: 'Razia, merit', gist: 'Gwalior campaign and administration; Minhaj calls her "the only man among the women"' },
+      { term: 'Razia, primogeniture', gist: 'nomination asserted royal discretion over noble preference and dynastic stability' },
+      { term: 'Razia, resistance', gist: 'Turkish aristocratic interest, gendered expectations and structural limits on royal authority' },
+      { term: 'Balban, kingship', gist: 'zill-i-ilahi and niyabat-i-khudai; the king as shadow of God, answerable to none' },
+      { term: 'Balban, court discipline', gist: 'sijda and paibos; Persian ceremonial to separate the crown from the nobility' },
+      { term: 'Balban, nobility', gist: 'broke the Chahalgani, punished disobedience, promoted loyalty over lineage' },
+      { term: 'Balban, Mongols', gist: 'diwan-i-arz, barid and mumalik; fortified Lahore, Multan, Dipalpur, Sunam, Samana, Bathinda' },
+      { term: 'Balban, command', gist: 'Sher Khan and Prince Muhammad held the north-west; trust mattered as much as ability' },
+      { term: 'Tarikh tradition', gist: 'Juzjani and Barani wrote didactic court history; read their verdicts as advocacy, not record' },
+    ],
+    conclusion: 'Each experiment in authority overreached and was corrected by the next; the real struggle was between the crown and the Turkish nobility.',
+    sketch: 'flow — Ghurid legacy → Iltutmish (Mongols, Razia) → Balban (kingship, frontier) → Khalji correction',
+  },
   'mauryan-empire': {
     slug: 'mauryan-empire',
     title: 'Mauryan Empire',
@@ -145,7 +175,7 @@ Return ONLY the answer. No preamble, no "here is", no note about length, no sour
 STRUCTURE
 - One opening paragraph of 3–4 lines that does what this instruction says: ${sheet.intro.directive}
 - It must establish: ${sheet.intro.mustInclude.join('; ')}.
-- Then the points below, numbered, in this order. Each point opens with its term in bold, followed by an em dash or arrow, then at most 15 words.
+- Then the numbered points, chosen from the list below to answer the question asked: keep their order, drop those that do not bear on it. Each point opens with its term in bold, followed by an em dash or arrow, then at most 15 words.
 - Close in 2–3 lines landing this judgement: ${sheet.conclusion}
 - If a sketch helps, end with one line beginning "Sketch:" and this cue: ${sheet.sketch}
 
@@ -157,7 +187,7 @@ Target ${band.target} words, hard ceiling ${band.max}. The answer must end by wo
 Do not exceed ${band.max} words. The opening must be 2 lines, the closing 2 lines; together they take about ${RESERVE} words. The rest is the points.
 
 RULES
-- Every point above must appear. Never drop a term to save words; shorten the explanation instead.
+- Every point you use keeps its term. Never pad the answer with points about other rulers, periods or debates; shorter and on-topic beats complete and off-topic.
 - Historians go inline in brackets inside the point they support, never in a separate list.
 - Bold the term that opens each point; do not bold whole sentences.
 - No headings other than the points themselves, no tables, no markdown headers.
