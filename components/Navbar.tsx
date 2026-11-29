@@ -834,7 +834,9 @@ const NAV_CSS = `
 .nb-icon:hover { background: var(--ds-soft); color: var(--text); }
 .nb-lang {
   display: inline-flex; align-items: center; height: 34px; padding: 3px; gap: 2px;
-  background: var(--ds-soft); border: 1px solid var(--border2); border-radius: var(--radius-full); cursor: pointer;
+  background: color-mix(in srgb, var(--text) 6%, var(--bg));
+  border: 1px solid color-mix(in srgb, var(--text) 22%, transparent);
+  border-radius: var(--radius-full); cursor: pointer;
 }
 .nb-lang span { min-width: 30px; height: 26px; padding: 0 8px; display: inline-flex; align-items: center; justify-content: center; border-radius: var(--radius-full); font-family: var(--font-ui); font-size: 0.76rem; font-weight: 700; color: var(--text3); }
 .nb-lang span.on { background: var(--accent); color: var(--accent-on); box-shadow: none; }
