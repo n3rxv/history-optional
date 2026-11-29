@@ -5,7 +5,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { checkRateLimit, clientIp, tooManyRequests } from "@/lib/rateLimit";
 import type { ReactElement } from "react";
 import { renderToBuffer, Document, Page, Text, View, type DocumentProps } from "@react-pdf/renderer";
-import { s, WHITE, BLACK, TABLE_HEAD, TABLE_ALT, Header, Footer, EvalSectionHeader, fitDevanagari } from "./parts";
+import { s, WHITE, BLACK, RULE, BLUE, LIGHT_BLUE, TABLE_HEAD, TABLE_ALT, Header, Footer, EvalSectionHeader, fitDevanagari } from "./parts";
 import { ReportPDF, MapPDF, reportTooBig, mapTooBig, type ReportItem, type MapData } from "./report";
 
 // ── Helpers ──
@@ -28,6 +28,68 @@ function parseInlineEval(t: string): { text: string; bold?: boolean }[] {
 
 // ── Chat/PYQ PDF ──
 type Sketch = { kind: 'mindmap' | 'flow'; root: string; branches: string[] };
+
+/**
+ * The diagram as geometry, not as an indented list: a root box, a spine and
+ * one elbow per branch, drawn with absolutely positioned 0.8pt rules.
+ */
+function SketchPDF({ sketch }: { sketch: Sketch }) {
+  const rowH = 30;
+  const H = Math.max(92, sketch.branches.length * rowH + 12);
+  const rootW = 132, rootH = 34;
+  const junctionX = rootW + 18;
+  const branchX = junctionX + 16;
+  const branchW = 515 - branchX;
+  const mid = H / 2;
+  const ys = sketch.branches.map((_, i) => 8 + i * rowH + 11);
+
+  if (sketch.kind === 'flow') {
+    return (
+      <View style={s.sketch} wrap={false}>
+        <Text style={s.sketchTitle}>DIAGRAM</Text>
+        <Text style={s.sketchRoot}>{sketch.root}</Text>
+        <View style={{ position: 'relative', height: sketch.branches.length * rowH }}>
+          {sketch.branches.map((b, i) => (
+            <View key={i}>
+              <View style={{ position: 'absolute', left: 40, top: i * rowH, width: 320, height: 24,
+                borderWidth: 0.8, borderColor: RULE, borderRadius: 4, justifyContent: 'center', paddingHorizontal: 6 }}>
+                <Text style={{ fontSize: 9, color: BLACK }}>{b}</Text>
+              </View>
+              {i < sketch.branches.length - 1 && (
+                <View style={{ position: 'absolute', left: 200, top: i * rowH + 24, width: 0.8, height: rowH - 24, backgroundColor: RULE }} />
+              )}
+            </View>
+          ))}
+        </View>
+      </View>
+    );
+  }
+
+  return (
+    <View style={s.sketch} wrap={false}>
+      <Text style={s.sketchTitle}>DIAGRAM</Text>
+      <View style={{ position: 'relative', height: H }}>
+        <View style={{ position: 'absolute', left: 0, top: mid - rootH / 2, width: rootW, height: rootH,
+          borderWidth: 1, borderColor: BLUE, borderRadius: 6, backgroundColor: LIGHT_BLUE,
+          justifyContent: 'center', paddingHorizontal: 6 }}>
+          <Text style={{ fontSize: 9, color: BLACK, textAlign: 'center' }}>{sketch.root}</Text>
+        </View>
+        <View style={{ position: 'absolute', left: rootW, top: mid, width: junctionX - rootW, height: 0.8, backgroundColor: RULE }} />
+        <View style={{ position: 'absolute', left: junctionX, top: ys[0], width: 0.8,
+          height: Math.max(0.8, ys[ys.length - 1] - ys[0]), backgroundColor: RULE }} />
+        {sketch.branches.map((b, i) => (
+          <View key={i}>
+            <View style={{ position: 'absolute', left: junctionX, top: ys[i], width: branchX - junctionX, height: 0.8, backgroundColor: RULE }} />
+            <View style={{ position: 'absolute', left: branchX, top: ys[i] - 11, width: branchW, height: 24,
+              borderWidth: 0.8, borderColor: RULE, borderRadius: 4, justifyContent: 'center', paddingHorizontal: 6 }}>
+              <Text style={{ fontSize: 9, color: BLACK }}>{b}</Text>
+            </View>
+          </View>
+        ))}
+      </View>
+    </View>
+  );
+}
 
 function ChatPDF({ markdownText, questionText, dateStr, sketch }: { markdownText: string; questionText?: string; dateStr: string; sketch?: Sketch }) {
   const lines = markdownText.split("\n");
@@ -99,18 +161,7 @@ function ChatPDF({ markdownText, questionText, dateStr, sketch }: { markdownText
           );
           return <Text key={idx} style={s.para}>{el.text}</Text>;
         })}
-        {sketch && sketch.branches.length > 0 && (
-          <View style={s.sketch} wrap={false}>
-            <Text style={s.sketchTitle}>DIAGRAM</Text>
-            <Text style={s.sketchRoot}>{sketch.root}</Text>
-            {sketch.branches.map((b, i) => (
-              <View key={i} style={s.sketchRow}>
-                <Text style={s.sketchRail}>{sketch.kind === 'flow' ? '↓' : '├─'}</Text>
-                <Text style={s.sketchText}>{b}</Text>
-              </View>
-            ))}
-          </View>
-        )}
+        {sketch && sketch.branches.length > 0 && <SketchPDF sketch={sketch} />}
         <Footer />
       </Page>
     </Document>
