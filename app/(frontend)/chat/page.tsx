@@ -36,6 +36,11 @@ type Message = {
   isMentor?: boolean;
   /** Set when the answer was asked for as a Mains answer. */
   format?: 'mains';
+  /** Keyword-answer mode: the band it was written in and the terms it could not fit. */
+  keywords?: {
+    marks: number; words: number; band: { min: number; max: number }; inBand: boolean;
+    surplus: { term: string; gist: string }[];
+  };
   /** The follow-up the server suggested after this answer. */
   next?: string;
   /** The research steps behind this answer and how long they took. */
@@ -49,7 +54,7 @@ type ChatHistoryEntry = {
   updatedAt: number;
 };
 
-type Style = 'concise' | 'elaborative' | 'mains';
+type Style = 'concise' | 'elaborative' | 'mains' | 'keyword';
 /** Answers come in full prose unless the reader asks for quick notes or a Mains answer. */
 const DEFAULT_STYLE: Style = 'elaborative';
 
@@ -65,6 +70,7 @@ const CHAT_PANEL_KEY = 'ho_chat_panel';
 const FREE_CHATS = 3;
 const SOURCES_MARKER = '\n__SOURCES__';
 const NEXT_MARKER = '\n__NEXT__';
+const KEYWORDS_MARKER = '\n__KEYWORDS__';
 
 function newId() {
   return typeof crypto !== 'undefined' && 'randomUUID' in crypto ? crypto.randomUUID() : String(Date.now());
@@ -430,6 +436,7 @@ function ChatContent() {
   const [mentorMode, setMentorMode] = useState(false);
   const [brainstormMode, setBrainstormMode] = useState(false);
   const [responseStyle, setResponseStyle] = useState<Style>(DEFAULT_STYLE);
+  const [marks, setMarks] = useState<10 | 15 | 20>(15);
   const [pdfBase64, setPdfBase64] = useState<string | null>(null);
   const [pdfName, setPdfName] = useState<string | null>(null);
   const [dragOver, setDragOver] = useState(false);
@@ -784,6 +791,8 @@ function ChatContent() {
           mentorMode: mentor,
           brainstormMode: brainstorm,
           responseStyle: mentor || brainstorm ? undefined : (responseStyle === 'mains' ? 'concise' : responseStyle),
+          keywordMode: !mentor && !brainstorm && responseStyle === 'keyword',
+          marks,
           format,
           stages: true,
         }),
@@ -813,14 +822,23 @@ function ChatContent() {
       let full = '';
       let sources: Source[] = [];
       let next: string | undefined;
+      let keywords: Message['keywords'];
       const render = () => {
         let display = full;
+        // Keyword-answer metadata sits between the answer and the sources.
+        const kwIdx = display.indexOf(KEYWORDS_MARKER);
+        if (kwIdx !== -1) {
+          try { keywords = JSON.parse(display.slice(kwIdx + KEYWORDS_MARKER.length)); } catch { /* not all here yet */ }
+          const end = display.indexOf(SOURCES_MARKER);
+          display = display.slice(0, kwIdx) + (end !== -1 ? display.slice(end) : '');
+        }
         const idx = full.indexOf(SOURCES_MARKER);
         if (idx !== -1) {
           // The list arrives last and may be split across reads; keep the
           // answer text clean and take the list once it parses.
           try { sources = JSON.parse(full.slice(idx + SOURCES_MARKER.length)); } catch { /* not all here yet */ }
-          display = full.slice(0, idx);
+          const cut = display.indexOf(SOURCES_MARKER);
+          display = cut !== -1 ? display.slice(0, cut) : display;
         }
         // The suggested follow-up comes just before the sources.
         const n = display.indexOf(NEXT_MARKER);
@@ -830,7 +848,7 @@ function ChatContent() {
         }
         setMessages(prev => {
           const updated = [...prev];
-          updated[updated.length - 1] = { role: 'assistant', content: display, sources, isMentor: mentor, format, next, trace };
+          updated[updated.length - 1] = { role: 'assistant', content: display, sources, isMentor: mentor, format, next, trace, keywords };
           return updated;
         });
       };
@@ -907,11 +925,13 @@ function ChatContent() {
     concise: langHi ? 'संक्षिप्त नोट्स' : 'Quick notes',
     elaborative: langHi ? 'विस्तृत' : 'Detailed',
     mains: langHi ? 'मुख्य परीक्षा उत्तर' : 'Mains answer',
+    keyword: langHi ? 'कीवर्ड उत्तर' : 'Keyword answer',
   };
   const styleDesc: Record<Style, string> = {
     concise: langHi ? 'बिंदुओं में, जल्दी' : 'Points, quickly',
     elaborative: langHi ? 'पूरा गद्य, हर पहलू' : 'Full prose, every angle',
     mains: langHi ? 'भूमिका, शीर्षकों में बिंदु, निष्कर्ष' : 'Intro, headed points, conclusion',
+    keyword: langHi ? 'शब्द-सीमा में, हर कीवर्ड के साथ' : 'Term-first, every keyword, exam length',
   };
 
   // With a PDF attached the input asks about the PDF, as a plain placeholder.
@@ -931,19 +951,34 @@ function ChatContent() {
       <div className="ch-menu-scrim" onClick={() => setToolsOpen(false)} />
       <div className="ch-menu" role="menu">
         <div className="ch-menu-label">{langHi ? 'उत्तर की शैली' : 'Answer style'}</div>
-        {(['concise', 'elaborative', 'mains'] as Style[]).map(s => (
+        {(['concise', 'elaborative', 'mains', 'keyword'] as Style[]).map(s => (
           <button
             key={s}
             role="menuitemradio"
             aria-checked={responseStyle === s}
             className={`ch-menu-item${responseStyle === s ? ' on' : ''}`}
             disabled={mentorMode || brainstormMode}
-            onClick={() => { setResponseStyle(s); setToolsOpen(false); }}
+            onClick={() => { setResponseStyle(s); if (s !== 'keyword') setToolsOpen(false); }}
           >
             <span className="ch-menu-radio" />
             <span className="ch-menu-text"><strong>{styleLabel[s]}</strong><span>{styleDesc[s]}</span></span>
           </button>
         ))}
+        {responseStyle === 'keyword' && !mentorMode && !brainstormMode && (
+          <div className="ch-marks" role="radiogroup" aria-label={langHi ? 'अंक' : 'Marks'}>
+            {([10, 15, 20] as const).map(m => (
+              <button
+                key={m}
+                role="radio"
+                aria-checked={marks === m}
+                className={`ch-mark${marks === m ? ' on' : ''}`}
+                onClick={() => setMarks(m)}
+              >
+                {m} · {m === 10 ? 150 : m === 15 ? 200 : 250}
+              </button>
+            ))}
+          </div>
+        )}
         {(mentorMode || brainstormMode) && (
           <div className="ch-menu-note">{langHi ? 'मेंटर और ब्रेनस्टॉर्म अपना ढाँचा ख़ुद चुनते हैं।' : 'Mentor and Brainstorm use their own format.'}</div>
         )}
@@ -1020,7 +1055,7 @@ function ChatContent() {
   }
   if (mentorMode && subscribed) tags.push(<span key="mentor" className="ch-tag">🎓 {langHi ? 'मेंटर' : 'Mentor'}<button onClick={() => setMentorMode(false)} aria-label={langHi ? 'हटाएँ' : 'Remove'}>✕</button></span>);
   if (brainstormMode && subscribed) tags.push(<span key="brain" className="ch-tag">💡 {langHi ? 'ब्रेनस्टॉर्म' : 'Brainstorm'}<button onClick={() => setBrainstormMode(false)} aria-label={langHi ? 'हटाएँ' : 'Remove'}>✕</button></span>);
-  if (responseStyle !== DEFAULT_STYLE && !mentorMode && !brainstormMode) tags.push(<span key="style" className="ch-tag">{styleLabel[responseStyle]}<button onClick={() => setResponseStyle(DEFAULT_STYLE)} aria-label={langHi ? 'हटाएँ' : 'Remove'}>✕</button></span>);
+  if (responseStyle !== DEFAULT_STYLE && !mentorMode && !brainstormMode) tags.push(<span key="style" className="ch-tag">{styleLabel[responseStyle]}{responseStyle === 'keyword' ? ` · ${marks}` : ''}<button onClick={() => setResponseStyle(DEFAULT_STYLE)} aria-label={langHi ? 'हटाएँ' : 'Remove'}>✕</button></span>);
   if (pdfName) tags.push(<span key="pdf" className="ch-tag ch-tag-pdf">📄 <span className="ch-tag-name">{pdfName}</span><button onClick={clearPdf} aria-label={langHi ? 'हटाएँ' : 'Remove'}>✕</button></span>);
 
   const composer = (
@@ -1220,6 +1255,9 @@ function ChatContent() {
                           dangerouslySetInnerHTML={{ __html: sanitize(formatMessage(msg.content, sources)) }}
                         />
                       )}
+                      {!streaming && msg.keywords && msg.keywords.surplus.length > 0 && (
+                        <KeywordSurplus data={msg.keywords} langHi={langHi} />
+                      )}
                       {!streaming && (
                         <div className="ch-ai-actions">
                           <DownloadPDFButton content={msg.content} question={question} langHi={langHi} />
@@ -1312,6 +1350,29 @@ export default function ChatPage() {
 // Every colour is a theme token, so the page follows the site's dark and light
 // setting, in the site's own vocabulary: the neutral ground, lapis for what is
 // primary, selected or a link, and gold only where something is premium.
+
+function KeywordSurplus({ data, langHi }: { data: NonNullable<Message['keywords']>; langHi: boolean }) {
+  const [open, setOpen] = useState(false);
+  const more = data.surplus.length;
+  return (
+    <div className="ch-kw">
+      <div className="ch-kw-meta">
+        {data.words} / {data.band.max} {langHi ? 'शब्द' : 'words'} · {data.marks} {langHi ? 'अंक' : 'marks'}
+      </div>
+      <button type="button" className="ch-kw-toggle" aria-expanded={open} onClick={() => setOpen(o => !o)}>
+        <span className={`ch-kw-chev${open ? ' open' : ''}`} aria-hidden="true">▸</span>
+        {more} {langHi ? 'और कीवर्ड — शब्द-सीमा से बाहर' : `more keywords — outside the word limit`}
+      </button>
+      {open && (
+        <ul className="ch-kw-list">
+          {data.surplus.map(p => (
+            <li key={p.term}><strong>{p.term}</strong> — {p.gist}</li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
 
 const CHAT_CSS = `
 /* The chat is a full-screen app. With the footer below it the window could
@@ -1725,6 +1786,21 @@ const CHAT_CSS = `
 .ch-menu-item.on .ch-menu-radio { border: 5px solid var(--accent); }
 .ch-menu-item.on .ch-menu-check { background: var(--accent); border-color: var(--accent); box-shadow: inset 0 0 0 3px var(--ch-card); }
 .ch-menu-item.on .ch-menu-text strong { color: var(--accent-text); }
+
+.ch-marks { display: flex; gap: 6px; padding: 2px 12px 10px 38px; }
+.ch-mark { font-size: 0.74rem; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--ch-line);
+  background: var(--ch-card); color: var(--ch-muted); cursor: pointer; }
+.ch-mark.on { border-color: var(--accent); color: var(--accent-text); background: var(--ch-soft); }
+
+.ch-kw { margin-top: 10px; }
+.ch-kw-meta { font-size: 0.72rem; color: var(--ch-muted); margin-bottom: 2px; }
+.ch-kw-toggle { display: flex; align-items: center; gap: 6px; font-size: 0.8rem; color: var(--accent-text);
+  background: none; border: none; padding: 2px 0; cursor: pointer; }
+.ch-kw-chev { display: inline-block; transition: transform 0.15s ease; }
+.ch-kw-chev.open { transform: rotate(90deg); }
+.ch-kw-list { margin: 6px 0 0; padding-left: 18px; font-size: 0.84rem; color: var(--ch-muted); }
+.ch-kw-list li { margin-bottom: 3px; }
+.ch-kw-list strong { color: var(--ch-text); }
 .ch-menu-icon { display: inline-flex; color: var(--text2); margin-top: 1px; }
 
 /* ── Conversation ── */

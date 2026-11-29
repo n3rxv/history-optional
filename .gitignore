@@ -80,3 +80,6 @@ design/
 # UIDs and Razorpay payment identifiers, and data/book_chunks.jsonl is ~1 GB.
 # Neither belongs in git.
 /data/
+
+# Derived: parsed HOT 500 question/answer pairs
+scripts/keyword-sheets/work/

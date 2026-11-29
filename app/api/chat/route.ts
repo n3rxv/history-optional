@@ -5,6 +5,9 @@ import { checkRateLimit, clientIp, tooManyRequests } from '@/lib/rateLimit';
 import { consumeUsage, releaseUsage } from '@/lib/usageQuota';
 import { createSentenceGate } from '@/lib/citationGate';
 import { suggestNext } from '@/lib/chatNext';
+import { detectTopic } from '@/lib/detectTopic';
+import { KEYWORD_SHEETS, keywordPrompt, splitPoints } from '@/lib/keywordSheets';
+import { generateInBand } from '@/lib/keywordAnswer';
 
 export const maxDuration = 90;
 import { createClient } from "@supabase/supabase-js";
@@ -81,7 +84,7 @@ export async function POST(req: NextRequest) {
   
   // ── Main request handler ────────────────────────────────────────
   try {
-    const { messages, bookMode, bookTitle, pdf_base64, pdf_name, lang, mentorMode, responseStyle, brainstormMode, format, stages } = await req.json();
+    const { messages, bookMode, bookTitle, pdf_base64, pdf_name, lang, mentorMode, responseStyle, brainstormMode, format, stages, keywordMode, marks } = await req.json();
     // Brainstorm is a paid mode, and the client's say-so is not a subscription.
     const brainstorm = Boolean(brainstormMode) && (isPremium || isOwner);
     // One message can ask for a Mains answer whatever the chosen style is:
@@ -275,6 +278,58 @@ ${STYLE_RULE}${pdf_base64 ? "\n\nThe user has uploaded a PDF. Analyze it careful
             stage({ id: 'pdf', name: pdf_name ?? null });
           }
           stage({ id: 'write' });
+
+          // Keyword answer mode: a sheet-driven, buffered answer. Buffered
+          // because the length is checked before anything is shown, and a
+          // stream cannot be un-sent.
+          if (keywordMode && !mentorMode && !brainstorm && !pdf_base64) {
+            const marksIn = [10, 15, 20].includes(Number(marks)) ? Number(marks) : 15;
+            const topic = detectTopic(lastQ);
+            const sheet = topic ? KEYWORD_SHEETS[topic.slug] : undefined;
+            if (!sheet) {
+              send('No keyword sheet for this topic yet. Try another topic from the syllabus.');
+              send('\n__SOURCES__' + JSON.stringify([]));
+              return;
+            }
+
+            const kwSystem = keywordPrompt(sheet, marksIn, lang === 'hi' ? 'hi' : 'en')
+              + (grounding.ragContext ? `\n\nBOOK PASSAGES (may be cited as [Source #N]):\n\n${grounding.ragContext}` : '');
+
+            const callModel = async (extra?: string) => {
+              const msgs = messages.map((m: any, i: number) => (
+                i === messages.length - 1 && extra
+                  ? { role: m.role, content: `${m.content}\n\n${extra}` }
+                  : { role: m.role, content: m.content }
+              ));
+              const deepseek = lang === 'hi' ? null : deepseekClient();
+              const client: any = deepseek ?? anthropicClient();
+              const res = await client.messages.create({
+                model: deepseek ? 'deepseek-flash' : 'claude-haiku-4-5-20251001',
+                max_tokens: 1400,
+                system: kwSystem,
+                messages: msgs,
+                ...(deepseek ? { thinking: { type: 'disabled' } } : {}),
+              });
+              return (res.content ?? [])
+                .filter((b: any) => b.type === 'text')
+                .map((b: any) => b.text)
+                .join('');
+            };
+
+            const result = await generateInBand(callModel, marksIn);
+            const { surplus } = splitPoints(sheet, marksIn);
+            send(result.text);
+            send('\n__KEYWORDS__' + JSON.stringify({
+              marks: marksIn,
+              words: result.words,
+              band: result.band,
+              inBand: result.inBand,
+              attempts: result.attempts,
+              surplus,
+            }));
+            send('\n__SOURCES__' + JSON.stringify(ragSources));
+            return;
+          }
 
           const systemPrompt = systemFor(grounding) + (lang === 'hi' ? '\n\nCRITICAL INSTRUCTION: You MUST respond ENTIRELY in Hindi (Devanagari script) regardless of the language of the question. Every single word of your response must be in Hindi. Do NOT use English even for technical terms — transliterate them. Historical names, dates, and places should use their Hindi equivalents. The one exception is citation markers: write them exactly as [Source #1] or [Source #1, #3], in English with Western digits, never translated, so they can be linked to their passages.' : '\n\nCRITICAL INSTRUCTION: You MUST respond ENTIRELY in English regardless of the language of the question.');
 
