@@ -837,7 +837,7 @@ const NAV_CSS = `
   background: var(--ds-soft); border: 1px solid var(--border2); border-radius: var(--radius-full); cursor: pointer;
 }
 .nb-lang span { min-width: 30px; height: 26px; padding: 0 8px; display: inline-flex; align-items: center; justify-content: center; border-radius: var(--radius-full); font-family: var(--font-ui); font-size: 0.76rem; font-weight: 700; color: var(--text3); }
-.nb-lang span.on { background: var(--ds-card); color: var(--text); box-shadow: var(--elev-1); }
+.nb-lang span.on { background: var(--accent); color: var(--accent-on); box-shadow: none; }
 /* The way to Premium: the gold of the plan itself, with a sheen that passes on hover. */
 .nb-premium { position: relative; isolation: isolate; overflow: hidden; flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 15px 0 12px; border: none; border-radius: var(--radius-full); background: var(--premium-fill); color: var(--premium-on); font: inherit; font-size: 0.88rem; font-weight: 800; letter-spacing: 0.01em; white-space: nowrap; cursor: pointer; box-shadow: inset 0 1px 0 rgba(255,255,255,0.35), inset 0 -1px 0 rgba(0,0,0,0.18), 0 3px 10px -3px color-mix(in srgb, var(--premium-text) 70%, transparent); }
 .nb-premium::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(110deg, transparent 35%, rgba(255,255,255,0.5) 50%, transparent 65%); transform: translateX(-130%); }
