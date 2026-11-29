@@ -71,13 +71,13 @@
   "conclusion": "Akbar's measures worked where they tied elite interest to the imperial system — mansabs, jagirs and matrimony — while the religious experiments remained an elite project whose reach fell short of its ambition.",
   "sketch": {
    "kind": "mindmap",
-   "root": "Rajput policy",
+   "root": "Akbar Rajput policy",
    "branches": [
-    "matrimonial",
-    "mansab",
-    "military",
-    "administrative",
-    "outcomes"
+    "Matrimonial alliances",
+    "Mansab recruitment",
+    "Military service",
+    "Administrative integration",
+    "Outcome reconciliation"
    ]
   }
  },
@@ -149,7 +149,7 @@
   "conclusion": "The period is best read as a transition — tribal assemblies and flexible varna giving way to Brahmanical hierarchy, ritual exclusion and urban society.",
   "sketch": {
    "kind": "flow",
-   "root": "Vedic social units",
+   "root": "Aryans Vedic period",
    "branches": [
     "Kula",
     "Grama",
@@ -164,81 +164,69 @@
   "slug": "birth-indian-nationalism",
   "title": "Birth of Indian Nationalism",
   "intro": {
-   "directive": "Open with the shift from the reforming industrial phase to the post-1857 conservative imperial phase, then frame nationalism as both a reaction to colonial rule and an unintended consequence of it.",
+   "directive": "Open with the dual stimuli — colonial cultural aggression and the spread of popular nationalism from the French Revolution — and lead to the formation of the Indian National Congress.",
    "mustInclude": [
-    "post-1857 conservative turn",
-    "divide and rule",
-    "reaction and unintended consequence"
+    "Act of 1813 and missionary expansion",
+    "French Revolution popular sovereignty",
+    "Indian National Conference 1883"
    ]
   },
   "points": [
    {
-    "term": "Industrial phase intervention",
-    "gist": "social legislation — female infanticide 1795, sati 1829, human sacrifice 1846, widow remarriage 1856; missionaries empowered by Act of 1813"
+    "term": "Colonial cultural aggression",
+    "gist": "Social reform legislation — female infanticide 1795, Sati 1829, human sacrifice 1846, Widow Remarriage 1856 — and missionary push after Act of 1813"
    },
    {
-    "term": "Objective of reform",
-    "gist": "transform Indian tastes to create demand for British goods and make rule palatable by westernising and Christianising India"
-   },
-   {
-    "term": "Backfire",
-    "gist": "social change from above provoked orthodox resentment, channelled against Company rule in the Great Revolt"
-   },
-   {
-    "term": "Financial phase conservatism",
-    "gist": "after 1857 Britain abandoned utilitarian and liberal civilising missions for non-intervention in social matters"
-   },
-   {
-    "term": "Social Darwinism",
-    "gist": "Spencer applied survival of the fittest to races; Fitzjames declared Europeans the master race, justifying permanent subjugation"
-   },
-   {
-    "term": "Racial segregation",
-    "gist": "discrimination moved from the imperial apparatus into social life; whites and Anglo-Indians segregated to preserve racial superiority"
-   },
-   {
-    "term": "Denial of self-rule",
-    "gist": "utilitarian vision of self-governed India discarded; Indians declared unfit to rule, British steady hand deemed necessary"
-   },
-   {
-    "term": "Divide and rule",
-    "gist": "diversity highlighted to deny a single Indian civilisation; society divided along communal lines, first Hindu-Muslim, later linguistic, caste, class and gender"
-   },
-   {
-    "term": "European origins",
-    "gist": "nationalism grew in the Enlightenment; Benedict Anderson's imagined community; Treaty of Westphalia 1648 gave territorial sovereignty"
+    "term": "Absentee sovereigntyship",
+    "gist": "Crown delegating Indian affairs to a private company; mal-administration and exploitation bred resentment"
    },
    {
     "term": "Popular nationalism",
-    "gist": "French Revolution turned subjects into citizens with popular sovereignty and natural rights; nationalism spread through colonisation"
+    "gist": "French Revolution turned subjects into citizens with popular sovereignty, natural rights, equality and limited government"
    },
    {
-    "term": "Colonial factors",
-    "gist": "western education, press, rail and road, economic integration and administrative unity created a pan-Indian middle class in the later nineteenth century"
+    "term": "Revolt of 1857",
+    "gist": "Storm centres — Meerut soldiers, Delhi Bahadur Shah Zafar, Kanpur Nana Saheb, Jhansi Rani Lakshmi Bai, Lucknow Begum Hazrat Mahal, Arrah Kunwar Singh"
    },
    {
-    "term": "Traditional patriotism",
-    "gist": "CA Bayly traces roots to pre-colonial sentiment attached to land, language and cult, before westernisation"
+    "term": "Nationalist historiography of 1857",
+    "gist": "VD Savarkar, KC Panikkar, JC Vidyalankar and Ashok Mehta portrayed it as a planned war of independence"
    },
    {
-    "term": "Partha Chatterjee",
-    "gist": "counters Anderson's denial of Indian intellectual agency; society imagined its nation in a private cultural sphere before political struggle"
+    "term": "Regional political organisations",
+    "gist": "From 1830s, bodies advocating Indian rights at home and overseas, creating consciousness of British misrule"
    },
    {
-    "term": "Nationalist historiography",
-    "gist": "Rig Veda's Bharat Rashtra, Jambudvipa as geo-cultural entity, Kautilya and Kalidasa on cultural unity; nationalism as spiritual, not cultural homogeneity"
+    "term": "Indian Association",
+    "gist": "Calcutta body formed by AM Bose and SN Banerjee; launched Indian National Conference in 1883 to mobilise nationalists"
+   },
+   {
+    "term": "Common action by 1880s",
+    "gist": "Growing appetite for joint action between regional organisations; choice between Indian National Conference and Indian National Congress"
+   },
+   {
+    "term": "Hume as lightning conductor",
+    "gist": "Nationalists used British help to shield the newborn movement from administrative wrath"
+   },
+   {
+    "term": "Moderate politics",
+    "gist": "Distinctly elite and urban in character, yet a retrospective view presents a more balanced opinion"
+   },
+   {
+    "term": "Extremist mobilisation",
+    "gist": "Leaders relied on religious appeals and cultural symbols to mobilise the masses"
    }
   ],
-  "conclusion": "Indian nationalism was neither a British gift nor a mere copy of Europe — it was forged in reaction to colonial humiliation and drew on indigenous cultural memory.",
+  "conclusion": "Indian nationalism was born not from a single event but from the convergence of colonial cultural aggression, revolutionary ideas of sovereignty and the organisational momentum of the 1880s.",
   "sketch": {
-   "kind": "flow",
-   "root": "Birth of Indian nationalism",
+   "kind": "mindmap",
+   "root": "Birth of Indian Nationalism",
    "branches": [
-    "Industrial phase reform",
-    "1857 revolt",
-    "Conservative racial phase",
-    "Divide and rule",
-    "Indian nationalism"
+    "Colonial cultural aggression",
+    "Popular nationalism",
+    "Revolt of 1857",
+    "Regional organisations",
+    "Indian National Congress"
    ]
   }
  },
@@ -314,7 +302,7 @@
   "conclusion": "Expansion was neither accident nor pure aggression but a mercantile logic that, once it held Bengal's revenues, made further conquest self-financing and ideologically justified.",
   "sketch": {
    "kind": "flow",
-   "root": "British expansion in India",
+   "root": "British expansion India",
    "branches": [
     "Plassey 1757",
     "Buxar 1764",
@@ -328,78 +316,70 @@
   "slug": "caste-ethnicity-post-1947",
   "title": "Caste and Ethnicity after 1947",
   "intro": {
-   "directive": "Open with the constitutional abolition of untouchability as a legal rupture, then ask whether formal equality could dissolve a social institution that law had never before touched.",
+   "directive": "Open with the paradox that constitutional abolition of untouchability did not dissolve caste as a structure of power, then frame the answer around political mobilisation, reservation politics and the ethnic question.",
    "mustInclude": [
-    "Article 17 abolishes untouchability",
-    "Ambedkar's constitutional morality warning",
-    "Poona Pact's reserved seats in joint electorates"
+    "Ambedkar and the Constitution's abolition of untouchability",
+    "Nehru's reservation dilemma",
+    "Mahad Satyagraha, 1927"
    ]
   },
   "points": [
    {
-    "term": "Ambedkar's constitutional design",
-    "gist": "Articles 15 and 16 bar caste discrimination; Article 46 directs promotion of SC, ST and weaker sections"
+    "term": "Ambedkar's foundational myths",
+    "gist": "Mahad Satyagraha (1927) and burning of Manusmriti asserted Dalit dignity and rejection of the Hindu sacred order"
    },
    {
-    "term": "Reservation architecture",
-    "gist": "Articles 330–342 reserve seats in legislatures and services for SCs and STs, initially ten years, repeatedly extended"
+    "term": "Constitutional abolition",
+    "gist": "Untouchability abolished and SC reserved constituencies created; reservation required broad-based often upper-caste majority support"
    },
    {
-    "term": "Poona Pact's structural trap",
-    "gist": "Reserved seats in joint electorates made Dalit candidates dependent on upper-caste Hindu votes, weakening the Scheduled Castes Federation"
+    "term": "Reservation's structural limit",
+    "gist": "SC reserved constituencies made it hard for genuinely Dalit-agenda candidates to win, perpetuating dependency"
    },
    {
-    "term": "Non-Brahman legacy",
-    "gist": "Phule, Justice Party (1917) and Periyar's Self-Respect Movement (1925); Madras introduced non-Brahman reservations in 1921"
+    "term": "Nehru's dilemma",
+    "gist": "He feared reservations perpetuated caste consciousness yet could not ignore pressure from numerically dominant OBC communities"
    },
    {
-    "term": "Dravidian electoral breakthrough",
-    "gist": "DMK under Annadurai won Tamil Nadu in 1967, defeating Congress and proving non-Brahman mobilization could unseat it"
+    "term": "Kanshi Ram's insight",
+    "gist": "Dalits needed their own party, not dependence on Congress or left parties; slogan 'Vote hamara, raj tumhara'"
    },
    {
-    "term": "Kalelkar Commission",
-    "gist": "First Backward Classes Commission (1953) listed 2,399 communities and recommended central reservations; Nehru shelved the report"
+    "term": "Mandal Commission, 1990",
+    "gist": "V.P. Singh implemented Mandal recommendations in August 1990; upper-caste students protested violently across north India"
    },
    {
-    "term": "State-level OBC expansion",
-    "gist": "Karnataka under Devaraj Urs, Tamil Nadu under DMK and AIADMK, and Bihar expanded backward caste reservations ahead of the Centre"
+    "term": "Dalit women's organisations",
+    "gist": "National Federation of Dalit Women (1995) highlighted sexual violence as caste assertion and exclusion from mainstream women's groups"
    },
    {
-    "term": "Mandal Commission",
-    "gist": "Second Backward Classes Commission (1979) under B.P. Mandal identified 3,743 OBC castes at 52% and recommended 27% reservation"
+    "term": "Representation vs equality",
+    "gist": "Dalit and OBC politicians often operated within the same patronage and corruption structures; the most marginalised saw little change"
    },
    {
-    "term": "Mandal implementation and backlash",
-    "gist": "V.P. Singh implemented it in August 1990; upper-caste student protests and self-immolations followed across north India"
+    "term": "Naxalite spread",
+    "gist": "Srikakulam 1968-70, then Bihar, Chhattisgarh, Jharkhand, Odisha forming the Red Corridor on tribal landlessness"
    },
    {
-    "term": "Indra Sawhney ruling",
-    "gist": "1992 judgment upheld OBC reservations but capped total reservation at 50% and excluded the creamy layer"
+    "term": "Bodo movement",
+    "gist": "Sought separate Bodoland homeland; partly addressed by Bodoland Territorial Council (2003) under the Sixth Schedule"
    },
    {
-    "term": "OBC party consolidation",
-    "gist": "Lohia's slogan of sixty out of hundred fed Samajwadi Party (1992), RJD (1997) and JD-U; Congress lost its Hindi-belt hegemony"
-   },
-   {
-    "term": "Dalit Panthers",
-    "gist": "Founded in Maharashtra in 1972 by Namdeo Dhasal, Raja Dhale and J.V. Pawar, inspired by the Black Panthers and Ambedkar"
-   },
-   {
-    "term": "Buddhist conversion",
-    "gist": "Ambedkar led roughly 500,000 followers into Navayana Buddhism at Nagpur in 1956 as an explicit rejection of caste Hinduism"
+    "term": "Ethnic grievance roots",
+    "gist": "Tribal landlessness, forest displacement, and police or landlord oppression provided fertile ground for Maoist mobilisation"
    }
   ],
-  "conclusion": "Law abolished untouchability and reserved seats, but caste survived as the organizing grammar of democratic politics, remade rather than erased.",
+  "conclusion": "Caste was abolished in law but survived in the structures of political patronage and economic exclusion, so representation advanced without delivering equality.",
   "sketch": {
-   "kind": "flow",
-   "root": "Caste and ethnicity after 1947",
+   "kind": "mindmap",
+   "root": "Caste and ethnicity",
    "branches": [
-    "Constitutional provisions",
-    "Poona Pact trap",
-    "Kalelkar",
-    "Mandal",
-    "OBC parties",
-    "Dalit assertion"
+    "Constitutional abolition",
+    "Reservation politics",
+    "Dalit mobilisation",
+    "Dalit women",
+    "Naxalism",
+    "Ethnic movements"
    ]
   }
  },
@@ -407,79 +387,82 @@
   "slug": "constitutional-developments",
   "title": "Constitutional Developments 1858–1935",
   "intro": {
-   "directive": "Open with the dynamic of colonial constitutional reform — concession to nationalism and instrument of division — then test each Act against the demand for responsible government.",
+   "directive": "Open by framing the constitutional reforms as instruments of colonial control that conceded the principle of representation without transferring real power, then test each Act against that standard.",
    "mustInclude": [
-    "1909 reforms drafted on the recommendations of a committee set up by Morley and Minto",
-    "Morley: 'we have sown dragon's teeth'",
-    "Morley–Minto as the shortest-lived constitutional mechanism"
+    "Morley: reforms to save the Raj",
+    "Montford Report: 1909 afforded no answer",
+    "Nehru on the isolating barrier of electorates"
    ]
   },
   "points": [
    {
-    "term": "Swadeshi pressure",
-    "gist": "Swadeshi Movement intensified nationalism and pressed the British to satisfy nationalist aspirations"
+    "term": "Context of reform",
+    "gist": "Nationalist demand for responsible government; British needing to create an impression of sincerity rather than concede it"
    },
    {
-    "term": "Moderate bargain",
-    "gist": "Moderates had withdrawn from Swadeshi on the promise of constitutional reforms, so the promise had to be honoured"
+    "term": "Crown rule, 1858",
+    "gist": "Transfer of power from Company to Crown; Secretary of State and Council of India; beginning of the direct Raj"
+   },
+   {
+    "term": "Indian Councils Act 1861",
+    "gist": "Nomination of non-official Indians to councils; modest legislative association, no real power"
+   },
+   {
+    "term": "Extensions of councils",
+    "gist": "Later nineteenth-century councils widened by nomination; Indians admitted as advisers, not representatives"
+   },
+   {
+    "term": "Morley-Minto 1909",
+    "gist": "Separate electorates for Muslims; franchise tied to property and education; official majority retained"
+   },
+   {
+    "term": "1909, what it conceded",
+    "gist": "Members could suggest amendments and seek grants for local bodies; no financial or legislative control over government"
+   },
+   {
+    "term": "Montford Report verdict",
+    "gist": "The 1909 reforms could afford no answer to Indian problems; pressure for further reform builds"
+   },
+   {
+    "term": "Dyarchy, 1919",
+    "gist": "Montagu-Chelmsford; transferred and reserved subjects; limited franchise; official control persisted at the centre"
+   },
+   {
+    "term": "Franchise, limits",
+    "gist": "Property and educational qualifications restrict the electorate; legislatures lacking real financial control"
    },
    {
     "term": "Divide and rule",
-    "gist": "the All India Muslim League's demand for separate electorates gave the British a ready opportunity to divide Indians"
+    "gist": "Muslim League's demand for separate electorates gave the British their opening; other groups followed suit"
    },
    {
-    "term": "Appearance of responsibility",
-    "gist": "British sought to create the impression of responsible government while merely expanding constitutional autonomy"
+    "term": "Nehru's barrier",
+    "gist": "Separate electorates isolated political groups, reversed centuries of amalgamation and grew with every extension of franchise"
    },
    {
-    "term": "Council composition",
-    "gist": "size of Imperial and Provincial Legislative Councils increased; Imperial Council kept an official majority, provinces a non-official non-elected majority"
+    "term": "Peasant and industry",
+    "gist": "Reforms failed to ease the tax burden on peasants or protect Indian industries"
    },
    {
-    "term": "Budget and questions",
-    "gist": "power to discuss but not vote the budget, to suggest amendments, and to ask supplementary questions on matters of public importance"
+    "term": "GoI Act 1935",
+    "gist": "Provincial autonomy; expanded franchise and separate electorates; the 1937 elections follow from it"
    },
    {
-    "term": "Indirect election",
-    "gist": "elected members chosen indirectly by local self-governing bodies and provincial legislatures; franchise limited by property and education"
-   },
-   {
-    "term": "Indian representation",
-    "gist": "one Indian elected to the Governor General's Executive Council — first Satyendra Prasad Sinha; two to the Secretary of State's India Council — KC Gupta and SH Bilgrami"
-   },
-   {
-    "term": "Separate electorates",
-    "gist": "granted to zamindars, the Bombay and Calcutta Chambers of Commerce, and Indian Musalmans"
-   },
-   {
-    "term": "Institutionalised communalism",
-    "gist": "Nehru's phrase for separate electorates; they became the sticking point between the Muslim League and Congress and bred further demands"
-   },
-   {
-    "term": "Morley's warning",
-    "gist": "'we have sown dragon's teeth and the harvest is bound to be bitter' — the Act's own author on its consequences"
-   },
-   {
-    "term": "Responsible government denied",
-    "gist": "collective responsibility absent; officials or appointees in the majority; no financial or legislative control over government"
-   },
-   {
-    "term": "Discretionary powers",
-    "gist": "Governors and the Governor General retained ordinance, veto and bill-certification powers"
-   },
-   {
-    "term": "Shortest-lived Act",
-    "gist": "Morley–Minto remained the shortest-lived constitutional mechanism the British introduced in India"
+    "term": "Overall assessment",
+    "gist": "Constitutional advance real but shallow; reforms reflect British insincerity and deepened communal divisions"
    }
   ],
-  "conclusion": "A reform that conceded discussion without responsibility and constitutionalised communalism, proving British liberalism a device of control rather than a transfer of power.",
+  "conclusion": "Each Act widened the arena of representation while keeping power reserved; the constitutional road built by the Raj became the instrument of its own political undoing.",
   "sketch": {
-   "kind": "mindmap",
-   "root": "Constitutional developments 1858–1935",
+   "kind": "flow",
+   "root": "Constitutional reforms",
    "branches": [
-    "Provisions granted",
-    "Powers withheld",
-    "Separate electorates"
+    "1858 Crown rule",
+    "1861 and later councils",
+    "1909 Morley-Minto",
+    "1919 Dyarchy",
+    "1935 Provincial autonomy",
+    "Divide and rule"
    ]
   }
  },
@@ -553,11 +536,11 @@
    "kind": "mindmap",
    "root": "Cultural traditions 750–1200",
    "branches": [
-    "Shruti genre",
-    "Persian genre",
-    "Sufi genre",
-    "Representative texts",
-    "What each reveals"
+    "Shruti texts",
+    "Persian texts",
+    "Sufi texts",
+    "Representative works",
+    "What revealed"
    ]
   }
  },
@@ -565,161 +548,165 @@
   "slug": "decolonization-underdevelopment",
   "title": "Decolonization and Underdevelopment",
   "intro": {
-   "directive": "Open by defining decolonization as a long, contested process rather than a gift, from 1776 to Eritrea 1993 and Palau 1994, then narrow to the post-war wave and ask what drove it and what it left behind.",
+   "directive": "Open by widening the frame beyond 1947 — decolonization ran from 1776 to Eritrea (1993) and Palau (1994) — then pose the question of why political freedom did not end economic subordination.",
    "mustInclude": [
-    "Atlantic Charter 1945 and self-determination",
-    "Japanese occupation of Asian colonies",
-    "nationalist movements forcing imperial retreat"
+    "American independence 1776 as the first decolonization",
+    "post-Second World War end of direct colonial rule in Asia",
+    "Eritrea 1993 and Palau 1994 as the last colonies"
    ]
   },
   "points": [
    {
-    "term": "Definition and span",
-    "gist": "liberation of colonies and emergence of new nations; 1776 to Eritrea 1993 and Palau 1994; focus on post-WWII wave"
+    "term": "Definition",
+    "gist": "Liberation of colonies and emergence of new nations; a long, arduous process rather than a single event"
    },
    {
-    "term": "Atlantic Charter",
-    "gist": "14 August 1945; promised self-judgment to all peoples; incorporated in UN Declaration January 1942; Caroline Elkins on the independence genie"
+    "term": "Chronology",
+    "gist": "Begins 1776 with American independence; continues over 200 years to Eritrea (1993) and Palau (1994)"
    },
    {
-    "term": "Charter's limits",
-    "gist": "USA seeking markets by removing colonial controls; cold war agenda soon violated the charter's promise"
+    "term": "Post-war wave",
+    "gist": "Second World War ended direct colonial rule; British, Dutch, French and Portuguese rule collapsed across Asia"
    },
    {
-    "term": "Japanese occupation",
-    "gist": "Japan occupied British, Dutch and French Asian colonies; armed Indonesian nationalists and encouraged movements to destabilise enemies"
+    "term": "Second World War parallel",
+    "gist": "The war's impact on Asio-African colonies is compared to the Napoleonic war's impact on Spanish Latin America"
    },
    {
-    "term": "UNO and self-determination",
-    "gist": "UNO supported self-determination from 1945; decolonization committee established 1962 to ensure every colony liberated"
+    "term": "Anti-colonial ideology",
+    "gist": "In the 1940s anti-colonial political ideology spread fast in India, Burma, Sri Lanka, Indonesia and Indochina; most colonies independent by 1950"
    },
    {
-    "term": "Cold War and NAM",
-    "gist": "Soviet pressure and US initiative; NAM stood for native self-determination and condemned colonial rule"
+    "term": "Driving factors",
+    "gist": "Intellectual, socio-cultural, political and economic forces together powered the decolonization process"
    },
    {
-    "term": "European decline",
-    "gist": "British, French and Dutch weakened after WWII; exchequers strained by reconstruction; European market more lucrative than colonial"
-   },
-   {
-    "term": "Colonial awakening",
-    "gist": "African soldiers absorbed western ideas in war and carried them home; nationalism and national movements proved decisive"
-   },
-   {
-    "term": "Anti-colonial movements",
-    "gist": "Quit India, Mau Mau in Kenya, bloody conflicts in Vietnam and Algeria forced overstretched powers to compromise"
+    "term": "United Nations role",
+    "gist": "From 1945 the UN supported the right of self-determination; a decolonization committee was set up in 1962"
    },
    {
     "term": "Two models",
-    "gist": "capitalist model in most Asian and African countries; communist party-led movements in China and Vietnam, soon drawn into cold war"
+    "gist": "Capitalist and Communist models of decolonization can be distinguished in the process"
    },
    {
-    "term": "Variation by power",
-    "gist": "France hardline, Britain softer; higher stakes such as settled population or investment meant slower vacating"
+    "term": "New middle class",
+    "gist": "A middle class produced by colonial rule emerged and became the carrier of anti-colonial politics"
    },
    {
-    "term": "Decolonization as misnomer",
-    "gist": "term implies smooth willing liberation; in fact powers left only when holding colonies became almost impossible"
+    "term": "Algeria",
+    "gist": "From 1954 the National Liberation Front (FLN) fought to end French rule and establish an independent Algerian state"
    },
    {
-    "term": "Asian liberation",
-    "gist": "India first in 1947 via Congress and Gandhi; Sri Lanka and Burma 1948; Philippines independent 1946 after US neo-colonial experiment and civil war 1946-57"
+    "term": "Settler colonialism",
+    "gist": "White settlers in South Africa won autonomy and then freedom from the metropole, imposing apartheid on the Bantu majority"
+   },
+   {
+    "term": "Apartheid",
+    "gist": "Not merely a racial policy but complete social segregation of the Black population, the worst form of racial discrimination"
+   },
+   {
+    "term": "Latin America",
+    "gist": "Freedom proved meaningless as the republics were transformed into semi-colonies of the USA"
+   },
+   {
+    "term": "Underdevelopment",
+    "gist": "Colonialism created an extractive economy for the metropole; African countries still export raw materials and import finished goods, perpetuating unequal power"
    }
   ],
-  "conclusion": "Decolonization was neither smooth nor voluntary; it was the product of imperial bankruptcy meeting organised anti-colonial nationalism, and it left underdevelopment as the colonial powers' lasting legacy.",
+  "conclusion": "Political decolonization was real but incomplete: the extractive economy outlived the flag, so underdevelopment, not independence, is the enduring colonial legacy.",
   "sketch": {
    "kind": "mindmap",
-   "root": "Decolonization and underdevelopment",
+   "root": "Decolonization",
    "branches": [
-    "International factors",
-    "Colonial-power factors",
-    "Colony-level factors",
-    "Decolonization outcomes"
+    "Chronology",
+    "Driving factors",
+    "UN role",
+    "Models",
+    "Settler colonialism",
+    "Underdevelopment"
    ]
   }
  },
  "disintegration-soviet-union": {
   "slug": "disintegration-soviet-union",
-  "title": "Disintegration of the Soviet Union and the Unipolar World",
+  "title": "Disintegration of Soviet Union & Unipolar World",
   "intro": {
-   "directive": "Open by situating the USSR as a 1922 union that became a superpower yet collapsed within seven decades, then pose the real question: structural failure or Gorbachev's reforms.",
+   "directive": "Open with the structural crisis of the command economy after the 1960s, then the political unravelling under Gorbachev, and only then the unipolar moment.",
    "mustInclude": [
-    "union treaty of 1922",
-    "superpower by the 1950s-60s",
-    "collapse announced 25 December 1991"
+    "USSR formed 1922 by union treaty",
+    "stagnation in the command economy after the 1960s",
+    "Berlin Wall's demolition and German unification"
    ]
   },
   "points": [
    {
-    "term": "Formation of the Union",
-    "gist": "1922 treaty signed by 12 former Russian empire members; Baltic states Estonia, Latvia, Lithuania integrated by Stalin in 1940"
+    "term": "Origins of the USSR",
+    "gist": "formed in 1922 when twelve members of the former Russian empire signed the union treaty"
    },
    {
-    "term": "Early success",
-    "gist": "rapid industrialisation and victory in the Second World War; superpower status within less than three decades"
+    "term": "Baltic incorporation",
+    "gist": "Estonia, Latvia and Lithuania integrated in 1940 under Stalin"
    },
    {
-    "term": "Economic stagnation",
-    "gist": "CIA estimates: GNP growth fell from about 5 per cent in the 1960s to 2-3 per cent in the 1970s, under 2 per cent in the 1980s"
+    "term": "Command economy",
+    "gist": "the state decided what, how much and for whom to produce, and at what price"
    },
    {
-    "term": "Command economy rigidities",
-    "gist": "centralised planning imposed uniformly, no private initiative, market forces absent, state fixing output and prices created inefficiency"
+    "term": "Rigidity and inefficiency",
+    "gist": "the rigid state system bred inefficiency and a serious economic crisis"
    },
    {
-    "term": "Energy-supplier trap",
-    "gist": "easy hydrocarbon earnings diverted attention from manufacturing; USSR lagged the USA in technology and missed the third industrial revolution"
+    "term": "Stagnation after the 1960s",
+    "gist": "the socialist command model stagnated; communism failed to raise living standards in Eastern Europe"
    },
    {
-    "term": "Cold War burden",
-    "gist": "arms race with the USA plus economic support to many third world nations strained the Russian economy"
+    "term": "Heavy industry bias",
+    "gist": "socialist industrialisation stressed heavy industry, producing scarcity of consumer goods"
    },
    {
-    "term": "Consumer goods scarcity",
-    "gist": "industrialisation founded on basic and heavy industries; dearth of consumer goods bred wider discontent among the people"
+    "term": "Third industrial revolution",
+    "gist": "the socialist world failed to catch up with the third industrial revolution"
    },
    {
-    "term": "Political unaccountability",
-    "gist": "single-party rule for about 70 years turned authoritarian; opaqueness and corruption grew in the 1970s while leaders made personal fortunes"
+    "term": "Glasnost and openness",
+    "gist": "openness of ideas, freedom of expression, free press, and release of political dissidents"
    },
    {
-    "term": "Ethnic nationalism",
-    "gist": "suppressed racial and cultural divisions resurfaced once Gorbachev relaxed the system; nationalism rose in Russia, Baltic republics, Ukraine, Georgia"
+    "term": "Eastern European fractures",
+    "gist": "Czechoslovakia split into Czech and Slovak Republics; Yugoslavia broke into six and later seven parts"
    },
    {
-    "term": "Prosperous republics' grievance",
-    "gist": "national feeling strongest in the prosperous areas, which resented paying to uplift backward Central Asian republics"
+    "term": "End of the iron curtain",
+    "gist": "demolition of the Berlin Wall, German unification and the end of the Warsaw Pact"
    },
    {
-    "term": "Glasnost",
-    "gist": "openness of ideas, freedom of expression and press, release of political dissidents; political liberty channelled into agitations and demonstrations"
+    "term": "New European order",
+    "gist": "EU and NATO enlarged; a new economic bloc, the EU, emerged with a spirit of unity"
    },
    {
-    "term": "Perestroika",
-    "gist": "economic restructuring with heavy-industry investment, partial liberalisation of small trade, wages linked to production; economy dropped 15 per cent during 1989-91"
+    "term": "Third World, not monolithic",
+    "gist": "the countries of the third world are not a monolithic group"
    },
    {
-    "term": "Demokratizatsiya",
-    "gist": "partial democratisation: direct election of local soviets, choice of candidate given to people, old parliament replaced by a new one"
+    "term": "Capitalist subservience",
+    "gist": "after liberation most nations accepted the capitalist model, making their economies subservient to the West"
    },
    {
-    "term": "Radical-conservative conflict",
-    "gist": "radicals encouraged ethnic division to strengthen themselves against conservatives; from April 1991 republics declared independence one by one"
-   },
-   {
-    "term": "Dissolution",
-    "gist": "Gorbachev announced dissolution on 25 December 1991; by 31 December all Soviet institutions closed and powers transferred to Russia"
+    "term": "NAM's rationale",
+    "gist": "created at Belgrade so smaller nations could have an effective say; individually they were not strong enough"
    }
   ],
-  "conclusion": "The collapse was structural in origin and accelerated by reform: a rigid command economy and unaccountable party could not survive glasnost and nationalism once the centre lost the will to coerce.",
+  "conclusion": "The unipolar moment was less a victory of one bloc than the collapse of a command system that could not deliver consumer goods or catch the third industrial revolution.",
   "sketch": {
    "kind": "flow",
-   "root": "Soviet disintegration",
+   "root": "Soviet collapse to unipolarity",
    "branches": [
-    "structural causes",
-    "Gorbachev's reforms",
-    "republic declarations",
-    "dissolution 1991"
+    "Command economy crisis",
+    "Glasnost",
+    "Eastern Europe fractures",
+    "Iron curtain falls",
+    "Unipolar order",
+    "NAM's role"
    ]
   }
  },
@@ -727,81 +714,82 @@
   "slug": "early-british-raj",
   "title": "Early Structure of the British Raj",
   "intro": {
-   "directive": "Open with the Company's problem after Plassey and Buxar — real power without the will or capacity to administer — and frame the early Raj as experiment adjusted to British needs and Indian ground realities.",
+   "directive": "Open with the Company as a trading body turned territorial power, then ask how its commercial exactions and fiscal crisis forced administrative change.",
    "mustInclude": [
-    "Diwani of Bengal 1765",
-    "Dual Government 1765-72",
-    "mercantile phase 1757-1813"
+    "Company's servants monopolised internal Bengal trade",
+    "1772 bankruptcy and £1 million loan request",
+    "Hastings' revenue experiments"
    ]
   },
   "points": [
    {
-    "term": "Mercantile phase, objectives",
-    "gist": "1757-1813: minimise bullion imports, maximise revenue to invest in trade, avoid wars without commercial gain"
+    "term": "Commercial exactions",
+    "gist": "Indian merchants forced to pay varied duties; Company servants undersold them in local markets"
    },
    {
-    "term": "Ring fence and subsidiary alliance",
-    "gist": "political policy of the phase: defensive ring-fencing and alliances rather than direct conquest and annexation"
+    "term": "Gomasta monopoly",
+    "gist": "Gomastas monopolised the grain trade, squeezing Indian traders further"
    },
    {
-    "term": "Administrative preference",
-    "gist": "no major restructuring; preserve Mughal structure with modifications, keep law and order cheap, make revenue extraction efficient"
+    "term": "Fiscal crisis",
+    "gist": "War spending, private-trade corruption and famines produced huge losses by 1772"
    },
    {
-    "term": "Clive's Dual Government",
-    "gist": "1765-72 dyarchy: Company took Diwani from the Emperor, Nizamat from the Subahdar; Nawab left name and shadow"
+    "term": "Loan of 1772",
+    "gist": "Verging on bankruptcy, the Company applied for £1 million from the British government"
    },
    {
-    "term": "Deputy Diwans",
-    "gist": "Mohammad Reza Khan for Bengal and Raja Shitab Roy for Bihar; Reza Khan also Deputy Nazim"
+    "term": "Revenue settlement, 1772",
+    "gist": "Five-year settlement; abolished in 1777 for a one-year scheme giving zamindars a role"
    },
    {
-    "term": "Land revenue reform",
-    "gist": "land revenue almost doubled; Indian collectors retained under inexperienced European supervision, breeding corruption"
+    "term": "European superintendence",
+    "gist": "Hastings' collection was indirect rule but introduced European oversight of Indian agency"
    },
    {
-    "term": "Craftsmen's distress",
-    "gist": "forced sales, high raw material prices, low or no wages; artisans cut their thumbs; craft secrets extracted; Bolts documented gomastah oppression"
+    "term": "Hastings' failure",
+    "gist": "Hastings himself conceded little more than a series of unsuccessful experiments in revenue control"
    },
    {
-    "term": "Merchants and monopoly",
-    "gist": "Company servants monopolised Bengal's internal trade, undersold Indian merchants; gomasta monopoly in the grain trade"
+    "term": "Orientalist knowledge project",
+    "gist": "Hastings and friends studied India's culture, religion, history and language for governance"
    },
    {
-    "term": "Peasantry and tax farming",
-    "gist": "over-assessment, harsh collection, revenue farming to the highest bidder; crops failed and smallpox spread"
+    "term": "Knowledge as control",
+    "gist": "Adequate knowledge of the ruled was deemed necessary to keep India under the Company's thumb"
    },
    {
-    "term": "Famine of 1770",
-    "gist": "massive Bengal famine; neither Nawab nor Company cared for the people, while the giant drain of wealth continued"
+    "term": "Wellesley's college",
+    "gist": "Founded to train European civil servants in Oriental culture, tradition, law and administration"
    },
    {
-    "term": "Warren Hastings",
-    "gist": "planted British elements on the Mughal system without overhauling it"
+    "term": "Orientalist school, legacy",
+    "gist": "Shaped colonial knowledge and policy, giving stability and legitimacy; also strengthened retrogressive Indian forces"
    },
    {
-    "term": "Cornwallis",
-    "gist": "guided by a sense of British egoism, belief in the supremacy of British institutions"
+    "term": "Integration under Viceroy",
+    "gist": "Indian rulers fitted into a common hierarchy subordinate to the Viceroy"
    },
    {
-    "term": "Wellesley",
-    "gist": "strengthened British rule by centralising power, codifying laws, and grounding the fledgling bureaucracy"
+    "term": "Portfolio system",
+    "gist": "Canning's innovation gave each Executive Councillor a portfolio such as finance, military or communication"
    },
    {
-    "term": "Structure over policy",
-    "gist": "colonialism studied as a structure that outlasts individual administrators from Clive to Curzon"
+    "term": "Police Commission, 1901",
+    "gist": "Recommended greater Indian representation at lower and higher levels; not effectively implemented"
    }
   ],
-  "conclusion": "The early Raj was power seized before the capacity to govern, so experimentation served extraction first and administration later.",
+  "conclusion": "Administrative change under the Company was driven less by design than by commercial greed, fiscal emergency and the need to know the ruled in order to control them.",
   "sketch": {
-   "kind": "flow",
+   "kind": "mindmap",
    "root": "Early British Raj",
    "branches": [
-    "1765 Diwani",
-    "Dual Government",
-    "breakdown",
-    "famine of 1770",
-    "centralising reforms"
+    "Trade exactions",
+    "Fiscal crisis",
+    "Revenue experiments",
+    "Orientalist knowledge",
+    "Civil service training",
+    "Council reform"
    ]
   }
  },
@@ -875,11 +863,11 @@
    "kind": "flow",
    "root": "Early Indian cultural history",
    "branches": [
-    "funerary mound",
-    "relic stupa",
-    "monastery stupa",
-    "matha",
-    "regional temple"
+    "Funerary mound",
+    "Relic stupa",
+    "Monastery stupa",
+    "Matha",
+    "Regional temple"
    ]
   }
  },
@@ -951,19 +939,19 @@
   "conclusion": "Early medieval India was a period of regional empires, expanding land grants, vibrant devotional religion and cross-cultural encounter, not simply a dark age between Guptas and Delhi Sultanate.",
   "sketch": {
    "kind": "mindmap",
-   "root": "Early Medieval India",
+   "root": "Early medieval India",
    "branches": [
     "Chola polity",
-    "land grants",
-    "bhakti and architecture",
-    "Alberuni",
-    "travellers"
+    "Land grants",
+    "Bhakti",
+    "Architecture",
+    "Alberuni travellers"
    ]
   }
  },
  "eastern-india-deccan-south": {
   "slug": "eastern-india-deccan-south",
-  "title": "Early State and Society in the East, Deccan and South",
+  "title": "Early State & Society — East, Deccan & South",
   "intro": {
    "directive": "Open with the transition from chiefdoms to states — the fertile Ganga valley, iron and surplus, and the tension between monarchical Mahajanapadas and oligarchic ganasanghas.",
    "mustInclude": [
@@ -1041,19 +1029,19 @@
   "conclusion": "The trajectory from gana-sanghas to centralised monarchies was driven by agrarian surplus and trade, while later Deccan and southern polities reveal the persistence of segmentary and ritual authority alongside state power.",
   "sketch": {
    "kind": "flow",
-   "root": "Early state and society",
+   "root": "Early state society",
    "branches": [
-    "surplus and iron",
-    "state formation",
+    "Surplus and iron",
+    "State formation",
     "Magadha centralisation",
-    "regional kingdoms",
-    "segmentary model"
+    "Regional kingdoms",
+    "Segmentary model"
    ]
   }
  },
  "economic-development-political-change": {
   "slug": "economic-development-political-change",
-  "title": "Economic Development and Political Change",
+  "title": "Economic Development & Political Change",
   "intro": {
    "directive": "Open by setting the Sangam age's economic base against its political superstructure, then ask how far material prosperity explains the chiefly, redistributive polity rather than a bureaucratic state.",
    "mustInclude": [
@@ -1099,14 +1087,14 @@
   "conclusion": "Economic surplus in the Sangam age bought legitimacy and patronage rather than administrative penetration; prosperity and chiefly politics grew together.",
   "sketch": {
    "kind": "mindmap",
-   "root": "Economic development and political change",
+   "root": "Economic development political change",
    "branches": [
-    "agriculture",
-    "irrigation",
-    "crafts",
-    "revenue",
-    "cattle protection",
-    "patronage"
+    "Agriculture",
+    "Irrigation",
+    "Crafts",
+    "Revenue response",
+    "Cattle protection",
+    "Patronage"
    ]
   }
  },
@@ -1182,7 +1170,7 @@
   "conclusion": "The revenue systems served fiscal certainty and loyalty, not agrarian improvement; the resulting inequality and drain shaped colonial poverty and forced post-independence land reform.",
   "sketch": {
    "kind": "flow",
-   "root": "Economic impact of British rule",
+   "root": "Economic Impact British Rule",
    "branches": [
     "settlement type",
     "intermediary",
@@ -1193,80 +1181,84 @@
  },
  "economy-society-16-17c": {
   "slug": "economy-society-16-17c",
-  "title": "Economy and Society, 16th and 17th Centuries",
+  "title": "Economy & Society — 16th & 17th Centuries",
   "intro": {
-   "directive": "Open with the demographic frame — a rural population of roughly 85 per cent and a stratified village order — before asking how far that society was changeless and how far commercial expansion was already working within it.",
+   "directive": "Open with the demographic and urban scale of Mughal India, then pose the real question: was this a thriving commercial economy on the eve of colonial distortion, or a society of growing disparity?",
    "mustInclude": [
-    "population estimated at 140–150 million by the end of the 16th century",
-    "about 85 per cent rural",
-    "growth of cash crops, new crops and regional trade"
+    "population c.140-150 million at the end of the 16th century",
+    "Agra the largest city, c.500,000",
+    "joint-stock English and Dutch companies"
    ]
   },
   "points": [
    {
     "term": "Population estimates",
-    "gist": "Cultivated area, yields, revenue rates and jama suggest 140–150 million at the end of the 16th century, rising to 200 million by the end of the 18th, a growth rate of 0.14 per cent per annum"
+    "gist": "From cultivated area, yields, revenue rates and jama, scholars put c.140-150 million in the late 16th century, rising to 200 million by the late 18th, about 0.14 per cent growth per annum"
    },
    {
     "term": "Rural stratification",
-    "gist": "Village society was divided by resident status, caste and office-holding; a takhmina document of 1666 for mauza Chandawar shows 86 cultivators holding very unequal plots"
+    "gist": "Rural society was not an undifferentiated mass of pauperized peasants; stratification, income disparity, and expansion of cultivation went on side by side"
    },
    {
-    "term": "Riyayati, privileged cultivators",
-    "gist": "Resident owner-cultivators — mirasi in Maharashtra, gharu-hala in Rajasthan, khud kasht in Persian — paid concessional revenue and were exempt from imposts; Hunter calls them the bhadralok of the village"
+    "term": "Urban scale",
+    "gist": "Agra c.500,000, rising to 600,000 with the Emperor in town; Delhi compared to Paris; Coryat rated Lahore above Agra; Ahmadabad larger than London; Patna c.200,000"
    },
    {
-    "term": "Raiyati, ordinary cultivators",
-    "gist": "Paltis in Rajasthan, muzarian in Persian, mostly middle castes; revenue was normally one-half of produce on polaj, two-fifths on wheat and bajra"
+    "term": "Technology, the gap",
+    "gist": "In 1672 the Dutch in Coromandal quadrupled output of iron nails and cannon balls, but local authorities banned the technique lest locksmiths lose their livelihood; Tapan Raychaudhuri notes Europe and China ahead in wind and water power, metallurgy, printing, nautical and precision instruments"
    },
    {
-    "term": "Pahis, outsiders",
-    "gist": "Cultivators from neighbouring villages attracted with concessional pattas; ploughs, bullocks and seeds were supplied by the state or a bohra; sometimes dalit settlers won ownership rights"
+    "term": "Joint-stock companies",
+    "gist": "The English and Dutch East India Companies were not royal monopolies like the Portuguese but joint-stock corporations, precursors of the modern multinational, multiproduct business corporation"
    },
    {
-    "term": "Service and landless classes",
-    "gist": "Majurs and artisans; in Maharashtra twelve balutedars received a prescribed share, with alutedars below them; the low were called kamin"
+    "term": "De-urbanisation, refuted",
+    "gist": "The first half of the 18th century saw decline of sun cities like Delhi and Agra but expansion of Faizabad, Banaras, Poona and Hugli; not a period of general de-urbanisation or decline of trade"
    },
    {
-    "term": "Rural inequality",
-    "gist": "Eastern Rajasthan estimates of 13 per cent privileged, 11 per cent service classes and 76 per cent the remainder; stratification and expansion of cultivation proceeded side by side"
+    "term": "Money nexus",
+    "gist": "Penetration of the money nexus deeper into the countryside through growth of cash crops such as cotton, indigo and tobacco"
    },
    {
-    "term": "State incentives to agriculture",
-    "gist": "Light taxation on newly brought land; Madhav Rao II offered half of newly broken land in inam, half rent-free for 20 years and reduced tax for five more; famine remissions and Tagai loans"
+    "term": "World economy",
+    "gist": "Braudel calls India a world economy, turning the Indian Ocean into a private sea from the east coast of Africa to the East Indies; Steensgaard sees Surat as a capital-rich centre like Amsterdam"
    },
    {
-    "term": "Regional specialisation and trade",
-    "gist": "Bengal exported sugar, rice, muslin and silk; Gujarat handled foreign goods and patolas; north India exported indigo and foodgrains; Lahore distributed Kashmiri shawls and carpets"
+    "term": "Capital and interest",
+    "gist": "North Indian interest rates fell from 1-1.5 per cent per month to 3/4 or even 1/2 per cent by the mid-17th century; Deccan rates fell from 2 per cent to 1.5 per cent and below; still higher than England, but no shortage of capital"
    },
    {
-    "term": "Textile industry",
-    "gist": "Cotton with silk or tussar from Bengal was the leading industry, alongside carpentry and shipbuilding, leather, metallurgy, paper and glass"
+    "term": "Merchant assertiveness",
+    "gist": "Hartals by merchants in Ahmadabad; Bhaganagar Hindu bankers shut offices against an Amir's exactions until restitution was ordered; Surat baniyas struck in 1668-69 against a forced conversion"
    },
    {
-    "term": "Royal karkhanas",
-    "gist": "Only here did craftsmen work together under supervision with supplied tools and materials; Babur had 680 workmen daily at Agra, Akbar 3,000–4,000 at the Agra fort"
+    "term": "Missed industrialisation",
+    "gist": "With merchant capital, skilled financiers and craftsmen, India could have moved towards industrial capitalism had colonial intervention not distorted the economy and reduced it to a raw-material periphery"
    },
    {
-    "term": "Technology, the retardation debate",
-    "gist": "Labour-saving devices were shunned from a limited market and fear of unemployment; in 1672 Coromandal authorities banned a Dutch technique that quadrupled nail output; Raychaudhuri finds Europe and China ahead"
+    "term": "Zamindar dues",
+    "gist": "Cesses on forest and water produce, marriages and births, house-tax; charges called biswi (1/20), do-biswi (1/10), satarhi (1/17) or chauthai (1/4); the Mughal state sought to fix them at 10 per cent as malikana"
    },
    {
-    "term": "Domestic and dispersed production",
-    "gist": "Unlike Europe, industry did not concentrate in towns; artisans owned their tools and worked at home, while villages developed localised manufacturing, as Orme notes for Bengal textiles"
+    "term": "Peasant mobility",
+    "gist": "Peasants were not serfs and were free to stay or leave, yet local officials were instructed to use every effort, including force, to prevent them from leaving"
+   },
+   {
+    "term": "Religious movements",
+    "gist": "Growth of a democratic, monotheistic movement in the Punjab under Guru Nanak; Akbar maintained good relations with the succeeding Gurus"
    }
   ],
-  "conclusion": "A rural order rigid in structure yet mobile in personnel, commercially expanding but technologically conservative, so that dynamism and retardation belong to the same economy.",
+  "conclusion": "A commercial economy of scale, capital and urban vitality was already being bent towards colonial subordination before its own trajectory could mature.",
   "sketch": {
    "kind": "mindmap",
-   "root": "Economy and society",
+   "root": "Mughal economy and society",
    "branches": [
-    "riyayati",
-    "paltis",
-    "pahis",
-    "kamin",
-    "revenue rates",
-    "rights"
+    "Population and cities",
+    "Rural stratification",
+    "Trade and capital",
+    "Technology gap",
+    "Merchant assertiveness",
+    "Colonial distortion"
    ]
   }
  },
@@ -1274,79 +1266,78 @@
   "slug": "eighteenth-century",
   "title": "The Eighteenth Century",
   "intro": {
-   "directive": "Open by framing the century as a transition, not a collapse, then pose the evaluative question of decline versus dynamism.",
+   "directive": "Open on the paradox of the century: Mughal decline alongside vigorous provincial state formation and the rise of a European company, then ask whether 'dark age' or transition is the better frame.",
    "mustInclude": [
-    "Aurangzeb's death and the deepening cracks in the Mughal structure",
-    "the rise of successor, rebel and independent states",
-    "the Company's eventual replacement of Mughal power"
+    "Mughal decline and provincial states",
+    "Hyder Ali and Tipu Sultan in Mysore",
+    "Maratha Confederacy under the Peshwas"
    ]
   },
   "points": [
    {
-    "term": "Century as transition",
-    "gist": "Mughal decline alongside new provincial states and a European company's rise to political power"
+    "term": "Transition period",
+    "gist": "Mughal decline, provincial states emerging, and a European company becoming a political power that eventually replaced the Mughals"
    },
    {
-    "term": "Athar Ali's typology",
-    "gist": "successor states, rebel states and the South Indian state of Mysore, plus states outside the Mughal periphery"
-   },
-   {
-    "term": "Successor states",
-    "gist": "Hyderabad, Awadh and Bengal, carved from Mughal disintegration, retaining a Mughal-model administration"
-   },
-   {
-    "term": "Bengal",
-    "gist": "Murshid Quli Khan as Diwan in 1700, Subedar in 1717; Alivardi Khan ruled 1740–56 and stopped tribute"
+    "term": "Mysore",
+    "gist": "South Indian state under Hyder Ali Khan and Tipu Sultan"
    },
    {
     "term": "Awadh",
-    "gist": "Saadat Khan 1720–39; Safdar Jung made Vazir, giving Awadh its Nawab-Vazir character"
+    "gist": "Safdar Jung succeeded and held the post of Vazir, so the Nawab of Awadh was called Nawab-Vazir"
    },
    {
-    "term": "Hyderabad",
-    "gist": "Nizam-ul-Mulk Asaf Jah, Vazir 1720–22, independent kingdom in 1724; Carnatic broke away under Sadatulla Khan"
+    "term": "Peshwa ascendancy",
+    "gist": "Ambitious Peshwas under Shahu — Balaji Vishwanath, Bajirao I, Balaji Bajirao — converted the Maratha state into an empire"
    },
    {
-    "term": "The irony",
-    "gist": "central power disintegrating while capable nobles built strong, efficient provincial governments"
-   },
-   {
-    "term": "Marathas, rise",
-    "gist": "Shivaji's Swarajya, Shahu's independence, and Peshwas Balaji Vishwanath and Bajirao I converting state into empire"
+    "term": "Chauth and Sardeshmukhi",
+    "gist": "Balaji Vishwanath won from the Mughals the right to collect these in six subahs of the Deccan, then divided the authority among chieftains"
    },
    {
     "term": "Maratha Confederacy",
-    "gist": "Peshwa of Poona with Scindia, Holkar, Bhosale and Gaikwad; Chauth and Sardeshmukhi rights in six Deccan subahs"
+    "gist": "Peshwa of Poona at the centre; Scindia of Gwalior, Holkar of Indore, Bhosale of Nagpur and Gaikwad of Baroda as members"
    },
    {
-    "term": "Panipat and after",
-    "gist": "Maratha entanglement in Delhi politics and confrontation with Abdali at the Third Battle of Panipat, 1761"
-   },
-   {
-    "term": "Sikhs, militarisation",
-    "gist": "Guruship made hereditary from Guru Ramdas; Hargobind builds Akal Takht; Gobind Singh founds Khalsa and ends living Guruship"
+    "term": "Delhi kingmaking",
+    "gist": "Marathas expanded north under the Peshwas, got entangled in Delhi politics and played kingmaker there and in Rajputana"
    },
    {
     "term": "Sikh state",
-    "gist": "Banda Bahadur's revolt suppressed at Lohgarh; Amritsar gathering of 1764; twelve republican Misls, later Ranjit Singh's kingdom"
+    "gist": "After Panipat (1761), Sikh leaders gathered at Amritsar in 1764, raised the Khalsa slogan and struck silver coins, establishing an independent state"
    },
    {
-    "term": "Jats and Rohillas",
-    "gist": "Churaman and Badan Singh's Jat state under Surajmal; Pathan nobles found the Rohilla state north of Awadh"
+    "term": "Bundelkhand",
+    "gist": "Rajput ruler Chhatrashal rebelled against the Mughals and established an independent Bundelkhand state"
    },
    {
-    "term": "Mysore and Kerala",
-    "gist": "Hyder Ali reforms the army with French help at Dindigul; Martanda Varma defeats the Dutch at Colachel, 1741"
+    "term": "Dark age thesis",
+    "gist": "The first half of the eighteenth century characterised as a dark age of political fragmentation and decline"
+   },
+   {
+    "term": "Contingency of British rule",
+    "gist": "No reason to believe only the British could replace the Mughal Empire; without British intervention Indian politics could have taken another direction"
+   },
+   {
+    "term": "Cultural efflorescence",
+    "gist": "Regional patriarchs patronised artists; Pahari and Rajasthani painting styles and classical music gharanas emerged, new capitals became art and architecture centres"
+   },
+   {
+    "term": "Feudal polity",
+    "gist": "The centralised state system lost relevance and a feudal polity based on landed aristocracy emerged"
    }
   ],
-  "conclusion": "The century is better read as a redistribution of power than as a dark age, since strong provincial and rebel states rose even as the imperial centre hollowed out.",
+  "conclusion": "The eighteenth century is better read as an open-ended transition — regional states, a confederacy and cultural vitality — than as a mere dark age of Mughal collapse.",
   "sketch": {
    "kind": "mindmap",
-   "root": "Mughal decline",
+   "root": "Eighteenth-century India",
    "branches": [
-    "successor states",
-    "rebel states",
-    "independent states"
+    "Mughal decline",
+    "Provincial states",
+    "Maratha Confederacy",
+    "Sikh and Bundelkhand",
+    "Cultural efflorescence",
+    "Feudal polity"
    ]
   }
  },
@@ -1422,8 +1413,9 @@
   "conclusion": "The Enlightenment was more than applied science — a humanist project of reason and progress whose ideas remade Europe and travelled the colonial world in differing forms.",
   "sketch": {
    "kind": "mindmap",
-   "root": "Enlightenment core tenets",
+   "root": "Enlightenment Modern Ideas",
    "branches": [
+    "core tenets",
     "political applications",
     "social applications",
     "economic applications",
@@ -1434,7 +1426,7 @@
  },
  "european-penetration-india": {
   "slug": "european-penetration-india",
-  "title": "Battle of Plassey",
+  "title": "European Penetration into India",
   "intro": {
    "directive": "Open by framing Plassey as a triumph of conspiracy and manipulation rather than a straight military encounter, then show how Clive exploited Bengal's internal divisions.",
    "mustInclude": [
@@ -1484,8 +1476,9 @@
   "conclusion": "Plassey was less a military victory than a political coup engineered through Bengal's own elites.",
   "sketch": {
    "kind": "mindmap",
-   "root": "Clive",
+   "root": "European Penetration India",
    "branches": [
+    "Clive",
     "Mir Jafar",
     "Jagat Seths",
     "Rai Durlabh",
@@ -1495,7 +1488,7 @@
  },
  "fifteenth-sixteenth-century-political": {
   "slug": "fifteenth-sixteenth-century-political",
-  "title": "Sind and the North-West: Anglo-Afghan Prelude and Conquest, 1839–1843",
+  "title": "15th & Early 16th Century — Political & Economic",
   "intro": {
    "directive": "Open with the claim that the conquest of Sind was not a separate frontier episode but a sequel to the First Afghan War, then test how far the war's logistics and its failure drove annexation.",
    "mustInclude": [
@@ -1545,97 +1538,84 @@
   "conclusion": "Sind was annexed not as an isolated act of expansion but as the logical sequel of a failed Afghan war that had already made the Indus route a corridor of British control.",
   "sketch": {
    "kind": "flow",
-   "root": "Anglo-Afghan conquest",
+   "root": "Afghan War 1839",
    "branches": [
-    "Afghan War 1839-1842",
-    "Occupation of Karachi",
-    "Defeat in Afghanistan",
-    "Frontier defence",
-    "Conquest of Sind 1843",
-    "Wider northwest"
+    "passage through Sind",
+    "occupation of Karachi",
+    "defeat in Afghanistan",
+    "frontier defence",
+    "conquest of Sind 1843",
+    "wider northwest"
    ]
   }
  },
  "fifteenth-sixteenth-century-society": {
   "slug": "fifteenth-sixteenth-century-society",
-  "title": "Vijayanagara: Economy, Society and Culture",
+  "title": "15th & Early 16th Century — Society & Culture",
   "intro": {
-   "directive": "Open by placing Vijayanagara as a temple-centred, mercantile state whose regional society and Dravida culture reshaped south India.",
+   "directive": "Open with the paradox that Vijayanagara was an incessantly fighting empire that still produced a rich courtly culture, then treat caste, gender, and the arts in turn.",
    "mustInclude": [
-    "economy akin to the Chola model",
-    "caste as Brahmin and Non-Brahmin",
-    "Dravida school carried forward by the Madurai school"
+    "Brahmanical orthodoxy",
+    "Dravida school at its height",
+    "Krishna Deva Raya compared to Akbar"
    ]
   },
   "points": [
    {
-    "term": "Economic base",
-    "gist": "agriculture the main income, commerce second; land tax ranged 1/4 to 1/6 by land quality"
+    "term": "Urban mercantile culture",
+    "gist": "Coastal ports and cities were commercial, cultural, religious and political hubs, giving merchants influence at court"
    },
    {
-    "term": "Irrigation revenue",
-    "gist": "Dashavanda in Tamil areas, Kattukadage in Kannada; temples and Amaranayakas extended irrigation to semi-arid tracts"
+    "term": "Caste order",
+    "gist": "Hierarchical as in north India but without a four-fold varna scheme, effectively Brahmins and non-Brahmins"
    },
    {
-    "term": "Land categories",
-    "gist": "Amaram land to the Nayak, Bhandarvada crown land funding forts, Manya tax-free land to temples, Brahmans and Mathas"
+    "term": "Condition of women",
+    "gist": "Brahmanical orthodoxy meant women fared no better than in north India"
    },
    {
-    "term": "Rural society",
-    "gist": "mostly self-dependent villages; temples held huge lands and acted as centres of socio-economic life"
+    "term": "Courtly patronage",
+    "gist": "Bukka I drew scholars and artists from across India, a pattern sustained under later rulers"
    },
    {
-    "term": "Artisan guilds",
-    "gist": "artisans operated in guilds whose economic weight gave leaders political influence at court"
+    "term": "Krishna Deva Raya",
+    "gist": "His creative genius made him comparable to Akbar; his court was filled with scholars and artists despite constant war"
    },
    {
-    "term": "Trade and monetisation",
-    "gist": "imports of horses, gems, sandalwood and pearls; Nuniz notes 13000 horses yearly; many mints for coin trade"
+    "term": "Vijayanagara architecture",
+    "gist": "Further evolution of the Dravida school shown by the Vitthala and Hazara temples, with raised platforms and large assembly halls"
    },
    {
-    "term": "Foreign concessions",
-    "gist": "state gave concessions to foreigners such as the Portuguese to keep foreign trade from rival states"
+    "term": "Sculptural output",
+    "gist": "A large number of portrait sculptures were produced in this period"
    },
    {
-    "term": "Caste structure",
-    "gist": "Brahmins and Non-Brahmins rather than four-fold varna; Brahmins held high office, taxed-light land grants and education"
+    "term": "Sanskrit scholarship",
+    "gist": "Under Sayanacharya, brother of Vidyaranya, scholars wrote many Sanskrit works including Vedic commentaries"
    },
    {
-    "term": "Valangai and Idangai",
-    "gist": "Non-Brahmins split into right-hand agricultural and left-hand craft and trading castes; ties by geography not blood"
+    "term": "Dharmashastra commentary",
+    "gist": "Hemadri wrote a commentary on the Dharmashastras"
    },
    {
-    "term": "Women and custom",
-    "gist": "child marriage and polygamy common, widow remarriage taboo though rulers gave tax exemptions, Tippadiyal practised"
+    "term": "Telugu and Kannada letters",
+    "gist": "Telugu literature developed, while the Kannada scholar Madhura wrote the Dharmanathapurana on the 15th Jain Tirthankara"
    },
    {
-    "term": "Liberal patronage",
-    "gist": "kings patronised artisans and commanders of all backgrounds including Muslims, welcomed Portuguese missionaries, allied with Golconda"
-   },
-   {
-    "term": "Dravida architecture",
-    "gist": "wider temple enclosures, taller gopurams, Kalyan Mandapa, decorated pillars; Vitthal Swami and Hazara temples as examples"
-   },
-   {
-    "term": "Literature",
-    "gist": "Sayanacharya's Vedic commentaries and Hemadri under state sponsorship; Telugu renaissance of the Astadiggaja; first Malayalam work Unnuneeli Sandesham"
-   },
-   {
-    "term": "Other art forms",
-    "gist": "Lepakshi painting, portrait sculpture at Tirupati, Yakshagana, Koodiyattam, Carnatic music under Purandara Dasa, Bharatnatyam"
+    "term": "New art forms",
+    "gist": "Fresh performance and literary forms evolved alongside architecture and poetry"
    }
   ],
-  "conclusion": "Vijayanagara fused a temple-centred agrarian economy with remarkable cultural openness, making it the great regional synthesis of early modern south India.",
+  "conclusion": "Vijayanagara's orthodoxy sat beside extraordinary cultural production, so its society was conservative in hierarchy yet expansive in patronage.",
   "sketch": {
    "kind": "mindmap",
-   "root": "Vijayanagara",
+   "root": "Vijayanagara culture",
    "branches": [
-    "economy",
-    "society",
-    "culture",
-    "temples",
-    "guilds",
-    "caste groups"
+    "Caste and women",
+    "Mercantile cities",
+    "Architecture",
+    "Sanskrit and regional letters",
+    "Court patronage"
    ]
   }
  },
@@ -1699,92 +1679,83 @@
   "conclusion": "Firuz's appeasement stabilised his reign but only masked a structural rupture inherited from earlier Sultans, so decline was systemic rather than the work of one ruler.",
   "sketch": {
    "kind": "mindmap",
-   "root": "Fourteenth century",
+   "root": "The Fourteenth Century",
    "branches": [
     "inherited structural conflicts",
-    "Firuz stabilising policies"
+    "Firuz's stabilising policies"
    ]
   }
  },
  "gandhian-nationalism": {
   "slug": "gandhian-nationalism",
-  "title": "Gandhi's Rise and Gandhian Nationalism",
+  "title": "Rise of Gandhi & Gandhian Nationalism",
   "intro": {
-   "directive": "Open by setting the scene — the Home Rule Leagues and montagu-Chelmsford reforms had raised expectations, wartime hardship had bred discontent — then pose the real question: why did Gandhi, and not the Moderates or the Extremists, become the rallying figure.",
+   "directive": "Open with Gandhi's South African apprenticeship — the Natal Congress, Indian Opinion and the technique of petitioning — then ask how he converted that into a mass method in India.",
    "mustInclude": [
-    "Champaran and Kheda satyagrahas",
-    "Rowlatt Act and Jallianwala Bagh",
-    "Non-Cooperation and Khilafat coupling"
+    "Indian Natal Congress, 1894",
+    "Indian Opinion",
+    "Champaran advice against revenue cooperation"
    ]
   },
   "points": [
    {
-    "term": "War and expectation",
-    "gist": "Wartime inflation, food shortages and forced recruitment bred rural and urban discontent; the 1918 reforms promised more than they gave"
+    "term": "South African apprenticeship",
+    "gist": "Indian Natal Congress founded 1894 in Natal; meetings, representations to provincial and union governments, opinion-shaping through Indian Opinion."
    },
    {
-    "term": "Home Rule movement",
-    "gist": "Tilak and Annie Besant organised leagues in 1916; mass politics began to leave the Moderate fold but remained petitionary in method"
+    "term": "Champaran strategy",
+    "gist": "Peasants told not to cooperate with revenue officials and to prepare for a lengthy civil disobedience campaign; European planters sought compensation the farmers could not pay."
    },
    {
-    "term": "Champaran",
-    "gist": "1917; indigo planters' tinkathia system, tenants' grievances fought through enquiry and moral pressure, not boycott"
+    "term": "Leadership from within",
+    "gist": "Gandhi placed himself inside the movement to become its leader; the greatest gains came under his own leadership."
    },
    {
-    "term": "Kheda and Ahmedabad",
-    "gist": "1918; revenue remission campaign among Patidar peasants and a mill workers' strike, both settled through satyagraha and negotiation"
+    "term": "Contrast with Swadeshi",
+    "gist": "Swadeshi against the Bengal partition was the first mass movement; it shifted protest to mass rallies and meetings but left Congress divided."
    },
    {
-    "term": "Rowlatt Act",
-    "gist": "1919; detention without trial, Gandhi's first all-India hartal, and the Jallianwala Bagh massacre at Amritsar"
+    "term": "Swadeshi social base",
+    "gist": "Support across India from students, workers, women, professionals and petty traders; in Bengal class interest overlapped with communalism."
    },
    {
-    "term": "Khilafat alignment",
-    "gist": "Gandhi joined the Khilafat movement in 1919-20; Muslim religious grievance fused with anti-colonial politics for the first time"
+    "term": "Swaraj, undefined",
+    "gist": "Congress first demanded Swaraj, vaguely understood as self-rule within the Empire like Canada and Australia; vagueness bred radically differing readings."
    },
    {
-    "term": "Non-Cooperation",
-    "gist": "Launched 1920; boycott of titles, schools, courts and councils; surrender of honours; triple boycott as the method of withdrawal"
+    "term": "Swadeshi, two readings",
+    "gist": "Moderates wanted promotion of Swadeshi enterprises only; extremists sought political, economic, social, cultural and psychological self-sufficiency and uprooting of Western influence."
    },
    {
-    "term": "Mass base",
-    "gist": "Peasants, students, women and urban middle classes entered politics; the Congress was transformed from elite platform to mass organisation"
+    "term": "Boycott, institutions too",
+    "gist": "Congress resolved boycott of British goods and of schools, colleges, law courts, legislatures and councils — a bitter pill for the moderates."
    },
    {
-    "term": "Chauri Chaura and withdrawal",
-    "gist": "February 1922; police station burnt and constables killed; Gandhi called off the movement, citing the need for nonviolence discipline"
+    "term": "National education",
+    "gist": "Literary and technical education in the vernacular, aimed at freeing India from ideological domination and inspiring cultural pride and nationalism."
    },
    {
-    "term": "Technique of satyagraha",
-    "gist": "Truth-force based on self-suffering and nonviolence; means and ends inseparable; open defiance of specific unjust laws"
+    "term": "Moderate-extremist split",
+    "gist": "Moderates outnumbered extremists in the Congress but extremist leaders were far more popular among the masses."
    },
    {
-    "term": "Constructive programme",
-    "gist": "Khadi, village industries, Hindu-Muslim unity, removal of untouchability, women's uplift — the social base for political action"
+    "term": "Mass struggle method",
+    "gist": "Under Swadeshi the method of protest shifted from petition to mass struggle, with huge rallies and meetings."
    },
    {
-    "term": "Swaraj in his terms",
-    "gist": "Not merely transfer of power but self-rule of the individual, self-reliance and moral regeneration of Indian society"
-   },
-   {
-    "term": "Critique of method",
-    "gist": "Tagore and Nehru doubted the moral absolutism; Ambedkar objected to the caste-Hindu framing of the programme"
-   },
-   {
-    "term": "Significance",
-    "gist": "Gandhi shifted the Congress from petition to mass mobilisation, making it the central vehicle of the national movement"
+    "term": "Gandhian turn",
+    "gist": "Gandhi's contribution was to fuse mass participation with disciplined, leader-led civil disobedience, moving beyond the Swadeshi pattern."
    }
   ],
-  "conclusion": "Gandhi's rise was less an accident of circumstances than a new method — satyagraha yoked to the constructive programme — that converted a divided elite struggle into a mass national movement.",
+  "conclusion": "Gandhian nationalism did not invent the mass movement — Swadeshi had already shifted protest to the streets — it gave mass struggle a leader, a method and a moral discipline it earlier lacked.",
   "sketch": {
    "kind": "flow",
-   "root": "Gandhian nationalism",
+   "root": "Rise of Gandhian nationalism",
    "branches": [
-    "Champaran and Kheda",
-    "Rowlatt and Jallianwala",
-    "Khilafat alliance",
-    "Non-Cooperation movement",
-    "Chauri Chaura withdrawal"
+    "South Africa",
+    "Champaran",
+    "Mass method",
+    "Swadeshi contrast"
    ]
   }
  },
@@ -1940,11 +1911,11 @@
   "conclusion": "Colonial commercialisation was coercive in design and uneven in effect, and neither the free-market nor the wholly forced reading survives the regional evidence.",
   "sketch": {
    "kind": "mindmap",
-   "root": "Imperialism and colonialism",
+   "root": "Imperialism and Colonialism",
    "branches": [
     "Punjab canal colonies",
     "UP sugar",
-    "Indigo lathiyals",
+    "indigo lathiyals",
     "Vidarbha cotton"
    ]
   }
@@ -2021,180 +1992,175 @@
   "conclusion": "Colonial reforms were instruments of efficient exploitation, and Indian response—from tribal revolts to the 1857 watershed to the native press—was a continuous negotiation between resistance and adaptation.",
   "sketch": {
    "kind": "flow",
-   "root": "Indian response to British rule",
+   "root": "Indian Response British Rule",
    "branches": [
-    "Colonial reforms",
-    "Exclusion and exploitation",
-    "Peasant and tribal revolts",
+    "colonial reforms",
+    "exclusion and exploitation",
+    "peasant and tribal revolts",
     "1857",
-    "Post-1857 paternalism",
-    "Racial antagonism"
+    "post-1857 paternalism",
+    "racial antagonism"
    ]
   }
  },
  "industrialization": {
   "slug": "industrialization",
-  "title": "Industrial Revolution",
+  "title": "Industrialization",
   "intro": {
-   "directive": "Open by defining the Industrial Revolution as the late-18th-century British breakthrough from handicraft to machine production, then pose the multi-causal question of why Britain first.",
+   "directive": "Open by separating the British first-mover path from the planned catch-up of late industrialisers, with cotton as the emblem of the first.",
    "mustInclude": [
-    "began in Britain in the 1760s",
-    "multi-causal explanation",
-    "textile industry as the leading sector"
+    "Britain's cotton-led Industrial Revolution",
+    "first mover's advantage",
+    "planned industrialisation outside Britain"
    ]
   },
   "points": [
    {
-    "term": "Definition and span",
-    "gist": "rapid technological and social change from the 1760s under George III to William IV, ending the old modes of production"
+    "term": "Cotton's centrality",
+    "gist": "'Whoever says Industrial Revolution, says cotton' — cotton goods anchored Britain's industrial take-off"
    },
    {
-    "term": "Agrarian revolution",
-    "gist": "17th-century enclosures and seed-drill raised productivity, releasing peasants as factory labour and supplying raw material"
+    "term": "Geographic endowment",
+    "gist": "no place far from the sea, North Atlantic access, navigable rivers, favourable climate"
    },
    {
-    "term": "Transport revolution",
-    "gist": "concrete roads and canals carried minerals from mines to factory sites; island trade routes stayed open in every direction"
+    "term": "Coal and iron",
+    "gist": "rich coal and iron mines; their proximity facilitated modern industries"
    },
    {
-    "term": "Geographic advantage",
-    "gist": "no part far from the sea, North Atlantic access, navigable rivers, favourable climate, rich coal and iron mines in proximity"
+    "term": "Railway construction",
+    "gist": "mania of 1835-7, gigantic mania of 1845-70; about 6,000 miles opened 1830-50"
    },
    {
-    "term": "Commercial revolution",
-    "gist": "16th–18th century dominance of continental trade, ties with Asia and America, and expanding home demand"
+    "term": "British pattern, unplanned",
+    "gist": "emphasis on consumer goods — cotton, woollens, iron-forging; water and steam power"
    },
    {
-    "term": "Capital and banking",
-    "gist": "Lloyds (1765) and Barclays (1690); capital accumulation from mercantilism; profit motive freed from continental mercantilist restrictions"
+    "term": "Continental pattern, planned",
+    "gist": "emphasis on heavy and basic industries — iron and steel, chemicals; state measures"
    },
    {
-    "term": "Textile inventions",
-    "gist": "Kay's flying shuttle 1733, Hargreaves' spinning jenny 1764, Arkwright's water frame 1769, Crompton's mule 1779, Cartwright's power-loom 1785"
+    "term": "Latecomers' instruments",
+    "gist": "railway-led market integration, imported then locally manufactured machines, unified monetary and tax systems, land reforms"
    },
    {
-    "term": "Iron and steam",
-    "gist": "Dudley and Cort's coal-based iron melting, Davy's safety lamp, Watt's steam engine 1776, Stephenson's locomotive 1814"
+    "term": "German take-off",
+    "gist": "railway expansion in the 1830s-40s integrated the internal market; Zollverein of 1834 deepened it"
    },
    {
-    "term": "Cipolla's explanation",
-    "gist": "favourable social and political structures, mental attitudes, capitalist practices and bourgeoisie values had developed earlier in Britain"
+    "term": "Deindustrialisation",
+    "gist": "colonised India and China could not protect themselves; Britain's advantage caused their deindustrialisation"
    },
    {
-    "term": "Political and legal",
-    "gist": "Glorious Revolution 1688 and constitutional monarchy; secure property rights, free thought, and internal peace while continental cities were devastated"
+    "term": "Japan's exception",
+    "gist": "the only Asian country to industrialise; shipbuilding industry on the Baltic model was established for a competitive navy"
    },
    {
-    "term": "Colonial empire",
-    "gist": "supplier of cheap raw materials and consumer of finished goods"
+    "term": "Income inequality",
+    "gist": "new wealth flowed to an elite minority; the distribution problem was accentuated and the rich-poor gulf widened"
    },
    {
-    "term": "Socio-cultural and religious",
-    "gist": "risk-taking entrepreneurs, practical bent of inventors, rapid population growth, and Protestant work ethic"
+    "term": "Business cycles",
+    "gist": "booms and busts generated growing disparity in wealth"
    },
    {
-    "term": "Social consequences",
-    "gist": "urbanization, rise of the urban working class, assembly-line factories, and the oppressive exploitation of labour"
-   },
-   {
-    "term": "Middle-class world view",
-    "gist": "reflected in Adam Smith, Thomas Malthus and Jeremy Bentham"
+    "term": "Imperialism",
+    "gist": "empire expanded to secure resources and markets; the later race for colonies contributed to the First World War"
    }
   ],
-  "conclusion": "Britain first not by one cause but by coalescence — economy, geography, law and culture combined; the revolution then put mobility in the place of stability.",
+  "conclusion": "Industrialisation was less a single template than two paths — spontaneous in Britain, planned and protective elsewhere — and it exported both inequality and empire.",
   "sketch": {
    "kind": "mindmap",
-   "root": "Industrial Revolution",
+   "root": "Industrialisation",
    "branches": [
-    "Agrarian causes",
-    "Transport causes",
-    "Geographic causes",
-    "Commercial causes",
-    "Technological causes",
-    "Political causes"
+    "British endowments",
+    "Consumer goods path",
+    "Heavy industry path",
+    "Latecomer catch-up",
+    "Deindustrialisation",
+    "Inequality and empire"
    ]
   }
  },
  "liberation-colonial-rule": {
   "slug": "liberation-colonial-rule",
-  "title": "Apartheid in South Africa",
+  "title": "Liberation from Colonial Rule",
   "intro": {
-   "directive": "Open by defining apartheid as institutionalised racial segregation and locate it as an anomaly in the age of decolonisation, then trace its causes, workings, resistance and dismantling.",
+   "directive": "Open by framing decolonisation as a global postwar process, then narrow to the South African case where white minority rule survived decolonisation elsewhere.",
    "mustInclude": [
-    "apart-hood or separation of races",
-    "1948 Nationalist Party victory under DF Malan",
-    "enforced while decolonisation swept the rest of the world"
+    "apartheid as separation of races",
+    "decolonisation in the rest of the world",
+    "1994 elections as watershed"
    ]
   },
   "points": [
    {
-    "term": "Meaning of apartheid",
-    "gist": "Literal apart-hood; worst form of racial discrimination, formalised in South Africa after 1948"
+    "term": "Apartheid defined",
+    "gist": "apart-hood or separation of races; the worst form of racial discrimination, enforced in South Africa"
    },
    {
-    "term": "Domestic causes",
-    "gist": "1946 census showed urban Blacks outnumbering Whites; Fagan Commission (1946) urged gradual assimilation; Nationalist Party (1912) feared for white purity"
+    "term": "Timing anomaly",
+    "gist": "enforced precisely when decolonisation was being followed in the rest of the world; decolonisation's most pathetic aspect"
    },
    {
-    "term": "International causes",
-    "gist": "Decolonisation and non-white Commonwealth membership raised White fears of external pressure for Black rights"
+    "term": "Fagan Commission",
+    "gist": "1946; recommended blacks be gradually assimilated in common public life"
    },
    {
-    "term": "Legal architecture",
-    "gist": "Mixed Marriage Act 1949, Population Registration Act 1950, Pass System, separate public transport, roads and parks"
+    "term": "Nationalist Party reaction",
+    "gist": "formed 1912; Fagan recommendations alarmed members bent on maintaining the purity of white blood"
    },
    {
-    "term": "Bantustans",
-    "gist": "Separate Black homelands on only 14% of land for nearly 80% of the population; overcrowding, starvation and suffering"
+    "term": "Economic exploitation",
+    "gist": "blacks held low-paying jobs, earned on average only one-fourth of white earnings; no legal protection"
    },
    {
-    "term": "Impact on Blacks",
-    "gist": "Loss of political representation and citizenship; low-paying jobs at one-fourth White earnings; no legal protection or welfare"
+    "term": "Labour controls",
+    "gist": "blacks barred from strikes and trade unions"
    },
    {
-    "term": "ANC and early resistance",
-    "gist": "ANC formed 1912 under Albert Luthuli; anti-apartheid struggle from 1952; strikes, bus boycott 1957, Freedom Charter 1955 demanding racial equality"
+    "term": "Pass System",
+    "gist": "blacks could enter white regions to work as labour only after attaining a pass"
    },
    {
-    "term": "Sharpeville and repression",
-    "gist": "1960 Sharpeville agitation shot down, hundreds killed; Mandela jailed for life 1962; Luthuli found dead 1962"
+    "term": "ANC 1952 campaign",
+    "gist": "asked blacks to stop working for whites; strikes organised all over South Africa"
    },
    {
-    "term": "International pressure",
-    "gist": "Macmillan's 1960 Cape Town appeal; Commonwealth condemnation 1961; UN sanctions 1962; 1975 Angola and Mozambique independence; 1986 US and Commonwealth sanctions"
+    "term": "Freedom Charter",
+    "gist": "1955; Asian and African organisations united against apartheid and demanded racial equality"
    },
    {
-    "term": "Phase 1 reforms",
-    "gist": "Botha in late 1970s–early 1980s repealed pass system and Mixed Marriage Act, allowed Black trade unions and municipal voting only"
+    "term": "Church opposition",
+    "gist": "leaders of the South African church raised their voice against apartheid"
    },
    {
-    "term": "Phase 2 negotiations",
-    "gist": "De Klerk (1989) released Mandela 1990, repealed Population Registration Act and Land Acts; National Peace Accord; CODESA; Interim Constitution 1993"
+    "term": "Bus boycott",
+    "gist": "1957; organised when separate buses were introduced for blacks"
    },
    {
-    "term": "Obstacles to transition",
-    "gist": "Boipatong massacre 1992, Bisho massacre 1993, assassination of Chris Hani 1993 threatened peaceful change"
+    "term": "African League",
+    "gist": "after liberation of African countries, began protest against apartheid"
    },
    {
-    "term": "Mandela's conciliation",
-    "gist": "Promised no punishment of White oppressors and no nationalisation of White-owned industries to dispel White fears"
+    "term": "Botha's relaxation",
+    "gist": "under world public opinion pressure, end of 1970s and early 80s, government took initiatives relaxing the system"
    },
    {
     "term": "1994 elections",
-    "gist": "First democratic elections ended White minority rule; Mandela President, De Klerk Vice President; 'rainbow nation' promised"
+    "gist": "a watershed moment in South African history"
    }
   ],
-  "conclusion": "Apartheid was dismantled by the combined weight of internal mass resistance and international sanctions, ending in a negotiated democratic transition rather than revolution.",
+  "conclusion": "A global wave of decolonisation broke against apartheid's intransigence, and the 1994 election completed what external pressure and internal protest together had begun.",
   "sketch": {
-   "kind": "flow",
-   "root": "Apartheid in South Africa",
+   "kind": "mindmap",
+   "root": "End of apartheid",
    "branches": [
-    "1948 laws",
-    "1952-60 resistance",
-    "1960 Sharpeville",
-    "1970s-80s reforms",
-    "1990-94 negotiations",
-    "1994 elections"
+    "Colonial context",
+    "Apartheid features",
+    "Resistance",
+    "External pressure",
+    "1994"
    ]
   }
  },
@@ -2260,8 +2226,8 @@
     "Materialism",
     "Ritualism",
     "Cattle sacrifice",
-    "Urbanisation",
-    "Heterodox sects"
+    "Heterodox sects",
+    "Buddhism's appeal"
    ]
   }
  },
@@ -2333,7 +2299,7 @@
   "conclusion": "The megalithic cultures mark a proto-historic threshold — settled, craft-producing, ritually elaborate communities on the eve of urbanism.",
   "sketch": {
    "kind": "mindmap",
-   "root": "Megalithic cultures",
+   "root": "Megalithic Cultures",
    "branches": [
     "Burials",
     "Pottery",
@@ -2347,80 +2313,77 @@
   "slug": "mughal-culture",
   "title": "Culture during Mughal Empire",
   "intro": {
-   "directive": "Open with the two-way traffic in culture — Persian as the language of governance and poetry, regional languages maturing under local patronage — then ask how far the court set the tone and how far the regions spoke for themselves.",
+   "directive": "Open with the double frame — Persian as the courtly vehicle and the regional vernaculars as the living base — then ask how far the court's culture was composite rather than imported.",
    "mustInclude": [
-    "Persian prose climax under Akbar",
-    "Bhakti and Sufi lyrical poetry in the regional languages",
-    "Akbar's synthesis of Persian and Indian architectural traditions"
+    "Persian and Sanskrit as all-India vehicles",
+    "Akbar's patronage of Hindi poets",
+    "Rahim's blend of Bhakti and Persian ideas"
    ]
   },
   "points": [
    {
-    "term": "Persian, administrative reach",
-    "gist": "Persian and Sanskrit vehicles of thought and government; by Akbar's time Persian displaced Hindawi in revenue records in the north, persisted in the Deccan till the 17th century's last quarter"
+    "term": "Language and literature",
+    "gist": "Persian and Sanskrit survived as vehicles of thought and government through the 16th and 17th centuries; from Akbar's time Hindi poets entered the court."
    },
    {
-    "term": "Persian, literary climax",
-    "gist": "Abul Fazl set the prose style emulated for generations; Faizi led the poets and supervised the Mahabharata translation; Utbi and Naziri, migrants from Iran, made the court a cultural centre"
+    "term": "Rahim's synthesis",
+    "gist": "Abdur Rahim Khan-i-Khanan fused Bhakti poetry with Persian ideas of life and human relations, letting the two literary traditions cross-fertilise."
    },
    {
-    "term": "Sanskrit output",
-    "gist": "Little significant original work, but an impressive volume, mostly from south and east under local rulers, some by brahmanas in the imperial translation department"
+    "term": "Babur's aesthetics",
+    "gist": "Babur prized regularity and symmetry, missing it in Indian buildings; most of what he built has not survived."
    },
    {
-    "term": "Regional languages",
-    "gist": "Acquired stability and maturity; Krishna-Radha lyrics and Ramayana-Mahabharata translations in Bengali, Oriya, Hindi, Rajasthani, Gujarati; Alaol composed in Bengali and translated from Persian"
+    "term": "Taj Mahal's elements",
+    "gist": "Formal garden with running water and fountains, lofty platform, half-dome portal, massive dome with four slim minarets, marble screens, pietra dura, chhatris."
    },
    {
-    "term": "Padmavat",
-    "gist": "Malik Muhammad Jaisi used Alauddin Khalji's attack on Chittor as allegory for Sufi ideas of the soul's relation to God, with Hindu notions of maya"
+    "term": "Taj, collective work",
+    "gist": "The Veroneo fable is dismissed; Shah Jahan's council of experts produced paper plans and wooden models, so no single designer — a collective effort."
    },
    {
-    "term": "Hindi at court",
-    "gist": "Brij form patronised by Mughal and Hindu rulers; from Akbar's time Hindi poets attached to court; Abdur Rahim Khan-i-Khanan blended Bhakti poetry with Persian ideas"
+    "term": "Named craftsmen",
+    "gist": "Amanaf Khan Shirazi the calligrapher, Ismail Khan the dome builder, Ustad Isa Effendi and Ustad Ahmad of Lahore are mentioned."
    },
    {
-    "term": "Tulsidas",
-    "gist": "Most influential Hindi poet; humanistic, upheld family ideals and devotion to Rama open to all castes; reviled by orthodox brahmans yet shaped succeeding generations; defended caste by merit, not birth"
+    "term": "Havell on the Taj",
+    "gist": "Havell called it no isolated phenomenon or single mastermind but the consummation of a great epoch, born of Indian artistic consciousness."
    },
    {
-    "term": "Marathi and Punjabi",
-    "gist": "Marathi reached its apogee with Eknath and Tukaram, who defended the vernacular's fitness for divine knowledge; Punjabi received new life from the Sikh Gurus; Malayalam began its separate literary career"
+    "term": "Painting karkhana",
+    "gist": "Akbar organised painting as an imperial establishment or karkhana, institutionalising court patronage of the atelier."
    },
    {
-    "term": "Urdu, formation",
-    "gist": "Rekhta developed in the Deccan; Jafar Zatalli lampooned Aurangzeb's lawlessness; Wali Dakhani at Delhi in 1721 gave it definite form; Mir, Dard and Sauda raised it to parity with Persian by 1713-1781"
+    "term": "Bijapur's eclecticism",
+    "gist": "Ali Adil Shah (d. 1580) held discussions with Hindu and Muslim saints, was called a Sufi, appointed Waman Pandit to his library and invited Catholic missionaries before Akbar."
    },
    {
-    "term": "Dakhni Urdu",
-    "gist": "Muhammad Quli Qutb Shah of Golconda (1580-1611) wrote in Dakhni, Persian and Telugu and introduced a secular note — nature, love, social life; Nusrati of Bijapur wrote the Manohar-Madhu Malati romance"
+    "term": "Music under Muhammad Shah",
+    "gist": "Niamat Khan Sadarang and Firuz Khan Adarang mastered dhrupad and trained pupils in khyal, which grew more lyrical and erotic; the emperor composed khyals as Rangila Piya."
    },
    {
-    "term": "Garden and water",
-    "gist": "Forts, palaces, sarais, hamams, mosques and baolis; formal gardens with running water a special Mughal feature — Nishat Bagh, Shalimar at Lahore, Pinjore, Arambagh"
+    "term": "Courtesans and performance",
+    "gist": "Many courtesans became famous for music and dance, extending court culture beyond the nobility."
    },
    {
-    "term": "Sher Shah's buildings",
-    "gist": "Sasaram mausoleum in a pond, octagonal on a high platform, lotus finial — strength and solidity, features carried to the Taj; Purana Qila and Qila-i-Kuhna mosque close the Lodi style"
+    "term": "Western gunnery",
+    "gist": "The Zamorin of Calicut lured two Milanese from the Portuguese to cast guns; Castanheda records four Venetians in Malabar in 1505 for the same purpose."
    },
    {
-    "term": "Akbar's synthesis",
-    "gist": "Humayun's Tomb (from c. 1564, Haji Begum) — double dome and corridor rooms Persian, garden setting, minarets and kiosks Indian; Percy Brown: an Indian interpretation of a Persian conception"
-   },
-   {
-    "term": "Agra Fort",
-    "gist": "Started 1565; Abul Fazl records five hundred red-stone edifices in Bengal and Gujarat style; Akbari and Jahangiri Mahals have flat roofs, carved pillars, Rajasthani brackets"
+    "term": "Qaisar's verdict",
+    "gist": "A. Jan Qaisar: the Indian response to western science was scrupulously selective, governed by convenience, utility, exigencies or pragmatic considerations."
    }
   ],
-  "conclusion": "A court culture in Persian and a vernacular culture in the regions grew together and cross-fertilised; the Mughal achievement lay less in imposing a style than in absorbing the country's own traditions.",
+  "conclusion": "Mughal culture was composite and collective — Persian and Sanskrit, court and vernacular, Indian and western — not the gift of a single designer or tradition.",
   "sketch": {
    "kind": "mindmap",
-   "root": "Culture during Mughal Empire",
+   "root": "Mughal culture",
    "branches": [
-    "Persian court literature",
-    "Regional literature",
-    "Devotional literature",
-    "Urdu bridging"
+    "Language and literature",
+    "Architecture",
+    "Painting",
+    "Music",
+    "Western science"
    ]
   }
  },
@@ -2496,11 +2459,12 @@
   "conclusion": "The 17th-century empire rested on mansabdari and jagirdari and an inclusive nobility; its fiscal and military limits, not any single emperor's character, set up the decline.",
   "sketch": {
    "kind": "mindmap",
-   "root": "Mughal Empire in the 17th century",
+   "root": "Mughal Empire 17th Century",
    "branches": [
     "Mansabdari-jagirdari strengths",
     "Fiscal strains",
-    "Military strains"
+    "Military strains",
+    "Two-column chart"
    ]
   }
  },
@@ -2573,7 +2537,7 @@
     "1648 Westphalia",
     "1919 Versailles",
     "1945 decolonization",
-    "present globalization"
+    "Present globalization"
    ]
   }
  },
@@ -2581,80 +2545,65 @@
   "slug": "origins-modern-politics",
   "title": "Origins of Modern Politics",
   "intro": {
-   "directive": "Open with the American Revolution as the first successful anti-colonial and ideological revolution, then frame it as the clash of British mercantilism and an already matured American society.",
+   "directive": "Open on the American Revolution as the first successful colonial break and the first state founded on Enlightenment rights, then trace how it fed into the French Revolution and the later European upheavals.",
    "mustInclude": [
     "Declaration of Independence, 4 July 1776",
-    "American Revolution 1765–81",
+    "Enlightenment self-evident truths",
     "first successful struggle against colonialism"
    ]
   },
   "points": [
    {
-    "term": "Colonial background",
-    "gist": "John Adams traced revolutionary history to the 1620 Jamestown settlement; differences with Britain intensified after 1763."
+    "term": "Enlightenment matrix",
+    "gist": "American Revolution (1765-81) rested on American Enlightenment principles: equality, unalienable rights, life, liberty and pursuit of happiness"
    },
    {
-    "term": "Immigrant society",
-    "gist": "America was a country of immigrants bound by a common future dream rather than common pedigree."
+    "term": "Background, 1620 to 1763",
+    "gist": "John Adams traced revolutionary history to the Jamestown settlement of 1620; real friction with Britain began in 1763"
    },
    {
-    "term": "Absence of feudalism",
-    "gist": "No feudalism or Catholic Church structure; the dominant element was new settlers, with a weaker upper class than Europe."
+    "term": "Common Sense",
+    "gist": "Thomas Paine, 1776, urged Americans to reject George III's corrupt rule; sold 150,000 copies, a mass pamphlet"
    },
    {
-    "term": "Continent of abundance",
-    "gist": "Natural wealth fostered optimism, individualism and a readiness to resist oppression rather than surrender."
+    "term": "Second Continental Congress",
+    "gist": "Met from 1775 to 1789; carried the break through war, declaration and constitution"
    },
    {
-    "term": "Weak bond with Britain",
-    "gist": "About 90% of colonists were of British origin, but migrants deported, fleeing persecution or economically compelled felt no moral obligation."
+    "term": "Guaranteed freedoms",
+    "gist": "Religious belief and practice, basic civil liberties of speech, press and religion; cosmopolitan in character"
    },
    {
-    "term": "Political maturation",
-    "gist": "By the mid-18th century all thirteen colonies had legislatures; most administration was handled by Americans themselves."
+    "term": "French economy to 1760s",
+    "gist": "Agriculture and industry grew several-fold in two generations, yet decline from the 1770s fed revolutionary discontent"
    },
    {
-    "term": "Socio-cultural maturation",
-    "gist": "Stable society; Harvard and Yale established in the 17th century; the First Great Awakening swept the colonies in the 1730s–40s."
+    "term": "Third Estate renegades",
+    "gist": "Comte de Mirabeau and Lafayette among nobles elected to the Third Estate, bridging elite and popular grievances"
    },
    {
-    "term": "Economic maturation",
-    "gist": "Colonial economic progress was not less than Britain; Americans were self-made and economically independent of outsiders."
+    "term": "Directory's weakness",
+    "gist": "Increasing weakness of the Directory under internal stress and strain contributed to its downfall"
    },
    {
-    "term": "Albany Congress",
-    "gist": "1754 congress advocated colonial union for security against the French; Benjamin Franklin's appeal for different treatment was ignored."
+    "term": "Norway and Sweden",
+    "gist": "Norway separated from Denmark and merged with Sweden, one of the territorial settlements of the revolutionary wars"
    },
    {
-    "term": "Mercantilism versus capitalism",
-    "gist": "British protectionist trade barriers, regulations and subsidies aimed to augment British finances at colonial expense."
-   },
-   {
-    "term": "Navigation Acts",
-    "gist": "Acts of 1651, 1660 and 1666 promoted British shipping at American cost and restricted colonial trade and manufacturing."
-   },
-   {
-    "term": "No taxation without representation",
-    "gist": "Taxes of 1764–67 reflected mercantilism by transferring American wealth to Britain; a matured America refused to abide."
-   },
-   {
-    "term": "Enlightenment inspiration",
-    "gist": "Ideologically inspired by John Locke, Harrington and Milton; Jefferson and Franklin had visited Europe."
-   },
-   {
-    "term": "Commercial expansion",
-    "gist": "Imports from Britain rose from one million pounds in 1747 to four million in the 1770s, hastening the break-up of patron-client relations."
+    "term": "Chartist legacy",
+    "gist": "Chartist Movement met some middle-class demands and its effects were felt among the working class and the colonies"
    }
   ],
-  "conclusion": "The American Revolution was made possible by a colony already matured politically, socially and economically, and was triggered when British mercantilism collided with American capitalism and Enlightenment ideals.",
+  "conclusion": "Modern politics begins here: the first colonial state founded on declared rights, and the template thereafter copied, contested and extended through France, Europe and the Chartists.",
   "sketch": {
-   "kind": "flow",
-   "root": "Origins of Modern Politics",
+   "kind": "mindmap",
+   "root": "Modern political origins",
    "branches": [
-    "colonial maturation",
-    "mercantilist regulations",
-    "Enlightenment ideology",
-    "revolution 1776"
+    "Enlightenment rights",
+    "American Revolution",
+    "Common Sense",
+    "French Revolution",
+    "Chartism"
    ]
   }
  },
@@ -2698,100 +2647,89 @@
   "conclusion": "The other strands — missionary schooling, women's health, and reformist initiatives — supplied personnel, models and social depth that the Congress-led movement later drew on, even where their aims were not political.",
   "sketch": {
    "kind": "flow",
-   "root": "Other Strands in National Movement",
+   "root": "Other Strands National Movement",
    "branches": [
-    "missionaries",
-    "girls' schools and zenana medicine",
+    "Missionaries",
+    "Girls' schools",
+    "Zenana medicine",
     "Indian reformist bodies",
-    "women advocates",
-    "national movement"
+    "Women advocates",
+    "National movement"
    ]
   }
  },
  "politics-separatism-partition": {
   "slug": "politics-separatism-partition",
-  "title": "Politics of Separatism, Communalism and Partition",
+  "title": "Politics of Separatism & Partition",
   "intro": {
-   "directive": "Open by dissolving the category: Muslims were never one community, and communalism was made in stages — colonial census and separate electorates turning religious identity into political interest — before it was claimed as a nation.",
+   "directive": "Open by rejecting the myth of a single, homogeneous Muslim community, then frame the real question: how communitarian identity hardened into a demand for Pakistan.",
    "mustInclude": [
-    "Muslims 19.7% in 1881, regionally varied",
-    "separate electorates conceded in 1909",
-    "communalism's three stages, from identity to antagonism"
+    "Muslims 19.7% in 1881, uneven by region",
+    "Aligarh movement an ashraf (UP) affair",
+    "three-stage communal consciousness"
    ]
   },
   "points": [
    {
-    "term": "Muslim diversity",
-    "gist": "13% minority in UP, 51% majority in Punjab, 49% in Bengal; Shia-Sunni, linguistic and class divisions"
+    "term": "Muslim demography",
+    "gist": "19.7% of India in 1881; ~13% minority in UP, ~51% majority in Punjab, ~49% in Bengal (1872 census)."
    },
    {
-    "term": "Colonial construction of community",
-    "gist": "census and divide-and-rule treated religious communities as the basic units of Indian society"
+    "term": "Aligarh movement, limits",
+    "gist": "Predominantly a UP Muslim ashraf (upper-class) movement; did not represent poor peasants or artisans."
    },
    {
-    "term": "Sayyid Ahmad Khan",
-    "gist": "1817-1898; turned from cooperation after 1887, two-nation theory, loyalty to the Crown, Aligarh 1875"
+    "term": "Communal consciousness, stages",
+    "gist": "(i) belonging to a religious community; (ii) community interests differ; (iii) those interests are mutually hostile."
    },
    {
-    "term": "Aligarh movement's limits",
-    "gist": "a UP ashraf movement producing a modern loyalist elite; it did not speak for peasants or artisans"
+    "term": "Hindutva articulation",
+    "gist": "Golwalkar's We or Our Nationhood Defined (1939): Muslims, Christians, Parsis as foreign races, subordinate with no rights."
    },
    {
-    "term": "Simla Deputation 1906",
-    "gist": "Aga Khan's delegation to Minto demanding separate electorates, the founding demand of Muslim communal politics"
+    "term": "Post-Khilafat rupture",
+    "gist": "After Non-Cooperation–Khilafat collapsed, Hindu-Muslim relations deteriorated sharply; Gandhi fasted (Delhi 1924, Calcutta 1947, Delhi 1948)."
    },
    {
-    "term": "Muslim League 1906",
-    "gist": "founded at Dhaka under Nawab Salimullah; loyalist, ashraf and zamindar-led, conservative unlike the Congress"
+    "term": "Jinnah's turn",
+    "gist": "By the 1930s, after the Nehru Report and Round Table failures, he concluded Muslim interests were unsafe in a Congress India."
    },
    {
-    "term": "Morley-Minto 1909",
-    "gist": "separate electorates conceded, institutionalising communal representation and deepening political separation"
+    "term": "League's representative claim",
+    "gist": "In 1945–46 it swept all Muslim Central Assembly seats and most provincial Muslim seats, claiming sole representation."
    },
    {
-    "term": "Communalism's three stages",
-    "gist": "community consciousness, then separate interests, then mutual hostility; fed by census, electorates and economic rivalry"
+    "term": "Cabinet Mission Plan",
+    "gist": "1946: three-tier federation, weak centre, Groups A, B, C; explicitly rejected Pakistan."
    },
    {
-    "term": "Hindu Mahasabha",
-    "gist": "founded 1915; Savarkar president 1937; Hindutva 1923 defined by pitribhumi and punyabhumi"
+    "term": "Cabinet Mission, collapse",
+    "gist": "Congress accepted with reservations on a strong centre and opting out; Jinnah withdrew after Nehru called grouping non-binding."
    },
    {
-    "term": "Golwalkar and RSS",
-    "gist": "We or Our Nationhood Defined 1939 called Muslims, Christians and Parsis foreign races; RSS founded by Hedgewar 1925"
+    "term": "Partition made inevitable",
+    "gist": "The Mission's failure made partition near-certain."
    },
    {
-    "term": "Communal violence",
-    "gist": "Moplah 1921, Kohat 1924, Calcutta 1926; Shuddhi and Tabligh-Tanzim intensified conflict in the 1920s"
+    "term": "Congress's calculation",
+    "gist": "Nehru and Patel judged a 'moth-eaten Pakistan' better than a weak undivided India with League obstruction; Gandhi opposed but was isolated."
    },
    {
-    "term": "Gandhi and Khilafat",
-    "gist": "1919-1922 unity bid brought Muslims into non-cooperation but critics saw religion entering mass politics"
-   },
-   {
-    "term": "Nehru Report 1928",
-    "gist": "rejected separate electorates; rejection of Jinnah's amendments was a turning point in Congress-League relations"
-   },
-   {
-    "term": "Lahore Resolution 1940",
-    "gist": "Jinnah's two-nation theory; contiguous Muslim-majority north-west and east grouped into independent states, word Pakistan absent"
-   },
-   {
-    "term": "League's mass turn",
-    "gist": "4.4% of Muslim votes in 1937, then all Muslim seats by 1945-46 after Congress ministries and mass contact"
+    "term": "Muslim separatism thesis",
+    "gist": "Traditional nationalist view: Jinnah and the League's intransigence and communal mobilisation made partition inevitable."
    }
   ],
-  "conclusion": "Partition was neither primordial nor inevitable: a colonial institutionalisation of religious identity met an elite bid for representation, and the 1937-46 collapse of Congress-League trust made division the path of least resistance.",
+  "conclusion": "Partition was not the inevitable destiny of two nations but the outcome of elite communal politics meeting a Congress willing to amputate rather than share power.",
   "sketch": {
    "kind": "flow",
-   "root": "Politics of Separatism and Partition",
+   "root": "Separatism to Partition",
    "branches": [
-    "colonial construction",
-    "separate electorates 1909",
-    "weak League 1937",
-    "Lahore 1940",
+    "Uneven Muslim society",
+    "Aligarh ashraf politics",
+    "Communal consciousness",
+    "Jinnah's turn",
     "League sweep 1946",
-    "Partition"
+    "Cabinet Mission failure"
    ]
   }
  },
@@ -2799,90 +2737,65 @@
   "slug": "post-independence-consolidation",
   "title": "Post-Independence Consolidation",
   "intro": {
-   "directive": "Open with the scale of the problem — 600 princely states covering a third of the subcontinent — then frame the real question: why integration succeeded and a third confederation failed.",
+   "directive": "Open with the scale of the problem at 1947 — 11 provinces and roughly 600 princely states covering a third of the subcontinent — then weigh integration, unity and democratisation against it.",
    "mustInclude": [
-    "11 British provinces and 600 princely states",
-    "states roughly one-third of the subcontinent's territory",
-    "British Paramountcy to lapse at transfer of power"
+    "11 provinces and 600 princely states",
+    "Salute and non-Salute states",
+    "Instrument of Accession"
    ]
   },
   "points": [
    {
-    "term": "Princely states, typology",
-    "gist": "large states held internal autonomy with defence, communications and external affairs under the British; smallest states also had law and order, currency and commerce managed by the British; intermediate states lay between"
+    "term": "Partition and uncertainty",
+    "gist": "Bengal and Punjab unsettled, Boundary Commission award of 18 August 1947, Muslim League Direct Action hatred raising anxiety"
    },
    {
-    "term": "Uneven relationship",
-    "gist": "British India's links with princely states were not homogenous — autonomy varied from complete internal control to mere nominal sovereignty"
+    "term": "Princely states, willing",
+    "gist": "Maharaja of Bikaner and Rewa signed the Instrument of Accession as a patriotic duty"
    },
    {
-    "term": "Company to Crown",
-    "gist": "aggressive territorial expansion in the first half of the nineteenth century gave way after 1857 to non-intervention, with Paramountcy built through treaties, alliances and agreements"
+    "term": "Princely states, resisting",
+    "gist": "Nawab of Bhopal, Nizam of Hyderabad, Maharaja of Travancore and Maharaja of Kashmir sought independence"
    },
    {
-    "term": "Chamber of Princes",
-    "gist": "established in 1921 with the Viceroy as ex-officio head; its president remained an Indian prince"
+    "term": "Princely states, Jinnah's pull",
+    "gist": "Maharaja of Jodhpur and Nawab of Junagarh entertained offers from Jinnah"
    },
    {
-    "term": "GoI Act 1935",
-    "gist": "proposed an All India Federation with princely accession optional; the states' virtual veto and disinterest meant it never materialised"
+    "term": "Kashmir internationalised",
+    "gist": "Cold War bloc politics and American and British diplomats turned the Kashmir question into the India-Pakistan question"
    },
    {
-    "term": "British strategy, 1940s",
-    "gist": "the British blocked forcible integration of princely states to derail the independence struggle, needing princes' men and material in the Second World War"
+    "term": "Linguistic reorganisation",
+    "gist": "The question surfaced as soon as the Constituent Assembly was set up"
    },
    {
-    "term": "Attitude change, 1946-47",
-    "gist": "Britain accepted that treaties and alliances could not be inherited by India and that it could no longer fulfil its obligations — driven by war damage, demobilisation pressure, and pressure from the USA and USSR"
+    "term": "Tribal state demand",
+    "gist": "A strong movement in Eastern Madhya Pradesh pressed for a separate tribal state"
    },
    {
-    "term": "Praja Mandal movement",
-    "gist": "states' people's movements united under the All India States' Peoples' Conference under Nehru; dominated from the start by Congress leaders such as Nehru, SC Bose, GP Narayan and Acharya Narendra Dev"
+    "term": "Democratic national movement",
+    "gist": "The movement had been deeply democratic, especially since the formation of the Congress"
    },
    {
-    "term": "Movement demands",
-    "gist": "democratic reforms in princely states, workers' and peasants' reforms, Akhand Bharat, and an independent India"
+    "term": "Elections and legitimacy",
+    "gist": "The elections legitimised the Constitution, as most former Constituent Assembly members were elected to the Lok Sabha"
    },
    {
-    "term": "Nationalism, delayed origins",
-    "gist": "lower education and political awareness, indoctrination towards the divine rights of kings, and Congress reluctance before Gandhi to mobilise states' people"
-   },
-   {
-    "term": "Socialist and communal push",
-    "gist": "socialism integrated the working classes of princely and British India against both the British and the princes; communal growth bred disaffection between rulers and people"
-   },
-   {
-    "term": "Confederation of Princely States",
-    "gist": "suggested by Hamidullah Khan, Nawab of Bhopal and President of the Chamber of Princes — politically, economically and geographically impractical"
-   },
-   {
-    "term": "Political impossibility",
-    "gist": "by independence the princes lacked the support of the British, the Congress and their own people, and British Paramountcy was ending"
-   },
-   {
-    "term": "Economic and geographic impossibility",
-    "gist": "princely economies were deeply integrated with and dependent on British India; territories were not contiguous and could not communicate without a hostile India"
-   },
-   {
-    "term": "Internal stress",
-    "gist": "rising nationalism and socialism challenged the divine-rights ideology; mutual suspicions, jealousies and communalism foreclosed long-term unity — independence was a 'mirage'"
-   },
-   {
-    "term": "Mountbatten's role",
-    "gist": "promised 'maximum India' if Congress accepted partition, encouraged princes to accede, and designed geographic proximity rather than communal identity as the criterion for accession"
-   },
-   {
-    "term": "Nehru's role",
-    "gist": "declared in 1946 that India did not recognise the divine rights of kings; in 1947 claimed the Indian Union as direct successor to the British Empire and inheritor of Paramountcy, warning princes of the army of independent India"
+    "term": "Nehru as foreign representative",
+    "gist": "Congress's foreign representative from 1927; International Decolonisation Conference (1927), Soviet Union, Asian and African colonies"
    }
   ],
-  "conclusion": "Integration succeeded because political, economic and geographic realities left the princes no third option — the confederation was a mirage, not a missed alternative.",
+  "conclusion": "Consolidation was not merely territorial absorption but the simultaneous knitting of territory, identity and consent into a democratic union.",
   "sketch": {
    "kind": "mindmap",
-   "root": "Post-Independence Consolidation",
+   "root": "Post-Independence consolidation",
    "branches": [
-    "factors favouring integration",
-    "factors ruling out confederation"
+    "Partition",
+    "Princely states",
+    "Kashmir",
+    "Linguistic reorganisation",
+    "Democracy"
    ]
   }
  },
@@ -2953,10 +2866,10 @@
    "root": "Post-Mauryan Period",
    "branches": [
     "Kushana cosmopolitanism",
-    "art",
-    "coinage",
-    "religion",
-    "trade",
+    "Art",
+    "Coinage",
+    "Religion",
+    "Trade",
     "Gupta economy"
    ]
   }
@@ -2965,87 +2878,71 @@
   "slug": "prehistory-protohistory",
   "title": "Pre-history and Proto-history",
   "intro": {
-   "directive": "Open by distinguishing prehistory, proto-history and the historical period by the kind of evidence each leaves, then treat the Stone Age as a sequence of changing tool technology and subsistence.",
+   "directive": "Open by defining prehistory as the period known only through archaeology, with literary evidence wholly absent, then set up the tool-based periodisation.",
    "mustInclude": [
-    "prehistory known only from archaeology",
-    "proto-history: undeciphered Harappan script, scriptless Vedic people",
-    "historical period begins 600 BCE"
+    "archaeology the sole evidence",
+    "tool change as the key marker",
+    "no literary record"
    ]
   },
   "points": [
    {
-    "term": "Prehistory",
-    "gist": "period for which only archaeological evidence is available and literary evidence is totally absent"
+    "term": "Definition",
+    "gist": "Prehistory is studied from archaeological evidence alone; literary evidence is totally absent"
    },
    {
-    "term": "Proto-history, first definition",
-    "gist": "literary evidence exists but is not contemporary or not used, as with the Harappan and Vedic periods"
+    "term": "Tool-based periodisation",
+    "gist": "Change in the nature of tools is the central marker of successive prehistoric phases"
    },
    {
-    "term": "Proto-history, second definition",
-    "gist": "the phase beginning with agriculture, so even the Neolithic and Chalcolithic periods fall under proto-history"
+    "term": "Hunting innovations",
+    "gist": "Tool change led to new weapons such as bows and arrows"
    },
    {
-    "term": "Historical period",
-    "gist": "begins 600 BCE in India, when both archaeological and literary evidence are available"
+    "term": "Mesolithic art",
+    "gist": "Mesolithic paintings portray simple life and emotions, unlike complex modern painting"
    },
    {
-    "term": "Earliest humans",
-    "gist": "genus Homo evolved in East Africa about 2.5 m.y.a.; tool evidence roughly from 2.5 million years ago"
+    "term": "Wheel and settled life",
+    "gist": "The period is linked with the invention of the wheel and the rise of settled villages"
    },
    {
-    "term": "Homo sapiens",
-    "gist": "appeared in East Africa about 150000 years ago; migration out of Africa from 150000–120000 years ago"
+    "term": "Disease and settlement",
+    "gist": "Settled villages were more vulnerable to infectious diseases than mobile forager bands"
    },
    {
-    "term": "Phases",
-    "gist": "human civilisation evolved through Stone Age, Copper Age and Iron Age; Stone Age has Paleolithic, Mesolithic and Neolithic"
+    "term": "Pace of change",
+    "gist": "Change was gradual, but the rate in 3000 years far exceeded the preceding 30,000"
    },
    {
-    "term": "Palaeolithic, dating",
-    "gist": "Pleistocene ice age; at Attirampakkam near Chennai the lower-to-middle Palaeolithic transition is dated around 385000 years ago"
+    "term": "Chalcolithic settlements",
+    "gist": "Best known settlements at Navdatoli, Eran and Nagada"
    },
    {
-    "term": "Lower Palaeolithic",
-    "gist": "5 Lakh BCE to 50,000 BCE; large core tools of quartzite — hand axes, cleavers, choppers; Acheulian symmetrical flaking"
+    "term": "Blade and flake industry",
+    "gist": "Cultures share a stone blade and flake industry on chalcedony, chert, jasper and agate"
    },
    {
-    "term": "Middle Palaeolithic",
-    "gist": "50,000 BCE to 30,000 BCE; shift to lighter flake implements, with the Levallois technique preparing the core itself"
-   },
-   {
-    "term": "Upper Palaeolithic",
-    "gist": "30,000 BCE to 10,000 BCE; flakes, blades, scrapers and burins; bone tools, needle, perforator, harpoon, spear thrower"
-   },
-   {
-    "term": "Subsistence",
-    "gist": "hunting and food gathering; newer research holds gathering more important than hunting since meat rots quickly"
-   },
-   {
-    "term": "Society",
-    "gist": "egalitarian and mobile; solitary for much of the age, band society of 20-40 towards the Upper Palaeolithic; Bhimbetka paintings"
-   },
-   {
-    "term": "Cognitive revolution",
-    "gist": "among Homo sapiens around 70,000 years ago, held to originate art, religion and socio-political institutions"
+    "term": "Jorwe culture",
+    "gist": "A significant feature is the presence of a large centre in each region"
    }
   ],
-  "conclusion": "The Stone Age sequence shows technology and subsistence, not settlement, as the true marker of India's earliest human past.",
+  "conclusion": "Tool change, not texts, is the real index of this long transition, and its accelerating pace marks the threshold of proto-history.",
   "sketch": {
    "kind": "flow",
-   "root": "Pre-history and Proto-history",
+   "root": "Prehistory to proto-history",
    "branches": [
-    "Pleistocene to Holocene",
-    "Palaeolithic phase",
-    "Mesolithic phase",
-    "Neolithic phase",
-    "tool types"
+    "Archaeology alone",
+    "Tool change",
+    "Settled life",
+    "Chalcolithic cultures",
+    "Jorwe centres"
    ]
   }
  },
  "regional-states-gupta-era": {
   "slug": "regional-states-gupta-era",
-  "title": "Regional States During the Gupta Era",
+  "title": "Regional States during Gupta Era",
   "intro": {
    "directive": "Open by framing the post-Gupta centuries as a period of regional state formation rather than simple collapse, then test it across Deccan and north Indian cases.",
    "mustInclude": [
@@ -3111,7 +3008,7 @@
   "conclusion": "Regional states were not a lapse from empire but the working form of early medieval polity, with legitimate power dispersed across courts, temples and agrarian magnates.",
   "sketch": {
    "kind": "mindmap",
-   "root": "Regional States During Gupta Era",
+   "root": "Regional States Gupta Era",
    "branches": [
     "Pallava",
     "Chalukya",
@@ -3124,176 +3021,147 @@
  },
  "revolution-counter-revolution": {
   "slug": "revolution-counter-revolution",
-  "title": "Revolution and Counter-Revolution in Europe, 1815-1848",
+  "title": "Revolution and Counter-Revolution",
   "intro": {
-   "directive": "Open with the Congress of Vienna settlement and the Metternich system as the counter-revolutionary frame, then treat the 1820s, 1830 and 1848 waves as the recurring revolutionary challenge to it.",
+   "directive": "Open by distinguishing revolution from counter-revolution as a recurring European cycle from 1815 to 1917, then frame the answer around the Metternich system and the two-phase Russian Revolution.",
    "mustInclude": [
-    "Congress of Vienna settlement",
-    "Metternich system",
-    "revolutions of 1820s, 1830 and 1848"
+    "Congress of Vienna 1815",
+    "Metternich system of repression",
+    "Russian Revolution of 1917"
    ]
   },
   "points": [
    {
-    "term": "Congress of Vienna",
-    "gist": "Metternich and allies tried to prevent another French Revolution; restoration of old order and balance of power"
-   },
-   {
     "term": "Metternich system",
-    "gist": "conservative policing of Europe through the Holy Alliance of Austria, Prussia and Russia; suppression of liberalism and nationalism"
+    "gist": "Post-1815 order of congresses, censorship and intervention to suppress liberalism and nationalism across Europe"
    },
    {
-    "term": "Liberalism and nationalism",
-    "gist": "post-1815 reform activism grew alongside industrialisation; characteristic motive of 1830-71 seen as nationalism more than liberalism"
+    "term": "Metternich, the necessary man",
+    "gist": "For a tired and timid generation he seemed indispensable, restoring stability after Napoleonic upheaval"
    },
    {
-    "term": "England, Peterloo to Chartism",
-    "gist": "Peterloo Massacre 1819, Reform Act 1832, Chartist movement; reform absorbed without revolution"
+    "term": "Impact of Metternich",
+    "gist": "Short-term stability but stifled middle-class aspirations, provoked liberal-nationalist revolts, and collapsed in 1848"
    },
    {
-    "term": "Revolutionary wave of the 1820s",
-    "gist": "peripheral uprisings in Russia, Italy, Portugal, Spain and Greece; against authoritarian rule, for constitutions and national sovereignty"
+    "term": "1848 counter-revolution",
+    "gist": "Middle-class opposition in assembly bypassed; ruler ruled through Four Ordinances, crushing revolutionary gains"
    },
    {
-    "term": "Italy and the Carbonari",
-    "gist": "Carbonari coup in Piedmont-Sardinia 1821 forced Victor Emmanuel I to abdicate; Holy Alliance intervened; young Mazzini influenced"
+    "term": "Relations of production",
+    "gist": "Marxist category of social relationships between people involved in producing goods and services, underpinning class revolution"
    },
    {
-    "term": "Russia, Decembrist Revolt",
-    "gist": "1825, liberal-exposed military officers failed to overthrow Tsar Nicholas I"
+    "term": "Russian Revolution, two phases",
+    "gist": "1917 single revolution unfolding in two stages: February bourgeois-democratic and October socialist"
    },
    {
-    "term": "Greek War of Independence",
-    "gist": "1821-32 against Ottoman rule; Britain, France and Russia aided; Treaty of London 1827 and Navarino; independence 1832"
+    "term": "Lenin's Two Tactics",
+    "gist": "1905 pamphlet endorsing temporary United Front strategy and pragmatic tactics, later cooperation with Kerensky government"
    },
    {
-    "term": "Greece and the Concert",
-    "gist": "religious affinity drew Russia in; Metternich opposed nationalism; Austria-Russia rift; Britain joined to check Russia"
+    "term": "Cult of leadership",
+    "gist": "Glorification of leadership and hero-worship promoted under revolutionary and counter-revolutionary regimes alike"
    },
    {
-    "term": "Latin America and Monroe",
-    "gist": "Creole-led liberation under Simon Bolivar; Britain under Canning backed it; Monroe Doctrine 1823 warned European powers off"
+    "term": "German monarchy",
+    "gist": "Germans accustomed to strong monarchy; republic seen as weakness, so revolution failed to win popular acceptance"
    },
    {
-    "term": "July Revolution 1830",
-    "gist": "uprising against Charles X in France; won not for extreme democracy but to end aristocratic and clericalist Bourbon attitude"
+    "term": "Italy in Spanish Civil War",
+    "gist": "1936 support for Franco to secure Mediterranean supremacy, naval and air bases, and war metals like iron and copper"
    },
    {
-    "term": "Belgian independence",
-    "gist": "1830 break from the Dutch and formation of the Belgian kingdom"
+    "term": "Guarantee treaties",
+    "gist": "Britain and France signed treaties with Poland to guarantee its security against revisionist powers"
    },
    {
-    "term": "1830 in Italy and Germany",
-    "gist": "Mazzini's Young Italy; Charles Albert warred with Austria; Austrian suppression in Venetia and Lombardy; Prussian Landtag and student revolts suppressed"
-   },
-   {
-    "term": "1848 and after",
-    "gist": "February Revolution against Louis Philippe, Second Republic 1848-52, Napoleon III; Frankfurt Parliament; Metternich fled"
+    "term": "Mao and peasant Red Army",
+    "gist": "Mao recruited peasants into his Red Army, shifting revolutionary agency from urban workers to the countryside"
    }
   ],
-  "conclusion": "Counter-revolution held the centre but nationalism, once conceded in Greece and Latin America, proved the durable force that ultimately shattered the conservative order.",
+  "conclusion": "Counter-revolution is not the negation of revolution but its recurring twin: each settlement from Vienna to 1917 bred the forces that overturned it.",
   "sketch": {
    "kind": "flow",
-   "root": "European revolutions",
+   "root": "Revolution and Counter-Revolution",
    "branches": [
-    "1815 Vienna",
-    "1820s periphery",
-    "1830 France Belgium",
-    "1848 centre",
-    "counter-revolution arrow"
+    "Vienna settlement 1815",
+    "Metternich repression",
+    "1848 revolts",
+    "Russian Revolution 1917",
+    "Counter-revolutionary responses"
    ]
   }
  },
  "social-cultural-developments": {
   "slug": "social-cultural-developments",
-  "title": "Social and Cultural Developments: The Industrial Era",
+  "title": "Social and Cultural Developments",
   "intro": {
-   "directive": "Open with the shift from the Indomania of the Orientalists to the Indophobia of the utilitarians, then ask why the colonial state abandoned indifference for a reformist agenda after 1813.",
+   "directive": "Open with the paternalist logic of British liberalism — India to be reformed under guardianship — then set out the legal, educational and cultural changes that followed and their mixed outcomes.",
    "mustInclude": [
-    "Orientalism as policy before 1813",
-    "James Mill's History of India (1817)",
-    "Charter Acts of 1813 and 1833"
+    "Bentinck's 1829 Resolution XVII on Sati",
+    "Macaulay's 1835 Resolution and Rs 1 lakh education fund",
+    "English Education Act and Wood's Despatch"
    ]
   },
   "points": [
    {
-    "term": "Orientalist Indomania",
-    "gist": "Admirers of Indian scriptures saw the Indian past as a cradle of civilisation, though a fallen golden age recoverable through Indian codes in courts and administration."
+    "term": "Colonial context",
+    "gist": "Western legal system, supply networks and bureaucracy needed Indians trained in Western ways; hence state intervention in society and education."
    },
    {
-    "term": "Company indifference before 1813",
-    "gist": "EIC prioritised trade and revenue and feared disturbing the religious base; Duncan on female infanticide and Wellesley's officers on sati remained exceptions."
+    "term": "Paternalist liberalism",
+    "gist": "Bentham and the Mills: India to be changed but under British guardianship; Bentinck told James Mill 'it is you that will be Governor General'."
    },
    {
-    "term": "Anglicism after 1820s",
-    "gist": "Ambitious, aggressive officials following James Mill and Bentham discarded Orientalism and applied utilitarian principles to transform India into a modern society."
+    "term": "Sati abolition",
+    "gist": "Bentinck's Resolution XVII of 1829 declared Sati culpable homicide or suicide; punishment for attempters and instigators; extended to Bombay and Chennai in 1830."
    },
    {
-    "term": "Material factors",
-    "gist": "Industrial capitalism needed India as raw-material supplier and captive market; reform and English education were to create Indians British in taste and morality."
+    "term": "Education fund",
+    "gist": "Charter Act 1813 set aside Rs 1 lakh annually for revival of literature and promotion of sciences among inhabitants of British territories."
    },
    {
-    "term": "Political logic",
-    "gist": "Orientalism was the policy of a relatively weak empire; after the fall of the Marathas, Anglicism became the ideology of a confident imperialism posing as civiliser."
+    "term": "Macaulay's Minute",
+    "gist": "1835 Minute favoured English as medium; stipends to Oriental schools stopped; three-tier structure of vernacular primary, vernacular plus English middle, English higher."
    },
    {
-    "term": "Social milieu",
-    "gist": "New officials of upper-class or aristocratic background — Cornwallis, Wellesley, Bentinck — came with a mission to establish British superiority and remake India."
+    "term": "English Education Act",
+    "gist": "1835 Act made English the medium of higher education and official language of the Company; English seen as panacea for all social ills."
    },
    {
-    "term": "Liberalism",
-    "gist": "Individual liberty, equality before the law, limited government and rule of law as the necessary protections against abuses of power."
+    "term": "Wood's Despatch",
+    "gist": "1854 Despatch outlined a hierarchical education system and encouraged private enterprise in education."
    },
    {
-    "term": "Utilitarianism",
-    "gist": "Bentham's pleasure-pain arithmetic; the greatest good of the greatest number; happiness rather than liberty as the end of government; Bentham, James Mill, J S Mill."
+    "term": "Science and technology neglect",
+    "gist": "Indians had to make their own efforts to access scientific knowledge; modern science neglected, belying hopes of a scientific revolution."
    },
    {
-    "term": "Evangelism",
-    "gist": "A moral duty to preach the Gospel, oppose idol worship, superstition and cruel beliefs, and show Indians the right path of humanity."
+    "term": "Educated unemployment",
+    "gist": "By late 19th century a large English-educated community emerged but could not be absorbed into professional jobs; educated unemployment became a problem."
    },
    {
-    "term": "Mill's History of India",
-    "gist": "James Mill's 1817 work portrayed India as always at a lower level of civilisation, marginalising past achievements and stressing Brahminic domination and despotism."
-   },
-   {
-    "term": "Reform agenda",
-    "gist": "James Mill made Indian happiness contingent on good laws, form of government and mode of taxation; J S Mill preferred education to mere legal remedies."
-   },
-   {
-    "term": "Civilising mission",
-    "gist": "Indians deemed unready for representative democracy; a paternalist liberalism made it Britain's sacred duty to westernise Indians under guardianship towards future self-government."
-   },
-   {
-    "term": "State as agent of change",
-    "gist": "Good laws, a strong centralised state and efficient administration were to improve Indian life; the colonial administration developed a major reformist agenda."
-   },
-   {
-    "term": "Laissez faire and charters",
-    "gist": "Smithian doctrine against monopolistic practices shaped the Charter Acts of 1813 and 1833, gradually abolishing the Company's monopoly over trade."
-   },
-   {
-    "term": "Land reforms",
-    "gist": "Ryotwari settlements introduced in the Madras and Bombay presidencies as part of the wider utilitarian restructuring of revenue administration."
+    "term": "Higher education expansion",
+    "gist": "Many colleges for liberal education and a handful of medical colleges by 1900; technological institutions very few, so economy not modernised."
    }
   ],
-  "conclusion": "The reformist turn was less a moral awakening than the ideological expression of a confident industrial imperialism remaking India in its own image.",
+  "conclusion": "Colonial social and educational reform was paternalist in design and uneven in effect — it created an English-educated class and legal change but failed to modernise the economy or absorb its own products.",
   "sketch": {
-   "kind": "flow",
-   "root": "Industrial era education",
+   "kind": "mindmap",
+   "root": "Colonial social reform",
    "branches": [
-    "Orientalist Indomania",
-    "Material factors",
-    "Political factors",
-    "Social factors",
-    "Ideological factors",
-    "Anglicism civilising mission"
+    "Paternalist liberalism",
+    "Sati abolition",
+    "Education policy",
+    "English education",
+    "Educated unemployment"
    ]
   }
  },
  "social-religious-reform": {
   "slug": "social-religious-reform",
-  "title": "Virashaiva (Lingayat) Movement",
+  "title": "Social & Religious Reform Movements",
   "intro": {
    "directive": "Open by locating the movement in the rigid caste and ritual orthodoxy of twelfth-century Kalachuri Kalyani, then pose whether its egalitarian thrust was genuine social reform or chiefly devotional protest.",
    "mustInclude": [
@@ -3339,7 +3207,7 @@
   "conclusion": "The Virashaivas were a genuine attempt at social reform, mounting a devotional challenge to caste and ritual from within Shaivism.",
   "sketch": {
    "kind": "mindmap",
-   "root": "Virashaiva Lingayat movement",
+   "root": "Social Religious Reform Movements",
    "branches": [
     "Basava",
     "Caste critique",
@@ -3352,7 +3220,7 @@
  },
  "society-culture-economy-13-14c": {
   "slug": "society-culture-economy-13-14c",
-  "title": "Society, Culture and Economy in the 13th and 14th Centuries",
+  "title": "Society, Culture & Economy — 13th & 14th Centuries",
   "intro": {
    "directive": "Open by situating the period between the Delhi Sultanate and the early Mughal world, then ask what changed and what persisted in society, culture and economy.",
    "mustInclude": [
@@ -3406,19 +3274,19 @@
   "conclusion": "The 13th and 14th centuries laid a Persianate, agrarian and courtly foundation on which the cultural efflorescence of the Baburnama later stood.",
   "sketch": {
    "kind": "mindmap",
-   "root": "13th-14th century society",
+   "root": "Society Culture Economy 13-14c",
    "branches": [
-    "Political sphere",
-    "Agrarian sphere",
-    "Urban sphere",
-    "Cultural sphere",
+    "political",
+    "agrarian",
+    "urban",
+    "cultural",
     "Baburnama"
    ]
   }
  },
  "thirteenth-century": {
   "slug": "thirteenth-century",
-  "title": "Delhi Sultanate — Political Thought, Sources and Society",
+  "title": "The Thirteenth Century",
   "intro": {
    "directive": "Open by framing the Sultanate as an evolving experiment in kingship, documented by Persian chroniclers and regional manuscripts, before examining its social and economic impact.",
    "mustInclude": [
@@ -3484,11 +3352,11 @@
   "conclusion": "The Sultanate was a laboratory of kingship and cultural synthesis, its Persian chronicles and regional manuals together revealing a state and society in continuous negotiation.",
   "sketch": {
    "kind": "flow",
-   "root": "Delhi Sultanate political thought",
+   "root": "Thirteenth Century timeline",
    "branches": [
     "Balban",
-    "Kingship shifts",
-    "Nobility shifts",
+    "kingship shifts",
+    "nobility shifts",
     "Muhammad bin Tughlaq"
    ]
   }
@@ -3497,242 +3365,231 @@
   "slug": "unification-europe",
   "title": "Unification of Europe",
   "intro": {
-   "directive": "Open with the paradox — a continent wrecked by nationalism choosing supranational pooling — then trace the sequence from the Benelux customs union of 1947 to the EU of Maastricht.",
+   "directive": "Open with the post-war context — a divided Europe and the drive to integrate Western Europe — then frame the answer around the arc from coal-and-steel pooling to the EU and its challenges.",
    "mustInclude": [
-    "WWII devastation, over 60 million dead, drove integration",
-    "Benelux Customs Union, 1947, as the first step",
-    "Schuman and Spaak initiatives for coal and steel pooling"
+    "post-WWII division of Europe",
+    "small custom unions from 1947",
+    "European Union of 27 nations"
    ]
   },
   "points": [
    {
-    "term": "War and the federal impulse",
-    "gist": "Over 60 million dead; leaders and publics concluded only unification could end Europe's recurring wars"
+    "term": "Post-war context",
+    "gist": "Europe divided into Western and Eastern blocs; integration among Western European countries gained momentum after 1945"
    },
    {
-    "term": "Supranationalism against nationalism",
-    "gist": "Conscious promotion of Europeanism to subdue nationalism through a supranational institution"
+    "term": "Motives",
+    "gist": "Limiting superpower influence on Europe; easing West Germany's acceptance by integrating it into a European community"
    },
    {
-    "term": "Economic reconstruction",
-    "gist": "Post-war recovery demanded rapid cooperation; protectionism after WWI had worsened crisis, a mistake not to repeat"
-   },
-   {
-    "term": "Superpower and Soviet fear",
-    "gist": "Unification sought to limit US and USSR influence; Soviet expansion into Poland, Romania, Bulgaria, Hungary, Czechoslovakia pushed Western states together"
-   },
-   {
-    "term": "Franco-German reconciliation",
-    "gist": "France saw unification as ending its conflict with Germany; West Germany sought acceptance and escape from isolation"
-   },
-   {
-    "term": "Benelux and Brussels Treaty",
-    "gist": "Benelux Customs Union 1947 (Belgium, Netherlands, Luxembourg); Brussels Defence Treaty 1948 with Britain and France, a collective-security alliance"
-   },
-   {
-    "term": "NATO, 1949",
-    "gist": "USA, Canada, Portugal, Denmark, Italy, Ireland and Norway joined the Brussels Treaty framework"
-   },
-   {
-    "term": "ECSC, 1951",
-    "gist": "Pooled coal and steel into a single common market; Schuman's aim made Franco-German war 'not only unthinkable but materially impossible'"
-   },
-   {
-    "term": "EEC, Treaty of Rome 1957",
-    "gist": "EEC formed 1958 with six founders — Belgium, Luxembourg, Netherlands, France, Italy, West Germany; common market, customs union, external trade policy"
-   },
-   {
-    "term": "EEC institutions",
-    "gist": "European Parliament, Council of Ministers, Court, Commission, and Euratom as collective nuclear programme"
+    "term": "Schuman Plan",
+    "gist": "Aim to prevent another Franco-German war; pooling coal and steel production would make war 'not only unthinkable but materially impossible'"
    },
    {
     "term": "European Community, 1967",
-    "gist": "Merger of EEC, ECSC and Euratom; expansion to UK, Denmark, Ireland 1973, Greece 1981, Spain and Portugal 1986"
+    "gist": "European Community formed by merging the EEC, the European Coal and Iron Commission and Euratom"
    },
    {
-    "term": "Britain's EFTA detour",
-    "gist": "EFTA formed 1960 with seven others; Britain feared loss of economic and political independence and Commonwealth and US ties; joined EEC only in 1973 after French veto"
+    "term": "Expansion in 1970s-80s",
+    "gist": "EEC widened membership and scope; UK, Denmark and Ireland in 1973, Greece in 1981, Portugal and Spain in 1986"
    },
    {
-    "term": "Post-1991 challenges",
-    "gist": "West-East trust deficit, differing political systems and development levels, German reunification anxiety in France, Russian opposition to eastern enlargement"
+    "term": "Post-Cold War opening",
+    "gist": "Disintegration of USSR and fall of communism created a new spirit of cooperation; proponents backed entry of East European nations into EU and NATO"
    },
    {
-    "term": "Single European Act and Maastricht",
-    "gist": "SEA 1986 set a borderless Europe by 1992; Maastricht 1991 created the EU and laid groundwork for a common currency, euro introduced 2002"
+    "term": "Maastricht, 1991",
+    "gist": "Conference at the Dutch city of Maastricht advanced European integration amid concerns over German reunification"
+   },
+   {
+    "term": "German reunification anxiety",
+    "gist": "Reunification of Germany caused concern to France, still burdened with past memory"
+   },
+   {
+    "term": "Economic asymmetry",
+    "gist": "Differences in size of member economies; big economies gained a large market while gains for smaller economies were meagre"
+   },
+   {
+    "term": "PIGS debt crisis",
+    "gist": "Sovereign debt crisis hit PIGS countries; they expected help from big economies like Germany, which was not eager to provide it"
+   },
+   {
+    "term": "Fiscal integration fatigue",
+    "gist": "Recent lack of enthusiasm for fiscal integration among member states"
+   },
+   {
+    "term": "Ageing population",
+    "gist": "Ageing population is another serious challenge facing the EU"
    }
   ],
-  "conclusion": "Europe integrated not from idealism alone but from fear of war, fear of the superpowers and the hard logic of economic recovery; Maastricht was the political settlement of that long bargain.",
+  "conclusion": "European unification advanced through economic pooling and enlargement, but unequal gains and weak fiscal solidarity expose the limits of integration.",
   "sketch": {
    "kind": "flow",
-   "root": "Unification of Europe",
+   "root": "European unification",
    "branches": [
-    "1947 Benelux",
-    "1948 Brussels",
-    "1949 NATO",
-    "1951 ECSC",
-    "1958 EEC",
-    "1967 EC"
+    "Post-war division",
+    "Custom unions 1947",
+    "Schuman Plan",
+    "European Community 1967",
+    "Enlargement 1970s-80s",
+    "Post-Cold War EU"
    ]
   }
  },
  "world-after-wwii": {
   "slug": "world-after-wwii",
-  "title": "The World after World War II — Origins of the Cold War",
+  "title": "The World after World War II",
   "intro": {
-   "directive": "Open by fixing what the Cold War was not — no direct military clash — then the real question: what turned wartime allies into two blocs by 1945-47.",
+   "directive": "Open with the power vacuum left by a devastated Europe and the emergence of the US and USSR as rival superpowers, then frame the Cold War as the structuring fact of the postwar world.",
    "mustInclude": [
-    "term coined by George Orwell 1945, popularised by Bernard Baruch 1947",
-    "capitalist bloc under USA versus communist bloc under USSR, 1945-1991",
-    "Hobsbawm's 'WWIII', Halliday's 'global civil war'"
+    "Soviet occupation of Eastern Europe, 1944–45",
+    "US and USSR as two superpowers",
+    "decolonisation and the UN"
    ]
   },
   "points": [
    {
-    "term": "Definition",
-    "gist": "continued hostility short of direct war; each bloc seeks to undermine the other by every means"
+    "term": "Power vacuum",
+    "gist": "Defeat of Germany and Japan and exhaustion of European powers left the US and USSR to fill the void"
    },
    {
-    "term": "Silent and psychological warfare",
-    "gist": "public friendliness, private subversion; arms race and military exercises testing mental resolve"
+    "term": "Soviet expansionism",
+    "gist": "Occupation of East European territories, March 1944 to February 1945, read by western capitalist nations as expansionism"
    },
    {
-    "term": "Diplomats and secret services",
-    "gist": "conference manoeuvres, alliance-building to surround the rival, covert operations; regular armies marginal"
+    "term": "Cold War beginnings",
+    "gist": "Ideological and strategic rivalry between the US and USSR, fought through alliances, aid and arms rather than direct war"
    },
    {
-    "term": "Propaganda and proxy war",
-    "gist": "mass media as weapon; MAD rules out direct clash, so low-intensity undeclared local wars"
+    "term": "Marshall Plan and Comecon",
+    "gist": "American economic aid to rebuild western Europe; Soviet bloc responded with its own economic organisation"
    },
    {
-    "term": "Total arena",
-    "gist": "fought in sports, culture, science and diplomacy, not only on battlefields — Hobsbawm's WWIII"
+    "term": "Berlin blockade",
+    "gist": "Western nations maintained connection to the city through an airlift, ensuring food and basic supplies"
    },
    {
-    "term": "Interwar distrust",
-    "gist": "1917 revolution unrecognised till 1933; western arms to the Whites; Russia absent from Paris; Spanish Civil War and Munich confirm Lenin's suspicion"
+    "term": "NATO and Warsaw Pact",
+    "gist": "NATO deployed intermediate-range nuclear missiles in Western Europe; rival blocs institutionalised the division of Europe"
    },
    {
-    "term": "Nazi-Soviet Pact",
-    "gist": "Stalin's no-aggression pact with Germany read by western democracies as a stab in the back"
+    "term": "Korean division",
+    "gist": "At war's end Soviet forces took Japanese surrender north of the 38th parallel, American troops south of it"
    },
    {
-    "term": "Second front grievance",
-    "gist": "western front June 1944, long after Stalingrad July 1942; Stalin saw deliberate delay to devastate Russia"
+    "term": "Korean states",
+    "gist": "South Korea (RoK) set up in Seoul, August 1948, under UN-supervised elections; North Korea under Kim Il Sung at Pyongyang the next month"
    },
    {
-    "term": "Italy surrender",
-    "gist": "Britain and USA talks with Italy, September 1943; USSR excluded, breeding distrust"
+    "term": "Korean War aftermath",
+    "gist": "Russian and American troops withdrawn by 1949, leaving a dangerous situation; Koreans resented the artificial division"
    },
    {
-    "term": "Eastern Europe",
-    "gist": "Soviet occupation March 1944-February 1945; communist Poland 1945; Churchill's secret percentage agreement October 1944"
+    "term": "Vietnam, colonial background",
+    "gist": "Independent till 1859; French captured it gradually from 1859 to 1885 and made it a colony"
    },
    {
-    "term": "Yalta and Potsdam",
-    "gist": "Yalta February 1945; Potsdam August 1945; split over reparations, four zones, five Ds, and elections in liberated Europe"
+    "term": "Cuban Missile Crisis",
+    "gist": "Lasted only a few days but was extremely tense; both sides could claim to have gained something"
    },
    {
-    "term": "German question",
-    "gist": "USSR wanted harsh treaty and reparations; west wanted peace of equality fearing repetition of 1919-20; zones unresolved"
-   },
-   {
-    "term": "Atomic bomb",
-    "gist": "Hiroshima and Nagasaki August 1945; Stalin informed last minute, saw Japan as scapegoat and bomb as unnecessary"
-   },
-   {
-    "term": "Japan and the East",
-    "gist": "Russia tried to occupy Japan from the north but USA already there; atomic secrecy opened differences into the open"
+    "term": "United Nations",
+    "gist": "Respects sovereignty and non-interference in internal matters; played a crucial role in peacekeeping and conflict resolution"
    }
   ],
-  "conclusion": "The Cold War grew less from any single act than from accumulated mutual suspicion — ideological, historical and compounded by the conduct of the war itself.",
+  "conclusion": "The postwar order was not a peace but an arduous, armed equilibrium in which superpower rivalry, not the UN, set the terms.",
   "sketch": {
-   "kind": "flow",
-   "root": "Cold War origins",
+   "kind": "mindmap",
+   "root": "World after WWII",
    "branches": [
-    "1917",
-    "1939",
-    "1943",
-    "1944",
-    "1945 Yalta Potsdam Hiroshima",
-    "Rising distrust"
+    "Superpower rivalry",
+    "Europe divided",
+    "Korean division",
+    "Decolonisation",
+    "Cuban crisis",
+    "United Nations"
    ]
   }
  },
  "world-wars": {
   "slug": "world-wars",
-  "title": "Eastern Question",
+  "title": "World Wars",
   "intro": {
-   "directive": "Open with the paradox at the heart of the question — the Ottoman Empire was neither allowed to live nor permitted to die — then unpack the collision of great-power interests that made its disintegration an international problem.",
+   "directive": "Open with the nineteenth-century nationalist and imperial background that made a general war possible, then weigh the peace settlements and the failure of collective security against the causes of the second war.",
    "mustInclude": [
-    "Ottoman Empire as the sick man of Europe",
-    "the Crimean War (1853–56)",
-    "nationalist movements in the Balkans"
+    "nationalism unifying and dividing Europe",
+    "Wilhelm II's expansionist policy",
+    "civilians as indirect participants"
    ]
   },
   "points": [
    {
-    "term": "Nationalism, twin impact",
-    "gist": "unified Italy and Germany into nation-states but destabilised the multi-ethnic Ottoman, Habsburg and Russian empires"
+    "term": "Nationalism, dual impact",
+    "gist": "nineteenth-century nationalism unified some states while dividing Europe into rival power blocs"
    },
    {
-    "term": "Eastern Question defined",
-    "gist": "collision of European powers' ambitions over the disintegrating Ottoman Empire; always an international question"
+    "term": "Wilhelm II's Weltpolitik",
+    "gist": "aggressive expansionism disturbed the European power equation and created conditions for future war"
    },
    {
-    "term": "Ottoman decline",
-    "gist": "fiscal strain of a large military, multi-ethnic makeup, religious strife between Muslim rulers and Christian Balkan subjects"
+    "term": "Montenegro and the Adriatic",
+    "gist": "access to the Adriatic through the newly established state of Montenegro featured among war aims"
    },
    {
-    "term": "External pressure",
-    "gist": "European powers competing for influence and territory exploited Ottoman weakness, causing territorial losses in Egypt and Greece"
+    "term": "Total war",
+    "gist": "the war was not fought by soldiers alone; civilians participated indirectly in the war effort"
    },
    {
-    "term": "Russian objectives",
-    "gist": "short-term control of the Dardanelles and Bosporus for Mediterranean access; long-term dismemberment of the Ottoman Empire"
+    "term": "Anti-war sentiment",
+    "gist": "the war produced a strong anti-war attitude in Europe"
    },
    {
-    "term": "British objectives",
-    "gist": "opposed dismemberment to preserve the balance of power and the route to the eastern empire, while seeking concessions"
+    "term": "East Prussia separated",
+    "gist": "post-war settlement detached East Prussia from Germany, leaving a territorial grievance"
    },
    {
-    "term": "Austrian and French stakes",
-    "gist": "Austria feared ethnic-national movements across its shared populations; France guarded its investments in Egypt"
+    "term": "Danzig free city",
+    "gist": "Danzig was made a free city, another settlement provision resented by Germany"
    },
    {
-    "term": "Greek independence",
-    "gist": "nationalist movement of the 1820s; Christian powers intervened and Greece gained independence in 1832"
+    "term": "Wilson's idealism",
+    "gist": "Wilson believed in lasting peace and initiated collective security through the League of Nations"
    },
    {
-    "term": "Romania",
-    "gist": "Wallachian and Moldavian revolutions of 1848; United Principalities formed 1859, renamed Romania in 1866"
+    "term": "Clemenceau and Lloyd George",
+    "gist": "pragmatists who protected national interests and sought to preserve the European balance of power"
    },
    {
-    "term": "Crimean War causes",
-    "gist": "Russian expansionism, the Orthodox-Catholic dispute in Jerusalem, French prestige politics and British balance-of-power fears"
+    "term": "Depression recovery programmes",
+    "gist": "immediate relief, bank stabilisation, restored financial confidence and economic recovery were the stated aims"
    },
    {
-    "term": "Treaty of Paris 1856",
-    "gist": "recognised the Ottoman Empire as a European power, limited Russian naval power in the Black Sea, transferred Crimea"
+    "term": "Faisal in Iraq",
+    "gist": "installed as ruler of Iraq in 1921; his leadership and agitation compelled the British to leave by 1932"
    },
    {
-    "term": "Serbian and Bulgarian nationalism",
-    "gist": "Serbian autonomy after 1848–50 and independence after 1876–78; autonomous Bulgaria after the Russo-Turkish War of 1877–78"
+    "term": "Corfu incident, 1923",
+    "gist": "Italy refused to accept the League's decision, exposing the limits of collective security"
    },
    {
-    "term": "Pan-Slavic rivalry",
-    "gist": "Bulgaria and Serbia competed for leadership of the Slavic peoples, coming to a head in the Balkan Wars of 1912–13"
+    "term": "Manchuria crisis, 1931",
+    "gist": "Japan invaded Manchuria and the League could do nothing to help China"
+   },
+   {
+    "term": "Ethiopia, 1935",
+    "gist": "the Italian invasion of Ethiopia could not be averted, another League failure"
    }
   ],
-  "conclusion": "The Eastern Question was less a problem of the Ottoman Empire than a problem of European rivalry, and its unresolved tensions fed directly into the First World War.",
+  "conclusion": "The settlements punished without reconciling, and a League without enforcement power could neither deter aggression nor preserve the peace it was built to keep.",
   "sketch": {
    "kind": "mindmap",
-   "root": "Eastern Question",
+   "root": "World Wars",
    "branches": [
-    "Russian interests",
-    "British interests",
-    "Austrian interests",
-    "French interests"
+    "Nationalism",
+    "Imperial rivalry",
+    "Peace settlements",
+    "League failures",
+    "Total war"
    ]
   }
  }

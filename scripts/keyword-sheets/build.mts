@@ -149,14 +149,20 @@ async function buildFor(slug: string, title: string, pairs: Pair[]): Promise<She
 
 function noteText(slug: string): string {
   const html = getNoteContent(slug) ?? '';
-  return html
+  const plain = html
     .replace(/<h[123]>([\s\S]*?)<\/h[123]>/g, '\n$1\n')
     .replace(/<li>/g, '\n- ')
     .replace(/<[^>]+>/g, ' ')
     .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#8217;/g, "'")
-    .replace(/\s+/g, ' ')
-    .trim()
-    .slice(0, 9000);
+    .replace(/[ \t]+/g, ' ')
+    .trim();
+  // A long note's opening chapters are not the whole topic: take paragraphs
+  // spread across the note instead of the first 9000 characters.
+  const paras = plain.split(/\n\s*\n/).map((p) => p.trim()).filter((p) => p.length > 60);
+  const want = 10;
+  if (paras.length <= want) return paras.join('\n\n').slice(0, 9000);
+  const picked = Array.from({ length: want }, (_, i) => paras[Math.floor((i * paras.length) / want)]);
+  return picked.join('\n\n').slice(0, 9000);
 }
 
 async function buildFromNotes() {
@@ -173,6 +179,7 @@ async function buildFromNotes() {
       const reply = await ask('You return one JSON object and nothing else.',
         `${PROMPT}\nTOPIC: ${note.title}\n\n--- NOTE TEXT ---\n${body}`);
       const sheet = validate(note.slug, parseJson(reply));
+      sheet.title = note.title;
       fs.writeFileSync(file, JSON.stringify(sheet, null, 2));
       console.log(`  built ${note.slug} (${sheet.points.length} points)`);
     } catch (e) {
@@ -211,6 +218,7 @@ async function main() {
     if (fs.existsSync(file)) { done++; continue; }
     try {
       const sheet = await buildFor(slug, v.title, v.pairs);
+      sheet.title = allNotes.find((n) => n.slug === slug)?.title ?? sheet.title;
       fs.writeFileSync(file, JSON.stringify(sheet, null, 2));
       done++;
       console.log(`  built ${slug} (${sheet.points.length} points, from ${Math.min(4, v.pairs.length)} answers)`);

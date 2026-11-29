@@ -136,6 +136,13 @@ export const s = StyleSheet.create({
   bulletText: { fontSize: 11, color: BLACK, flex: 1, lineHeight: 1.65 },
   // para
   para: { fontSize: 11, color: BLACK, lineHeight: 1.7, marginBottom: 5 },
+  // sketch (keyword answer diagram)
+  sketch: { marginTop: 12, padding: 8, borderWidth: 0.5, borderColor: RULE, borderRadius: 6 },
+  sketchTitle: { fontSize: 8, fontWeight: "bold", color: BLUE, letterSpacing: 1, marginBottom: 4 },
+  sketchRoot: { fontSize: 11, fontWeight: "bold", color: BLACK, marginBottom: 4 },
+  sketchRow: { flexDirection: "row", marginBottom: 2 },
+  sketchRail: { width: 12, fontSize: 9, color: BLUE },
+  sketchText: { fontSize: 10, color: BLACK, flex: 1, lineHeight: 1.4 },
   // table
   tableRow: { flexDirection: "row" },
   tableCell: { flex: 1, fontSize: 10, padding: 4, borderWidth: 0.5, borderColor: CELL_RULE },

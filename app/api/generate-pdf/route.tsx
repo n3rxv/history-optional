@@ -27,7 +27,9 @@ function parseInlineEval(t: string): { text: string; bold?: boolean }[] {
 }
 
 // ── Chat/PYQ PDF ──
-function ChatPDF({ markdownText, questionText, dateStr }: { markdownText: string; questionText?: string; dateStr: string }) {
+type Sketch = { kind: 'mindmap' | 'flow'; root: string; branches: string[] };
+
+function ChatPDF({ markdownText, questionText, dateStr, sketch }: { markdownText: string; questionText?: string; dateStr: string; sketch?: Sketch }) {
   const lines = markdownText.split("\n");
   const elements: any[] = [];
   let sectionNum = 0;
@@ -97,6 +99,18 @@ function ChatPDF({ markdownText, questionText, dateStr }: { markdownText: string
           );
           return <Text key={idx} style={s.para}>{el.text}</Text>;
         })}
+        {sketch && sketch.branches.length > 0 && (
+          <View style={s.sketch} wrap={false}>
+            <Text style={s.sketchTitle}>DIAGRAM</Text>
+            <Text style={s.sketchRoot}>{sketch.root}</Text>
+            {sketch.branches.map((b, i) => (
+              <View key={i} style={s.sketchRow}>
+                <Text style={s.sketchRail}>{sketch.kind === 'flow' ? '↓' : '├─'}</Text>
+                <Text style={s.sketchText}>{b}</Text>
+              </View>
+            ))}
+          </View>
+        )}
         <Footer />
       </Page>
     </Document>
@@ -166,12 +180,12 @@ function EvalPDF({ question, marks, evaluation, dateStr }: { question: string; m
 }
 
 // ── Route Handler ──
-type Body = { type?: string; markdownText?: string; questionText?: string; question?: string; marks?: number; evaluation?: unknown; items?: unknown; map?: unknown; paper?: boolean };
+type Body = { type?: string; markdownText?: string; questionText?: string; question?: string; sketch?: Sketch; marks?: number; evaluation?: unknown; items?: unknown; map?: unknown; paper?: boolean };
 const fileName = (t: string) => t.slice(0, 60).replace(/[^a-zA-Z0-9 ]/g, "").trim().replace(/\s+/g, "_");
 
 /** The document a request asks for, built outside the handler's try (JSX there would not be caught by it anyway). */
 function documentFor(body: Body, hi: boolean, dateStr: string): { doc: ReactElement<DocumentProps>; filename: string } | { error: string } {
-  const { type = "chat", markdownText, questionText, question, marks, evaluation, items, map, paper } = body;
+  const { type = "chat", markdownText, questionText, question, marks, evaluation, items, map, paper, sketch } = body;
   if (type === "report") {
     // The full evaluation: one answer, or a whole paper with its summary.
     return { doc: <ReportPDF items={items as ReportItem[]} hi={hi} dateStr={dateStr} paper={!!paper} />, filename: paper ? "Full paper evaluation (historyoptional.xyz).pdf" : "Evaluation (historyoptional.xyz).pdf" };
@@ -184,7 +198,7 @@ function documentFor(body: Body, hi: boolean, dateStr: string): { doc: ReactElem
     return { doc: <EvalPDF question={question} marks={marks ?? 20} evaluation={evaluation} dateStr={dateStr} />, filename: fileName(question) + "-model_answer (historyoptional.xyz).pdf" };
   }
   if (!markdownText) return { error: "Missing content" };
-  return { doc: <ChatPDF markdownText={markdownText} questionText={questionText} dateStr={dateStr} />, filename: fileName(questionText ?? markdownText) + " (historyoptional.xyz).pdf" };
+  return { doc: <ChatPDF markdownText={markdownText} questionText={questionText} dateStr={dateStr} sketch={sketch as Sketch | undefined} />, filename: fileName(questionText ?? markdownText) + " (historyoptional.xyz).pdf" };
 }
 
 // renderToBuffer is CPU-bound and runs in-process, so a burst of requests

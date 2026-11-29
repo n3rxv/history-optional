@@ -30,6 +30,8 @@ import { linkifyCitations } from '@/lib/chatCitations';
 import { toast } from '@/components/ui/Toast';
 import { NEW_CHAT_EVENT } from '@/components/BottomNav';
 
+type SketchData = { kind: 'mindmap' | 'flow'; root: string; branches: string[] };
+
 type Message = {
   role: 'user' | 'assistant';
   content: string;
@@ -41,7 +43,7 @@ type Message = {
   keywords?: {
     marks: number; words: number; band: { min: number; max: number }; inBand: boolean;
     surplus: { term: string; gist: string }[];
-    sketch?: { kind: 'mindmap' | 'flow'; root: string; branches: string[] };
+    sketch?: SketchData;
   };
   /** The follow-up the server suggested after this answer. */
   next?: string;
@@ -130,12 +132,12 @@ function cleanChunk(text: string): string {
     .trim();
 }
 
-async function downloadAnswerAsPDF(markdownText: string, questionText?: string) {
+async function downloadAnswerAsPDF(markdownText: string, questionText?: string, sketch?: SketchData) {
   const slug = (questionText ?? markdownText).slice(0, 60).replace(/[^a-zA-Z0-9 ]/g, '').trim().replace(/\s+/g, '_') || 'response';
   const res = await fetch('/api/generate-pdf', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ markdownText, questionText }),
+    body: JSON.stringify({ markdownText, questionText, sketch }),
   });
   if (!res.ok) throw new Error('PDF generation failed');
   const blob = await res.blob();
@@ -147,11 +149,11 @@ async function downloadAnswerAsPDF(markdownText: string, questionText?: string) 
   URL.revokeObjectURL(url);
 }
 
-function DownloadPDFButton({ content, question, langHi }: { content: string; question?: string; langHi: boolean }) {
+function DownloadPDFButton({ content, question, langHi, sketch }: { content: string; question?: string; langHi: boolean; sketch?: SketchData }) {
   const [downloading, setDownloading] = useState(false);
   const handleClick = async () => {
     setDownloading(true);
-    try { await downloadAnswerAsPDF(content, question); }
+    try { await downloadAnswerAsPDF(content, question, sketch); }
     catch (e) { console.error(e); toast(langHi ? 'PDF नहीं बन सका। फिर कोशिश करें।' : 'The PDF could not be made. Try again in a moment.', 'error'); }
     finally { setDownloading(false); }
   };
@@ -1265,7 +1267,7 @@ function ChatContent() {
                       )}
                       {!streaming && (
                         <div className="ch-ai-actions">
-                          <DownloadPDFButton content={msg.content} question={question} langHi={langHi} />
+                          <DownloadPDFButton content={msg.content} question={question} langHi={langHi} sketch={msg.keywords?.sketch} />
                         </div>
                       )}
                       {!streaming && sources.length > 0 && (
