@@ -1,19 +1,22 @@
 /**
- * Compares the "Chat with Books" menu against what the corpus actually holds.
+ * Compares the "Chat with Books" menu against what the live corpus holds.
  *
  * The menu used to be hardcoded twice inside app/chat/page.tsx, so the two
  * could drift with nothing to notice: both JL Mehta volumes were embedded,
  * retrievable, and unselectable, because ingesting a book does not touch the
  * markup. This makes that state fail loudly instead.
  *
- * A listed title that is not in the database is worse than it looks — the
- * reader picks a book, ragSearch filters on a title that matches nothing, and
- * the answer comes back with no sources rather than an error.
+ * A listed title that is not in the corpus is worse than it looks — the reader
+ * picks a book, retrieval filters on a title that matches nothing, and the
+ * answer comes back with no sources rather than an error.
+ *
+ * It reads Qdrant, not Supabase: retrieve.ts queries `book_chunks_v2` (or
+ * RAG_COLLECTION), and checking any other store would pass while the live
+ * corpus was missing half its books.
  *
  * Usage: npx tsx scripts/checkBookList.mts
  */
 import fs from 'node:fs';
-import { createClient } from '@supabase/supabase-js';
 import { BOOKS } from '../lib/books';
 
 for (const line of fs.readFileSync('.env.local', 'utf8').split('\n')) {
@@ -21,29 +24,43 @@ for (const line of fs.readFileSync('.env.local', 'utf8').split('\n')) {
   if (m && !process.env[m[1]]) process.env[m[1]] = m[2].replace(/^["']|["']$/g, '');
 }
 
-const db = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SECRET_KEY!, {
-  auth: { persistSession: false },
-});
+const COLLECTION = process.env.RAG_COLLECTION ?? 'book_chunks_v2';
+const BASE = process.env.QDRANT_URL!.replace(/\/+$/, '');
+const KEY = process.env.QDRANT_API_KEY!;
 
-// PostgREST caps a select at 1,000 rows by default. Reading the corpus in one
-// call reported 11 books out of 32 and would have flagged 21 healthy titles as
-// missing — a check that lies is worse than no check.
-const counts = new Map<string, number>();
-const PAGE = 1000;
-for (let from = 0; ; from += PAGE) {
-  const { data, error } = await db
-    .from('book_chunks').select('book_title').range(from, from + PAGE - 1);
-  if (error) { console.error('  query failed:', error.message); process.exit(1); }
-  for (const r of data ?? []) counts.set(r.book_title, (counts.get(r.book_title) ?? 0) + 1);
-  if (!data || data.length < PAGE) break;
+async function scroll(body: Record<string, unknown>) {
+  const res = await fetch(`${BASE}/collections/${COLLECTION}/points/scroll`, {
+    method: 'POST',
+    headers: { 'api-key': KEY, 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  });
+  if (!res.ok) throw new Error(`Qdrant ${res.status}: ${(await res.text()).slice(0, 200)}`);
+  return (await res.json()).result as { points: { payload?: { book_title?: string } }[]; next_page_offset?: number | string | null };
 }
-const totalChunks = [...counts.values()].reduce((a, b) => a + b, 0);
 
-const listed = new Set(BOOKS.map(b => b.value));
+const counts = new Map<string, number>();
+let offset: number | string | null = null;
+for (;;) {
+  const page = await scroll({
+    limit: 1000,
+    with_payload: ['book_title'],
+    with_vector: false,
+    ...(offset !== null ? { offset } : {}),
+  });
+  for (const p of page.points) {
+    const t = p.payload?.book_title;
+    if (t) counts.set(t, (counts.get(t) ?? 0) + 1);
+  }
+  offset = page.next_page_offset ?? null;
+  if (offset === null) break;
+}
+
+const totalChunks = [...counts.values()].reduce((a, b) => a + b, 0);
+const listed = new Set(BOOKS.map((b) => b.value));
 const stored = new Set(counts.keys());
 
-const missing = [...stored].filter(t => !listed.has(t)).sort();
-const dead    = [...listed].filter(t => !stored.has(t)).sort();
+const missing = [...stored].filter((t) => !listed.has(t)).sort();
+const dead = [...listed].filter((t) => !stored.has(t)).sort();
 
 console.log(`  menu: ${listed.size} books    corpus: ${stored.size} books    chunks: ${totalChunks.toLocaleString()}`);
 
