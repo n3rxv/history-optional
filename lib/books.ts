@@ -27,6 +27,17 @@ export const BOOKS: Book[] = [
   // One title in four sections: the question bank spans the whole syllabus, so
   // it is offered wherever a reader might look for it.
   { category: 'Ancient', value: 'Varied sources', label: 'Varied sources — question bank' },
+  // The NCERT volumes: five English, five Hindi. Exact book_title values.
+  { category: 'Ancient', value: 'NCERT — Themes in Indian History Part I (Class XII)', label: 'NCERT XII — Themes in Indian History I' },
+  { category: 'Ancient', value: 'NCERT — An Introduction to Indian Art (Class XI)', label: 'NCERT XI — An Introduction to Indian Art' },
+  { category: 'Ancient', value: 'NCERT — भारतीय इतिहास के कुछ विषय भाग I (कक्षा XII)', label: 'NCERT XII — भारतीय इतिहास भाग I (हिंदी)' },
+  { category: 'Ancient', value: 'NCERT — भारतीय कला का परिचय (कक्षा XI)', label: 'NCERT XI — भारतीय कला का परिचय (हिंदी)' },
+  { category: 'Medieval', value: 'NCERT — Themes in Indian History Part II (Class XII)', label: 'NCERT XII — Themes in Indian History II' },
+  { category: 'Medieval', value: 'NCERT — भारतीय इतिहास के कुछ विषय भाग II (कक्षा XII)', label: 'NCERT XII — भारतीय इतिहास भाग II (हिंदी)' },
+  { category: 'Modern', value: 'NCERT — Themes in Indian History Part III (Class XII)', label: 'NCERT XII — Themes in Indian History III' },
+  { category: 'Modern', value: 'NCERT — भारतीय इतिहास के कुछ विषय भाग III (कक्षा XII)', label: 'NCERT XII — भारतीय इतिहास भाग III (हिंदी)' },
+  { category: 'World', value: 'NCERT — Themes in World History (Class XI)', label: 'NCERT XI — Themes in World History' },
+  { category: 'World', value: 'NCERT — विश्व इतिहास के कुछ विषय (कक्षा XI)', label: 'NCERT XI — विश्व इतिहास (हिंदी)' },
   { category: 'Ancient', value: 'Ajeet Jha — A History of Ancient India', label: 'Ajeet Jha — A History of Ancient India' },
   { category: 'Ancient', value: 'Upinder Singh - Ancient & Early Medieval India', label: 'Upinder Singh - Ancient & Early Medieval India' },
   { category: 'Ancient', value: 'RS Sharma — Ancient India (Old NCERT)', label: 'RS Sharma — Ancient India (Old NCERT)' },

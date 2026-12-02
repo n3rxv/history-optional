@@ -11,10 +11,37 @@ export interface Book {
   description: string;
   isbn?: string;
   archiveUrl?: string;
-  buyUrl: string;
+  buyUrl?: string;
 }
 
 export const BOOKS: Book[] = [
+  // NCERT volumes: free on the official portal, no purchase link needed.
+  {
+    title: 'Themes in Indian History Part I', author: 'NCERT', category: 'Ancient',
+    description: 'Harappa to the Gupta age through sources: bricks and bones, kings and towns, kinship and caste, thinkers and buildings.',
+    archiveUrl: 'https://ncert.nic.in/textbook.php',
+  },
+  {
+    title: 'An Introduction to Indian Art', author: 'NCERT', category: 'Ancient',
+    description: 'Prehistoric rock art through Indo-Islamic architecture, with the images examiners expect you to recognise.',
+    archiveUrl: 'https://ncert.nic.in/textbook.php',
+  },
+  {
+    title: 'Themes in Indian History Part II', author: 'NCERT', category: 'Medieval',
+    description: 'Travellers’ accounts, bhakti and sufi traditions, Vijayanagara, and the agrarian order of the Mughal state.',
+    archiveUrl: 'https://ncert.nic.in/textbook.php',
+  },
+  {
+    title: 'Themes in Indian History Part III', author: 'NCERT', category: 'Modern',
+    description: 'Colonialism and the countryside, 1857, Gandhi, partition and the making of the Constitution.',
+    archiveUrl: 'https://ncert.nic.in/textbook.php',
+  },
+  {
+    title: 'Themes in World History', author: 'NCERT', category: 'World',
+    description: 'From the first cities to modernisation: empires, the three orders, cultural traditions and the modern world.',
+    archiveUrl: 'https://ncert.nic.in/textbook.php',
+  },
+
   {
     title: 'Ancient India',
     author: 'R.S. Sharma',

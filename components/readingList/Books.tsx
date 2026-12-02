@@ -80,7 +80,7 @@ export default function Books() {
                   <p className="bk-desc">{(langHi && BOOK_HI[b.title]) || b.description}</p>
                   <div className="bk-actions">
                     {b.archiveUrl && <a href={b.archiveUrl} target="_blank" rel="noopener noreferrer" className="ds-btn ds-btn-solid ds-btn-sm">{langHi ? 'निःशुल्क पढ़ें' : 'Read it free'} <Ext /></a>}
-                    <a href={b.buyUrl} target="_blank" rel="noopener noreferrer" className="ds-btn ds-btn-line ds-btn-sm">{langHi ? 'ख़रीदें' : 'Buy it'} <Ext /></a>
+                    {b.buyUrl && <a href={b.buyUrl} target="_blank" rel="noopener noreferrer" className="ds-btn ds-btn-line ds-btn-sm">{langHi ? 'ख़रीदें' : 'Buy it'} <Ext /></a>}
                   </div>
                 </div>
               </article>
